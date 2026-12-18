@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: "HAPT_plus_dashboard"
+  render:
+    - "HAPT_plus.ipynb"
+
+website:
+  title: "HAPT+"
+  repo-url: https://github.com/psrc/HAPT-plus
+  search: false
+  sidebar:
+    logo: assets/PSRClogo2016path.png
+    contents:
+      - "HAPT_plus.ipynb"
+
+format:
+  html:
+    mainfont: Poppins
+    theme:
+      light: [cosmo, assets/custom.scss]
+      dark: [darkly, assets/custom.scss]
+    echo: false
+    code-tools: true
+    html-table-processing: none
+
+# Run the notebook on every render, so the page always uses the current tables in data/dashboard
+execute:
+  enabled: true
+
+toc: true
+warning: false
