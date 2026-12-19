@@ -1,5 +1,5 @@
-# Packages needed to render the dashboard (HAPT_plus.ipynb) on Posit Connect Cloud.
+# Packages needed to run the dashboard (app.py) on Posit Connect Cloud.
 # The notebooks in prep/ use the full environment in pyproject.toml.
-ipykernel
-jupyter
+numpy
 pandas
+streamlit

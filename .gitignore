@@ -221,8 +221,3 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-
-# HAPT+
-/.quarto/
-**/*.quarto_ipynb
-/HAPT_plus_dashboard/

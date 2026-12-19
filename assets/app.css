@@ -1,0 +1,44 @@
+/* Streamlit app (app.py) */
+
+/* Narrower page margins than Streamlit's, to leave room for Table 2 */
+[data-testid="stMainBlockContainer"] {
+  padding: 3rem 2rem;
+}
+
+/* Tables. Colors follow the text color, for light and dark themes. */
+.hapt-table {
+  overflow-x: auto;
+}
+
+.hapt-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.hapt-table th,
+.hapt-table td {
+  padding: 0.4rem 0.35rem;
+  text-align: right;
+  vertical-align: middle;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+}
+
+.hapt-table thead th {
+  text-align: center;
+  font-weight: 600;
+}
+
+.hapt-table tbody th {
+  min-width: 7rem;
+  text-align: left;
+  font-weight: 500;
+}
+
+.hapt-table td.how {
+  text-align: left;
+}
+
+.hapt-table tbody tr:nth-child(odd) {
+  background: color-mix(in srgb, currentColor 5%, transparent);
+}

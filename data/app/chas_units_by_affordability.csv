@@ -1,0 +1,313 @@
+county_id,county,tenure,affordability_level,units
+53001,Adams County,owner,0-50%,1110
+53001,Adams County,owner,>100%,860
+53001,Adams County,owner,>50-80%,1220
+53001,Adams County,owner,>80-100%,630
+53001,Adams County,renter,0-30%,510
+53001,Adams County,renter,>30-50%,530
+53001,Adams County,renter,>50-80%,980
+53001,Adams County,renter,>80%,170
+53003,Asotin County,owner,0-50%,1340
+53003,Asotin County,owner,>100%,2510
+53003,Asotin County,owner,>50-80%,1600
+53003,Asotin County,owner,>80-100%,1160
+53003,Asotin County,renter,0-30%,275
+53003,Asotin County,renter,>30-50%,735
+53003,Asotin County,renter,>50-80%,1470
+53003,Asotin County,renter,>80%,250
+53005,Benton County,owner,0-50%,7810
+53005,Benton County,owner,>100%,17425
+53005,Benton County,owner,>50-80%,14925
+53005,Benton County,owner,>80-100%,8550
+53005,Benton County,renter,0-30%,2350
+53005,Benton County,renter,>30-50%,4030
+53005,Benton County,renter,>50-80%,13225
+53005,Benton County,renter,>80%,3540
+53007,Chelan County,owner,0-50%,1410
+53007,Chelan County,owner,>100%,12295
+53007,Chelan County,owner,>50-80%,1955
+53007,Chelan County,owner,>80-100%,2835
+53007,Chelan County,renter,0-30%,1670
+53007,Chelan County,renter,>30-50%,1625
+53007,Chelan County,renter,>50-80%,4510
+53007,Chelan County,renter,>80%,2390
+53009,Clallam County,owner,0-50%,3345
+53009,Clallam County,owner,>100%,13260
+53009,Clallam County,owner,>50-80%,3680
+53009,Clallam County,owner,>80-100%,3100
+53009,Clallam County,renter,0-30%,1455
+53009,Clallam County,renter,>30-50%,1515
+53009,Clallam County,renter,>50-80%,4490
+53009,Clallam County,renter,>80%,2285
+53011,Clark County,owner,0-50%,7980
+53011,Clark County,owner,>100%,62920
+53011,Clark County,owner,>50-80%,21015
+53011,Clark County,owner,>80-100%,22510
+53011,Clark County,renter,0-30%,4560
+53011,Clark County,renter,>30-50%,6410
+53011,Clark County,renter,>50-80%,32405
+53011,Clark County,renter,>80%,14285
+53013,Columbia County,owner,0-50%,314
+53013,Columbia County,owner,>100%,390
+53013,Columbia County,owner,>50-80%,309
+53013,Columbia County,owner,>80-100%,215
+53013,Columbia County,renter,0-30%,110
+53013,Columbia County,renter,>30-50%,150
+53013,Columbia County,renter,>50-80%,275
+53013,Columbia County,renter,>80%,20
+53015,Cowlitz County,owner,0-50%,4165
+53015,Cowlitz County,owner,>100%,11485
+53015,Cowlitz County,owner,>50-80%,6070
+53015,Cowlitz County,owner,>80-100%,5770
+53015,Cowlitz County,renter,0-30%,1400
+53015,Cowlitz County,renter,>30-50%,2680
+53015,Cowlitz County,renter,>50-80%,7505
+53015,Cowlitz County,renter,>80%,2285
+53017,Douglas County,owner,0-50%,1445
+53017,Douglas County,owner,>100%,6020
+53017,Douglas County,owner,>50-80%,1420
+53017,Douglas County,owner,>80-100%,1675
+53017,Douglas County,renter,0-30%,920
+53017,Douglas County,renter,>30-50%,660
+53017,Douglas County,renter,>50-80%,2265
+53017,Douglas County,renter,>80%,750
+53019,Ferry County,owner,0-50%,640
+53019,Ferry County,owner,>100%,785
+53019,Ferry County,owner,>50-80%,465
+53019,Ferry County,owner,>80-100%,339
+53019,Ferry County,renter,0-30%,265
+53019,Ferry County,renter,>30-50%,295
+53019,Ferry County,renter,>50-80%,205
+53019,Ferry County,renter,>80%,39
+53021,Franklin County,owner,0-50%,4345
+53021,Franklin County,owner,>100%,4525
+53021,Franklin County,owner,>50-80%,6065
+53021,Franklin County,owner,>80-100%,3190
+53021,Franklin County,renter,0-30%,1020
+53021,Franklin County,renter,>30-50%,2570
+53021,Franklin County,renter,>50-80%,3875
+53021,Franklin County,renter,>80%,815
+53023,Garfield County,owner,0-50%,245
+53023,Garfield County,owner,>100%,110
+53023,Garfield County,owner,>50-80%,275
+53023,Garfield County,owner,>80-100%,75
+53023,Garfield County,renter,0-30%,60
+53023,Garfield County,renter,>30-50%,165
+53023,Garfield County,renter,>50-80%,60
+53023,Garfield County,renter,>80%,15
+53025,Grant County,owner,0-50%,4940
+53025,Grant County,owner,>100%,5795
+53025,Grant County,owner,>50-80%,4945
+53025,Grant County,owner,>80-100%,3485
+53025,Grant County,renter,0-30%,2335
+53025,Grant County,renter,>30-50%,3250
+53025,Grant County,renter,>50-80%,5320
+53025,Grant County,renter,>80%,1280
+53027,Grays Harbor County,owner,0-50%,5430
+53027,Grays Harbor County,owner,>100%,6265
+53027,Grays Harbor County,owner,>50-80%,4325
+53027,Grays Harbor County,owner,>80-100%,2975
+53027,Grays Harbor County,renter,0-30%,1585
+53027,Grays Harbor County,renter,>30-50%,2090
+53027,Grays Harbor County,renter,>50-80%,4775
+53027,Grays Harbor County,renter,>80%,1080
+53029,Island County,owner,0-50%,1600
+53029,Island County,owner,>100%,17645
+53029,Island County,owner,>50-80%,1665
+53029,Island County,owner,>80-100%,3120
+53029,Island County,renter,0-30%,1150
+53029,Island County,renter,>30-50%,1130
+53029,Island County,renter,>50-80%,5340
+53029,Island County,renter,>80%,3260
+53031,Jefferson County,owner,0-50%,1015
+53031,Jefferson County,owner,>100%,7650
+53031,Jefferson County,owner,>50-80%,985
+53031,Jefferson County,owner,>80-100%,900
+53031,Jefferson County,renter,0-30%,700
+53031,Jefferson County,renter,>30-50%,570
+53031,Jefferson County,renter,>50-80%,1650
+53031,Jefferson County,renter,>80%,910
+53033,King County,owner,0-50%,28670
+53033,King County,owner,>100%,380400
+53033,King County,owner,>50-80%,35055
+53033,King County,owner,>80-100%,52460
+53033,King County,renter,0-30%,34700
+53033,King County,renter,>30-50%,54060
+53033,King County,renter,>50-80%,105275
+53033,King County,renter,>80%,178180
+53035,Kitsap County,owner,0-50%,6790
+53035,Kitsap County,owner,>100%,36815
+53035,Kitsap County,owner,>50-80%,13145
+53035,Kitsap County,owner,>80-100%,11875
+53035,Kitsap County,renter,0-30%,3980
+53035,Kitsap County,renter,>30-50%,4235
+53035,Kitsap County,renter,>50-80%,18705
+53035,Kitsap County,renter,>80%,8640
+53037,Kittitas County,owner,0-50%,820
+53037,Kittitas County,owner,>100%,6090
+53037,Kittitas County,owner,>50-80%,1970
+53037,Kittitas County,owner,>80-100%,1555
+53037,Kittitas County,renter,0-30%,770
+53037,Kittitas County,renter,>30-50%,1740
+53037,Kittitas County,renter,>50-80%,3820
+53037,Kittitas County,renter,>80%,1505
+53039,Klickitat County,owner,0-50%,955
+53039,Klickitat County,owner,>100%,2949
+53039,Klickitat County,owner,>50-80%,1025
+53039,Klickitat County,owner,>80-100%,765
+53039,Klickitat County,renter,0-30%,600
+53039,Klickitat County,renter,>30-50%,590
+53039,Klickitat County,renter,>50-80%,1210
+53039,Klickitat County,renter,>80%,505
+53041,Lewis County,owner,0-50%,3845
+53041,Lewis County,owner,>100%,8660
+53041,Lewis County,owner,>50-80%,5195
+53041,Lewis County,owner,>80-100%,3435
+53041,Lewis County,renter,0-30%,1390
+53041,Lewis County,renter,>30-50%,1655
+53041,Lewis County,renter,>50-80%,4615
+53041,Lewis County,renter,>80%,1555
+53043,Lincoln County,owner,0-50%,1175
+53043,Lincoln County,owner,>100%,914
+53043,Lincoln County,owner,>50-80%,990
+53043,Lincoln County,owner,>80-100%,525
+53043,Lincoln County,renter,0-30%,305
+53043,Lincoln County,renter,>30-50%,360
+53043,Lincoln County,renter,>50-80%,310
+53043,Lincoln County,renter,>80%,55
+53045,Mason County,owner,0-50%,2560
+53045,Mason County,owner,>100%,9160
+53045,Mason County,owner,>50-80%,3820
+53045,Mason County,owner,>80-100%,2555
+53045,Mason County,renter,0-30%,880
+53045,Mason County,renter,>30-50%,604
+53045,Mason County,renter,>50-80%,2790
+53045,Mason County,renter,>80%,1475
+53047,Okanogan County,owner,0-50%,2955
+53047,Okanogan County,owner,>100%,4275
+53047,Okanogan County,owner,>50-80%,2675
+53047,Okanogan County,owner,>80-100%,1639
+53047,Okanogan County,renter,0-30%,1880
+53047,Okanogan County,renter,>30-50%,1650
+53047,Okanogan County,renter,>50-80%,2165
+53047,Okanogan County,renter,>80%,305
+53049,Pacific County,owner,0-50%,1705
+53049,Pacific County,owner,>100%,2570
+53049,Pacific County,owner,>50-80%,1830
+53049,Pacific County,owner,>80-100%,1165
+53049,Pacific County,renter,0-30%,625
+53049,Pacific County,renter,>30-50%,465
+53049,Pacific County,renter,>50-80%,940
+53049,Pacific County,renter,>80%,105
+53051,Pend Oreille County,owner,0-50%,935
+53051,Pend Oreille County,owner,>100%,2140
+53051,Pend Oreille County,owner,>50-80%,920
+53051,Pend Oreille County,owner,>80-100%,550
+53051,Pend Oreille County,renter,0-30%,340
+53051,Pend Oreille County,renter,>30-50%,350
+53051,Pend Oreille County,renter,>50-80%,474
+53051,Pend Oreille County,renter,>80%,110
+53053,Pierce County,owner,0-50%,19150
+53053,Pierce County,owner,>100%,100460
+53053,Pierce County,owner,>50-80%,40975
+53053,Pierce County,owner,>80-100%,37735
+53053,Pierce County,renter,0-30%,9175
+53053,Pierce County,renter,>30-50%,14135
+53053,Pierce County,renter,>50-80%,60980
+53053,Pierce County,renter,>80%,39745
+53055,San Juan County,owner,0-50%,230
+53055,San Juan County,owner,>100%,5075
+53055,San Juan County,owner,>50-80%,300
+53055,San Juan County,owner,>80-100%,344
+53055,San Juan County,renter,0-30%,400
+53055,San Juan County,renter,>30-50%,320
+53055,San Juan County,renter,>50-80%,865
+53055,San Juan County,renter,>80%,530
+53057,Skagit County,owner,0-50%,3060
+53057,Skagit County,owner,>100%,20325
+53057,Skagit County,owner,>50-80%,4555
+53057,Skagit County,owner,>80-100%,4695
+53057,Skagit County,renter,0-30%,1810
+53057,Skagit County,renter,>30-50%,1765
+53057,Skagit County,renter,>50-80%,7720
+53057,Skagit County,renter,>80%,4019
+53059,Skamania County,owner,0-50%,430
+53059,Skamania County,owner,>100%,1794
+53059,Skamania County,owner,>50-80%,725
+53059,Skamania County,owner,>80-100%,405
+53059,Skamania County,renter,0-30%,325
+53059,Skamania County,renter,>30-50%,505
+53059,Skamania County,renter,>50-80%,485
+53059,Skamania County,renter,>80%,45
+53061,Snohomish County,owner,0-50%,18325
+53061,Snohomish County,owner,>100%,116960
+53061,Snohomish County,owner,>50-80%,23075
+53061,Snohomish County,owner,>80-100%,35635
+53061,Snohomish County,renter,0-30%,10105
+53061,Snohomish County,renter,>30-50%,21170
+53061,Snohomish County,renter,>50-80%,38650
+53061,Snohomish County,renter,>80%,27660
+53063,Spokane County,owner,0-50%,17055
+53063,Spokane County,owner,>100%,45715
+53063,Spokane County,owner,>50-80%,40405
+53063,Spokane County,owner,>80-100%,22030
+53063,Spokane County,renter,0-30%,6810
+53063,Spokane County,renter,>30-50%,14330
+53063,Spokane County,renter,>50-80%,42395
+53063,Spokane County,renter,>80%,11345
+53065,Stevens County,owner,0-50%,2665
+53065,Stevens County,owner,>100%,5130
+53065,Stevens County,owner,>50-80%,3235
+53065,Stevens County,owner,>80-100%,2585
+53065,Stevens County,renter,0-30%,985
+53065,Stevens County,renter,>30-50%,1460
+53065,Stevens County,renter,>50-80%,1335
+53065,Stevens County,renter,>80%,185
+53067,Thurston County,owner,0-50%,7765
+53067,Thurston County,owner,>100%,33115
+53067,Thurston County,owner,>50-80%,13460
+53067,Thurston County,owner,>80-100%,14650
+53067,Thurston County,renter,0-30%,2770
+53067,Thurston County,renter,>30-50%,3490
+53067,Thurston County,renter,>50-80%,21275
+53067,Thurston County,renter,>80%,12450
+53069,Wahkiakum County,owner,0-50%,275
+53069,Wahkiakum County,owner,>100%,680
+53069,Wahkiakum County,owner,>50-80%,320
+53069,Wahkiakum County,owner,>80-100%,335
+53069,Wahkiakum County,renter,0-30%,30
+53069,Wahkiakum County,renter,>30-50%,65
+53069,Wahkiakum County,renter,>50-80%,160
+53069,Wahkiakum County,renter,>80%,4
+53071,Walla Walla County,owner,0-50%,2100
+53071,Walla Walla County,owner,>100%,6290
+53071,Walla Walla County,owner,>50-80%,3660
+53071,Walla Walla County,owner,>80-100%,2500
+53071,Walla Walla County,renter,0-30%,625
+53071,Walla Walla County,renter,>30-50%,1910
+53071,Walla Walla County,renter,>50-80%,3710
+53071,Walla Walla County,renter,>80%,1745
+53073,Whatcom County,owner,0-50%,4020
+53073,Whatcom County,owner,>100%,37180
+53073,Whatcom County,owner,>50-80%,4710
+53073,Whatcom County,owner,>80-100%,7260
+53073,Whatcom County,renter,0-30%,3040
+53073,Whatcom County,renter,>30-50%,4125
+53073,Whatcom County,renter,>50-80%,16885
+53073,Whatcom County,renter,>80%,7925
+53075,Whitman County,owner,0-50%,1915
+53075,Whitman County,owner,>100%,2820
+53075,Whitman County,owner,>50-80%,1785
+53075,Whitman County,owner,>80-100%,1245
+53075,Whitman County,renter,0-30%,1175
+53075,Whitman County,renter,>30-50%,3450
+53075,Whitman County,renter,>50-80%,4575
+53075,Whitman County,renter,>80%,1280
+53077,Yakima County,owner,0-50%,11705
+53077,Yakima County,owner,>100%,15475
+53077,Yakima County,owner,>50-80%,15575
+53077,Yakima County,owner,>80-100%,9440
+53077,Yakima County,renter,0-30%,4230
+53077,Yakima County,renter,>30-50%,7015
+53077,Yakima County,renter,>50-80%,15210
+53077,Yakima County,renter,>80%,3960

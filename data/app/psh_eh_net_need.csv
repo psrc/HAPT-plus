@@ -1,0 +1,820 @@
+county_id,county,year,scenario,psh_net_need,eh_net_need
+53001,Adams,2044,high,207,23
+53001,Adams,2044,low,174,15
+53001,Adams,2044,medium,200,19
+53001,Adams,2045,high,209,23
+53001,Adams,2045,low,175,15
+53001,Adams,2045,medium,202,19
+53001,Adams,2046,high,211,24
+53001,Adams,2046,low,176,15
+53001,Adams,2046,medium,204,19
+53001,Adams,2047,high,213,24
+53001,Adams,2047,low,176,16
+53001,Adams,2047,medium,206,20
+53001,Adams,2048,high,215,24
+53001,Adams,2048,low,177,16
+53001,Adams,2048,medium,208,20
+53001,Adams,2049,high,216,25
+53001,Adams,2049,low,178,16
+53001,Adams,2049,medium,210,20
+53001,Adams,2050,high,218,25
+53001,Adams,2050,low,179,16
+53001,Adams,2050,medium,212,20
+53003,Asotin,2044,high,247,45
+53003,Asotin,2044,low,204,31
+53003,Asotin,2044,medium,218,35
+53003,Asotin,2045,high,247,45
+53003,Asotin,2045,low,202,31
+53003,Asotin,2045,medium,216,35
+53003,Asotin,2046,high,246,46
+53003,Asotin,2046,low,200,31
+53003,Asotin,2046,medium,215,35
+53003,Asotin,2047,high,246,46
+53003,Asotin,2047,low,198,31
+53003,Asotin,2047,medium,213,35
+53003,Asotin,2048,high,246,47
+53003,Asotin,2048,low,196,31
+53003,Asotin,2048,medium,212,35
+53003,Asotin,2049,high,247,47
+53003,Asotin,2049,low,195,31
+53003,Asotin,2049,medium,210,35
+53003,Asotin,2050,high,247,47
+53003,Asotin,2050,low,193,31
+53003,Asotin,2050,medium,209,35
+53005,Benton,2044,high,2825,161
+53005,Benton,2044,low,2331,92
+53005,Benton,2044,medium,2597,130
+53005,Benton,2045,high,2858,164
+53005,Benton,2045,low,2352,95
+53005,Benton,2045,medium,2629,134
+53005,Benton,2046,high,2894,168
+53005,Benton,2046,low,2370,97
+53005,Benton,2046,medium,2656,136
+53005,Benton,2047,high,2932,172
+53005,Benton,2047,low,2390,98
+53005,Benton,2047,medium,2686,140
+53005,Benton,2048,high,2964,175
+53005,Benton,2048,low,2407,100
+53005,Benton,2048,medium,2714,142
+53005,Benton,2049,high,2998,178
+53005,Benton,2049,low,2425,102
+53005,Benton,2049,medium,2744,146
+53005,Benton,2050,high,3030,181
+53005,Benton,2050,low,2445,104
+53005,Benton,2050,medium,2769,148
+53007,Chelan,2044,high,1058,454
+53007,Chelan,2044,low,816,200
+53007,Chelan,2044,medium,912,294
+53007,Chelan,2045,high,1073,463
+53007,Chelan,2045,low,816,201
+53007,Chelan,2045,medium,916,298
+53007,Chelan,2046,high,1088,474
+53007,Chelan,2046,low,817,202
+53007,Chelan,2046,medium,920,302
+53007,Chelan,2047,high,1097,483
+53007,Chelan,2047,low,818,203
+53007,Chelan,2047,medium,925,306
+53007,Chelan,2048,high,1108,494
+53007,Chelan,2048,low,819,204
+53007,Chelan,2048,medium,930,310
+53007,Chelan,2049,high,1124,503
+53007,Chelan,2049,low,819,206
+53007,Chelan,2049,medium,935,313
+53007,Chelan,2050,high,1142,512
+53007,Chelan,2050,low,821,207
+53007,Chelan,2050,medium,941,317
+53009,Clallam,2044,high,815,501
+53009,Clallam,2044,low,687,366
+53009,Clallam,2044,medium,751,437
+53009,Clallam,2045,high,814,503
+53009,Clallam,2045,low,683,365
+53009,Clallam,2045,medium,751,440
+53009,Clallam,2046,high,814,506
+53009,Clallam,2046,low,678,364
+53009,Clallam,2046,medium,748,442
+53009,Clallam,2047,high,814,509
+53009,Clallam,2047,low,674,364
+53009,Clallam,2047,medium,747,443
+53009,Clallam,2048,high,813,512
+53009,Clallam,2048,low,670,363
+53009,Clallam,2048,medium,746,444
+53009,Clallam,2049,high,814,514
+53009,Clallam,2049,low,666,363
+53009,Clallam,2049,medium,745,446
+53009,Clallam,2050,high,815,515
+53009,Clallam,2050,low,663,362
+53009,Clallam,2050,medium,744,447
+53011,Clark,2044,high,8166,4381
+53011,Clark,2044,low,6531,3100
+53011,Clark,2044,medium,7393,3821
+53011,Clark,2045,high,8260,4444
+53011,Clark,2045,low,6552,3122
+53011,Clark,2045,medium,7454,3863
+53011,Clark,2046,high,8357,4501
+53011,Clark,2046,low,6568,3142
+53011,Clark,2046,medium,7530,3912
+53011,Clark,2047,high,8452,4571
+53011,Clark,2047,low,6586,3158
+53011,Clark,2047,medium,7610,3961
+53011,Clark,2048,high,8561,4634
+53011,Clark,2048,low,6612,3180
+53011,Clark,2048,medium,7679,4014
+53011,Clark,2049,high,8672,4696
+53011,Clark,2049,low,6637,3195
+53011,Clark,2049,medium,7751,4056
+53011,Clark,2050,high,8779,4756
+53011,Clark,2050,low,6662,3214
+53011,Clark,2050,medium,7819,4102
+53013,Columbia,2044,high,33,1
+53013,Columbia,2044,low,27,0
+53013,Columbia,2044,medium,30,1
+53013,Columbia,2045,high,33,1
+53013,Columbia,2045,low,27,0
+53013,Columbia,2045,medium,30,1
+53013,Columbia,2046,high,33,1
+53013,Columbia,2046,low,26,0
+53013,Columbia,2046,medium,29,1
+53013,Columbia,2047,high,33,1
+53013,Columbia,2047,low,26,0
+53013,Columbia,2047,medium,29,1
+53013,Columbia,2048,high,33,1
+53013,Columbia,2048,low,26,0
+53013,Columbia,2048,medium,29,1
+53013,Columbia,2049,high,33,1
+53013,Columbia,2049,low,26,0
+53013,Columbia,2049,medium,29,1
+53013,Columbia,2050,high,33,1
+53013,Columbia,2050,low,25,0
+53013,Columbia,2050,medium,29,1
+53015,Cowlitz,2044,high,1487,219
+53015,Cowlitz,2044,low,1278,133
+53015,Cowlitz,2044,medium,1378,173
+53015,Cowlitz,2045,high,1480,222
+53015,Cowlitz,2045,low,1267,134
+53015,Cowlitz,2045,medium,1368,175
+53015,Cowlitz,2046,high,1476,224
+53015,Cowlitz,2046,low,1259,134
+53015,Cowlitz,2046,medium,1362,177
+53015,Cowlitz,2047,high,1473,226
+53015,Cowlitz,2047,low,1250,135
+53015,Cowlitz,2047,medium,1356,179
+53015,Cowlitz,2048,high,1471,229
+53015,Cowlitz,2048,low,1240,136
+53015,Cowlitz,2048,medium,1351,180
+53015,Cowlitz,2049,high,1470,231
+53015,Cowlitz,2049,low,1232,136
+53015,Cowlitz,2049,medium,1347,182
+53015,Cowlitz,2050,high,1470,234
+53015,Cowlitz,2050,low,1227,137
+53015,Cowlitz,2050,medium,1344,184
+53017,Douglas,2044,high,0,43
+53017,Douglas,2044,low,0,22
+53017,Douglas,2044,medium,0,33
+53017,Douglas,2045,high,0,44
+53017,Douglas,2045,low,0,22
+53017,Douglas,2045,medium,0,33
+53017,Douglas,2046,high,0,45
+53017,Douglas,2046,low,0,22
+53017,Douglas,2046,medium,0,34
+53017,Douglas,2047,high,0,46
+53017,Douglas,2047,low,0,22
+53017,Douglas,2047,medium,0,34
+53017,Douglas,2048,high,0,47
+53017,Douglas,2048,low,0,23
+53017,Douglas,2048,medium,0,35
+53017,Douglas,2049,high,0,48
+53017,Douglas,2049,low,0,23
+53017,Douglas,2049,medium,0,36
+53017,Douglas,2050,high,0,48
+53017,Douglas,2050,low,0,23
+53017,Douglas,2050,medium,0,36
+53019,Ferry,2044,high,64,28
+53019,Ferry,2044,low,46,16
+53019,Ferry,2044,medium,54,22
+53019,Ferry,2045,high,64,28
+53019,Ferry,2045,low,46,16
+53019,Ferry,2045,medium,54,22
+53019,Ferry,2046,high,64,28
+53019,Ferry,2046,low,45,16
+53019,Ferry,2046,medium,54,21
+53019,Ferry,2047,high,64,28
+53019,Ferry,2047,low,45,16
+53019,Ferry,2047,medium,54,21
+53019,Ferry,2048,high,65,28
+53019,Ferry,2048,low,44,15
+53019,Ferry,2048,medium,53,21
+53019,Ferry,2049,high,65,28
+53019,Ferry,2049,low,43,15
+53019,Ferry,2049,medium,53,21
+53019,Ferry,2050,high,65,29
+53019,Ferry,2050,low,43,15
+53019,Ferry,2050,medium,53,21
+53021,Franklin,2044,high,2128,232
+53021,Franklin,2044,low,1544,85
+53021,Franklin,2044,medium,1804,150
+53021,Franklin,2045,high,2168,239
+53021,Franklin,2045,low,1551,87
+53021,Franklin,2045,medium,1829,154
+53021,Franklin,2046,high,2210,247
+53021,Franklin,2046,low,1563,89
+53021,Franklin,2046,medium,1854,158
+53021,Franklin,2047,high,2250,254
+53021,Franklin,2047,low,1574,91
+53021,Franklin,2047,medium,1878,163
+53021,Franklin,2048,high,2296,262
+53021,Franklin,2048,low,1585,93
+53021,Franklin,2048,medium,1903,167
+53021,Franklin,2049,high,2339,270
+53021,Franklin,2049,low,1596,95
+53021,Franklin,2049,medium,1926,171
+53021,Franklin,2050,high,2384,278
+53021,Franklin,2050,low,1608,97
+53021,Franklin,2050,medium,1951,175
+53023,Garfield,2044,high,6,2
+53023,Garfield,2044,low,4,1
+53023,Garfield,2044,medium,6,2
+53023,Garfield,2045,high,6,2
+53023,Garfield,2045,low,4,1
+53023,Garfield,2045,medium,6,2
+53023,Garfield,2046,high,6,2
+53023,Garfield,2046,low,4,1
+53023,Garfield,2046,medium,6,2
+53023,Garfield,2047,high,6,2
+53023,Garfield,2047,low,4,1
+53023,Garfield,2047,medium,5,2
+53023,Garfield,2048,high,6,2
+53023,Garfield,2048,low,4,1
+53023,Garfield,2048,medium,5,2
+53023,Garfield,2049,high,6,2
+53023,Garfield,2049,low,4,1
+53023,Garfield,2049,medium,5,2
+53023,Garfield,2050,high,6,2
+53023,Garfield,2050,low,4,1
+53023,Garfield,2050,medium,5,2
+53025,Grant,2044,high,910,121
+53025,Grant,2044,low,728,68
+53025,Grant,2044,medium,813,93
+53025,Grant,2045,high,917,123
+53025,Grant,2045,low,727,68
+53025,Grant,2045,medium,816,95
+53025,Grant,2046,high,924,126
+53025,Grant,2046,low,726,69
+53025,Grant,2046,medium,819,96
+53025,Grant,2047,high,932,128
+53025,Grant,2047,low,725,69
+53025,Grant,2047,medium,822,98
+53025,Grant,2048,high,941,131
+53025,Grant,2048,low,725,70
+53025,Grant,2048,medium,827,99
+53025,Grant,2049,high,950,133
+53025,Grant,2049,low,724,70
+53025,Grant,2049,medium,832,101
+53025,Grant,2050,high,957,135
+53025,Grant,2050,low,725,71
+53025,Grant,2050,medium,838,102
+53027,Grays Harbor,2044,high,1235,252
+53027,Grays Harbor,2044,low,1027,142
+53027,Grays Harbor,2044,medium,1113,188
+53027,Grays Harbor,2045,high,1233,256
+53027,Grays Harbor,2045,low,1018,141
+53027,Grays Harbor,2045,medium,1105,187
+53027,Grays Harbor,2046,high,1232,257
+53027,Grays Harbor,2046,low,1009,139
+53027,Grays Harbor,2046,medium,1099,187
+53027,Grays Harbor,2047,high,1232,258
+53027,Grays Harbor,2047,low,998,137
+53027,Grays Harbor,2047,medium,1093,186
+53027,Grays Harbor,2048,high,1232,258
+53027,Grays Harbor,2048,low,989,137
+53027,Grays Harbor,2048,medium,1089,186
+53027,Grays Harbor,2049,high,1231,260
+53027,Grays Harbor,2049,low,981,134
+53027,Grays Harbor,2049,medium,1083,185
+53027,Grays Harbor,2050,high,1230,261
+53027,Grays Harbor,2050,low,974,133
+53027,Grays Harbor,2050,medium,1079,185
+53029,Island,2044,high,924,312
+53029,Island,2044,low,725,193
+53029,Island,2044,medium,833,262
+53029,Island,2045,high,931,316
+53029,Island,2045,low,724,194
+53029,Island,2045,medium,838,265
+53029,Island,2046,high,939,319
+53029,Island,2046,low,725,194
+53029,Island,2046,medium,843,267
+53029,Island,2047,high,948,321
+53029,Island,2047,low,724,194
+53029,Island,2047,medium,848,268
+53029,Island,2048,high,955,324
+53029,Island,2048,low,725,194
+53029,Island,2048,medium,854,270
+53029,Island,2049,high,963,329
+53029,Island,2049,low,726,194
+53029,Island,2049,medium,859,272
+53029,Island,2050,high,971,331
+53029,Island,2050,low,726,194
+53029,Island,2050,medium,865,274
+53031,Jefferson,2044,high,286,700
+53031,Jefferson,2044,low,223,478
+53031,Jefferson,2044,medium,247,556
+53031,Jefferson,2045,high,289,708
+53031,Jefferson,2045,low,223,479
+53031,Jefferson,2045,medium,248,559
+53031,Jefferson,2046,high,292,716
+53031,Jefferson,2046,low,223,482
+53031,Jefferson,2046,medium,249,563
+53031,Jefferson,2047,high,295,725
+53031,Jefferson,2047,low,224,483
+53031,Jefferson,2047,medium,250,565
+53031,Jefferson,2048,high,299,736
+53031,Jefferson,2048,low,224,486
+53031,Jefferson,2048,medium,251,570
+53031,Jefferson,2049,high,302,744
+53031,Jefferson,2049,low,224,487
+53031,Jefferson,2049,medium,252,573
+53031,Jefferson,2050,high,305,754
+53031,Jefferson,2050,low,225,489
+53031,Jefferson,2050,medium,254,577
+53033,King,2044,high,43877,65560
+53033,King,2044,low,42393,55678
+53033,King,2044,medium,42993,59616
+53033,King,2045,high,44946,69517
+53033,King,2045,low,42236,53886
+53033,King,2045,medium,43305,60060
+53033,King,2046,high,45976,72190
+53033,King,2046,low,42112,52949
+53033,King,2046,medium,43619,60549
+53033,King,2047,high,46967,74054
+53033,King,2047,low,41997,52537
+53033,King,2047,medium,43910,60952
+53033,King,2048,high,47995,75466
+53033,King,2048,low,41942,52372
+53033,King,2048,medium,44250,61424
+53033,King,2049,high,48970,76669
+53033,King,2049,low,41820,52379
+53033,King,2049,medium,44563,61895
+53033,King,2050,high,49844,77780
+53033,King,2050,low,41746,52469
+53033,King,2050,medium,44880,62325
+53035,Kitsap,2044,high,3105,1728
+53035,Kitsap,2044,low,2385,1051
+53035,Kitsap,2044,medium,2646,1280
+53035,Kitsap,2045,high,3140,1756
+53035,Kitsap,2045,low,2381,1054
+53035,Kitsap,2045,medium,2655,1289
+53035,Kitsap,2046,high,3177,1781
+53035,Kitsap,2046,low,2379,1058
+53035,Kitsap,2046,medium,2664,1299
+53035,Kitsap,2047,high,3207,1809
+53035,Kitsap,2047,low,2380,1060
+53035,Kitsap,2047,medium,2674,1309
+53035,Kitsap,2048,high,3242,1838
+53035,Kitsap,2048,low,2380,1064
+53035,Kitsap,2048,medium,2682,1318
+53035,Kitsap,2049,high,3273,1868
+53035,Kitsap,2049,low,2379,1068
+53035,Kitsap,2049,medium,2692,1327
+53035,Kitsap,2050,high,3310,1892
+53035,Kitsap,2050,low,2381,1072
+53035,Kitsap,2050,medium,2700,1336
+53037,Kittitas,2044,high,630,0
+53037,Kittitas,2044,low,506,0
+53037,Kittitas,2044,medium,570,0
+53037,Kittitas,2045,high,638,0
+53037,Kittitas,2045,low,508,0
+53037,Kittitas,2045,medium,576,0
+53037,Kittitas,2046,high,646,0
+53037,Kittitas,2046,low,511,0
+53037,Kittitas,2046,medium,581,0
+53037,Kittitas,2047,high,653,0
+53037,Kittitas,2047,low,513,0
+53037,Kittitas,2047,medium,586,0
+53037,Kittitas,2048,high,661,0
+53037,Kittitas,2048,low,516,0
+53037,Kittitas,2048,medium,592,0
+53037,Kittitas,2049,high,669,0
+53037,Kittitas,2049,low,520,0
+53037,Kittitas,2049,medium,597,0
+53037,Kittitas,2050,high,676,0
+53037,Kittitas,2050,low,522,0
+53037,Kittitas,2050,medium,602,0
+53039,Klickitat,2044,high,150,107
+53039,Klickitat,2044,low,122,76
+53039,Klickitat,2044,medium,135,89
+53039,Klickitat,2045,high,151,108
+53039,Klickitat,2045,low,122,76
+53039,Klickitat,2045,medium,135,90
+53039,Klickitat,2046,high,151,109
+53039,Klickitat,2046,low,121,76
+53039,Klickitat,2046,medium,135,91
+53039,Klickitat,2047,high,152,110
+53039,Klickitat,2047,low,120,76
+53039,Klickitat,2047,medium,135,91
+53039,Klickitat,2048,high,152,111
+53039,Klickitat,2048,low,120,76
+53039,Klickitat,2048,medium,135,92
+53039,Klickitat,2049,high,153,112
+53039,Klickitat,2049,low,119,77
+53039,Klickitat,2049,medium,135,92
+53039,Klickitat,2050,high,154,113
+53039,Klickitat,2050,low,119,77
+53039,Klickitat,2050,medium,135,92
+53041,Lewis,2044,high,968,540
+53041,Lewis,2044,low,807,406
+53041,Lewis,2044,medium,890,478
+53041,Lewis,2045,high,970,543
+53041,Lewis,2045,low,802,407
+53041,Lewis,2045,medium,890,480
+53041,Lewis,2046,high,972,546
+53041,Lewis,2046,low,798,407
+53041,Lewis,2046,medium,890,481
+53041,Lewis,2047,high,975,549
+53041,Lewis,2047,low,795,407
+53041,Lewis,2047,medium,890,484
+53041,Lewis,2048,high,979,552
+53041,Lewis,2048,low,793,408
+53041,Lewis,2048,medium,891,486
+53041,Lewis,2049,high,981,555
+53041,Lewis,2049,low,790,408
+53041,Lewis,2049,medium,892,487
+53041,Lewis,2050,high,985,557
+53041,Lewis,2050,low,789,408
+53041,Lewis,2050,medium,893,489
+53043,Lincoln,2044,high,153,4
+53043,Lincoln,2044,low,119,0
+53043,Lincoln,2044,medium,133,1
+53043,Lincoln,2045,high,154,4
+53043,Lincoln,2045,low,118,0
+53043,Lincoln,2045,medium,133,1
+53043,Lincoln,2046,high,155,4
+53043,Lincoln,2046,low,118,0
+53043,Lincoln,2046,medium,133,1
+53043,Lincoln,2047,high,157,4
+53043,Lincoln,2047,low,118,0
+53043,Lincoln,2047,medium,133,1
+53043,Lincoln,2048,high,158,4
+53043,Lincoln,2048,low,118,0
+53043,Lincoln,2048,medium,134,1
+53043,Lincoln,2049,high,159,4
+53043,Lincoln,2049,low,118,0
+53043,Lincoln,2049,medium,134,1
+53043,Lincoln,2050,high,161,4
+53043,Lincoln,2050,low,117,0
+53043,Lincoln,2050,medium,134,1
+53045,Mason,2044,high,1136,122
+53045,Mason,2044,low,929,33
+53045,Mason,2044,medium,1048,89
+53045,Mason,2045,high,1137,125
+53045,Mason,2045,low,921,34
+53045,Mason,2045,medium,1047,91
+53045,Mason,2046,high,1138,128
+53045,Mason,2046,low,913,34
+53045,Mason,2046,medium,1046,94
+53045,Mason,2047,high,1140,131
+53045,Mason,2047,low,905,34
+53045,Mason,2047,medium,1045,96
+53045,Mason,2048,high,1142,134
+53045,Mason,2048,low,899,34
+53045,Mason,2048,medium,1046,98
+53045,Mason,2049,high,1145,137
+53045,Mason,2049,low,893,34
+53045,Mason,2049,medium,1047,100
+53045,Mason,2050,high,1148,140
+53045,Mason,2050,low,886,33
+53045,Mason,2050,medium,1048,102
+53047,Okanogan,2044,high,522,138
+53047,Okanogan,2044,low,411,83
+53047,Okanogan,2044,medium,445,98
+53047,Okanogan,2045,high,524,140
+53047,Okanogan,2045,low,407,83
+53047,Okanogan,2045,medium,442,98
+53047,Okanogan,2046,high,525,142
+53047,Okanogan,2046,low,404,83
+53047,Okanogan,2046,medium,440,98
+53047,Okanogan,2047,high,527,144
+53047,Okanogan,2047,low,401,83
+53047,Okanogan,2047,medium,438,98
+53047,Okanogan,2048,high,530,146
+53047,Okanogan,2048,low,398,83
+53047,Okanogan,2048,medium,436,98
+53047,Okanogan,2049,high,533,147
+53047,Okanogan,2049,low,396,83
+53047,Okanogan,2049,medium,433,98
+53047,Okanogan,2050,high,535,149
+53047,Okanogan,2050,low,393,83
+53047,Okanogan,2050,medium,431,98
+53049,Pacific,2044,high,236,291
+53049,Pacific,2044,low,189,198
+53049,Pacific,2044,medium,217,255
+53049,Pacific,2045,high,235,292
+53049,Pacific,2045,low,186,195
+53049,Pacific,2045,medium,216,256
+53049,Pacific,2046,high,234,293
+53049,Pacific,2046,low,183,193
+53049,Pacific,2046,medium,214,255
+53049,Pacific,2047,high,234,293
+53049,Pacific,2047,low,180,191
+53049,Pacific,2047,medium,213,256
+53049,Pacific,2048,high,233,294
+53049,Pacific,2048,low,178,189
+53049,Pacific,2048,medium,212,256
+53049,Pacific,2049,high,233,295
+53049,Pacific,2049,low,175,187
+53049,Pacific,2049,medium,211,256
+53049,Pacific,2050,high,232,296
+53049,Pacific,2050,low,172,185
+53049,Pacific,2050,medium,210,255
+53051,Pend Oreille,2044,high,97,1
+53051,Pend Oreille,2044,low,75,0
+53051,Pend Oreille,2044,medium,84,0
+53051,Pend Oreille,2045,high,97,1
+53051,Pend Oreille,2045,low,74,0
+53051,Pend Oreille,2045,medium,83,0
+53051,Pend Oreille,2046,high,98,2
+53051,Pend Oreille,2046,low,73,0
+53051,Pend Oreille,2046,medium,83,0
+53051,Pend Oreille,2047,high,98,2
+53051,Pend Oreille,2047,low,73,0
+53051,Pend Oreille,2047,medium,82,0
+53051,Pend Oreille,2048,high,98,3
+53051,Pend Oreille,2048,low,72,0
+53051,Pend Oreille,2048,medium,82,0
+53051,Pend Oreille,2049,high,99,3
+53051,Pend Oreille,2049,low,71,0
+53051,Pend Oreille,2049,medium,82,0
+53051,Pend Oreille,2050,high,99,3
+53051,Pend Oreille,2050,low,70,0
+53051,Pend Oreille,2050,medium,81,0
+53053,Pierce,2044,high,22344,8405
+53053,Pierce,2044,low,18882,6486
+53053,Pierce,2044,medium,20142,7218
+53053,Pierce,2045,high,22515,8532
+53053,Pierce,2045,low,18920,6508
+53053,Pierce,2045,medium,20217,7274
+53053,Pierce,2046,high,22691,8638
+53053,Pierce,2046,low,18952,6544
+53053,Pierce,2046,medium,20325,7334
+53053,Pierce,2047,high,22875,8746
+53053,Pierce,2047,low,18988,6584
+53053,Pierce,2047,medium,20401,7396
+53053,Pierce,2048,high,23045,8848
+53053,Pierce,2048,low,19009,6623
+53053,Pierce,2048,medium,20486,7452
+53053,Pierce,2049,high,23228,8960
+53053,Pierce,2049,low,19061,6660
+53053,Pierce,2049,medium,20596,7517
+53053,Pierce,2050,high,23401,9056
+53053,Pierce,2050,low,19116,6701
+53053,Pierce,2050,medium,20724,7579
+53055,San Juan,2044,high,57,45
+53055,San Juan,2044,low,42,28
+53055,San Juan,2044,medium,48,34
+53055,San Juan,2045,high,59,46
+53055,San Juan,2045,low,42,29
+53055,San Juan,2045,medium,48,35
+53055,San Juan,2046,high,60,47
+53055,San Juan,2046,low,42,29
+53055,San Juan,2046,medium,49,35
+53055,San Juan,2047,high,61,48
+53055,San Juan,2047,low,42,29
+53055,San Juan,2047,medium,50,35
+53055,San Juan,2048,high,63,49
+53055,San Juan,2048,low,43,29
+53055,San Juan,2048,medium,50,36
+53055,San Juan,2049,high,64,49
+53055,San Juan,2049,low,43,29
+53055,San Juan,2049,medium,51,36
+53055,San Juan,2050,high,65,50
+53055,San Juan,2050,low,43,29
+53055,San Juan,2050,medium,51,36
+53057,Skagit,2044,high,1831,400
+53057,Skagit,2044,low,1479,217
+53057,Skagit,2044,medium,1607,281
+53057,Skagit,2045,high,1847,409
+53057,Skagit,2045,low,1478,220
+53057,Skagit,2045,medium,1610,285
+53057,Skagit,2046,high,1863,417
+53057,Skagit,2046,low,1479,222
+53057,Skagit,2046,medium,1615,288
+53057,Skagit,2047,high,1878,425
+53057,Skagit,2047,low,1481,224
+53057,Skagit,2047,medium,1622,293
+53057,Skagit,2048,high,1896,434
+53057,Skagit,2048,low,1482,227
+53057,Skagit,2048,medium,1628,297
+53057,Skagit,2049,high,1914,443
+53057,Skagit,2049,low,1484,229
+53057,Skagit,2049,medium,1636,301
+53057,Skagit,2050,high,1933,450
+53057,Skagit,2050,low,1485,231
+53057,Skagit,2050,medium,1642,305
+53059,Skamania,2044,high,67,74
+53059,Skamania,2044,low,56,51
+53059,Skamania,2044,medium,61,63
+53059,Skamania,2045,high,67,75
+53059,Skamania,2045,low,55,51
+53059,Skamania,2045,medium,61,63
+53059,Skamania,2046,high,67,76
+53059,Skamania,2046,low,54,51
+53059,Skamania,2046,medium,60,64
+53059,Skamania,2047,high,66,76
+53059,Skamania,2047,low,54,51
+53059,Skamania,2047,medium,60,64
+53059,Skamania,2048,high,66,77
+53059,Skamania,2048,low,53,51
+53059,Skamania,2048,medium,60,65
+53059,Skamania,2049,high,66,78
+53059,Skamania,2049,low,53,51
+53059,Skamania,2049,medium,60,65
+53059,Skamania,2050,high,66,79
+53059,Skamania,2050,low,52,51
+53059,Skamania,2050,medium,59,65
+53061,Snohomish,2044,high,15954,11121
+53061,Snohomish,2044,low,13506,8772
+53061,Snohomish,2044,medium,14567,9811
+53061,Snohomish,2045,high,16083,11265
+53061,Snohomish,2045,low,13516,8834
+53061,Snohomish,2045,medium,14622,9899
+53061,Snohomish,2046,high,16205,11396
+53061,Snohomish,2046,low,13530,8902
+53061,Snohomish,2046,medium,14696,10003
+53061,Snohomish,2047,high,16326,11533
+53061,Snohomish,2047,low,13564,8971
+53061,Snohomish,2047,medium,14758,10103
+53061,Snohomish,2048,high,16461,11663
+53061,Snohomish,2048,low,13611,9040
+53061,Snohomish,2048,medium,14833,10152
+53061,Snohomish,2049,high,16606,11804
+53061,Snohomish,2049,low,13654,9110
+53061,Snohomish,2049,medium,14925,10272
+53061,Snohomish,2050,high,16755,11926
+53061,Snohomish,2050,low,13714,9180
+53061,Snohomish,2050,medium,15014,10378
+53063,Spokane,2044,high,6357,3675
+53063,Spokane,2044,low,5252,2512
+53063,Spokane,2044,medium,5721,2992
+53063,Spokane,2045,high,6377,3722
+53063,Spokane,2045,low,5228,2524
+53063,Spokane,2045,medium,5713,3014
+53063,Spokane,2046,high,6398,3766
+53063,Spokane,2046,low,5204,2535
+53063,Spokane,2046,medium,5714,3037
+53063,Spokane,2047,high,6429,3820
+53063,Spokane,2047,low,5184,2546
+53063,Spokane,2047,medium,5711,3065
+53063,Spokane,2048,high,6461,3865
+53063,Spokane,2048,low,5169,2559
+53063,Spokane,2048,medium,5713,3092
+53063,Spokane,2049,high,6497,3911
+53063,Spokane,2049,low,5155,2572
+53063,Spokane,2049,medium,5720,3111
+53063,Spokane,2050,high,6525,3958
+53063,Spokane,2050,low,5146,2590
+53063,Spokane,2050,medium,5728,3137
+53065,Stevens,2044,high,564,67
+53065,Stevens,2044,low,448,30
+53065,Stevens,2044,medium,488,41
+53065,Stevens,2045,high,568,69
+53065,Stevens,2045,low,444,30
+53065,Stevens,2045,medium,485,42
+53065,Stevens,2046,high,571,71
+53065,Stevens,2046,low,441,30
+53065,Stevens,2046,medium,483,42
+53065,Stevens,2047,high,574,72
+53065,Stevens,2047,low,438,31
+53065,Stevens,2047,medium,482,42
+53065,Stevens,2048,high,576,74
+53065,Stevens,2048,low,436,31
+53065,Stevens,2048,medium,481,43
+53065,Stevens,2049,high,580,75
+53065,Stevens,2049,low,434,31
+53065,Stevens,2049,medium,479,43
+53065,Stevens,2050,high,584,77
+53065,Stevens,2050,low,432,31
+53065,Stevens,2050,medium,479,44
+53067,Thurston,2044,high,3877,1086
+53067,Thurston,2044,low,3305,751
+53067,Thurston,2044,medium,3591,921
+53067,Thurston,2045,high,3888,1104
+53067,Thurston,2045,low,3297,761
+53067,Thurston,2045,medium,3594,936
+53067,Thurston,2046,high,3902,1123
+53067,Thurston,2046,low,3291,772
+53067,Thurston,2046,medium,3595,951
+53067,Thurston,2047,high,3920,1140
+53067,Thurston,2047,low,3289,782
+53067,Thurston,2047,medium,3601,965
+53067,Thurston,2048,high,3933,1157
+53067,Thurston,2048,low,3287,792
+53067,Thurston,2048,medium,3612,980
+53067,Thurston,2049,high,3954,1176
+53067,Thurston,2049,low,3287,805
+53067,Thurston,2049,medium,3619,995
+53067,Thurston,2050,high,3975,1194
+53067,Thurston,2050,low,3291,816
+53067,Thurston,2050,medium,3635,1009
+53069,Wahkiakum,2044,high,120,12
+53069,Wahkiakum,2044,low,97,5
+53069,Wahkiakum,2044,medium,109,9
+53069,Wahkiakum,2045,high,120,12
+53069,Wahkiakum,2045,low,95,5
+53069,Wahkiakum,2045,medium,108,9
+53069,Wahkiakum,2046,high,120,13
+53069,Wahkiakum,2046,low,94,5
+53069,Wahkiakum,2046,medium,108,9
+53069,Wahkiakum,2047,high,120,13
+53069,Wahkiakum,2047,low,93,5
+53069,Wahkiakum,2047,medium,107,9
+53069,Wahkiakum,2048,high,120,13
+53069,Wahkiakum,2048,low,92,5
+53069,Wahkiakum,2048,medium,107,9
+53069,Wahkiakum,2049,high,120,13
+53069,Wahkiakum,2049,low,91,5
+53069,Wahkiakum,2049,medium,107,9
+53069,Wahkiakum,2050,high,120,13
+53069,Wahkiakum,2050,low,90,5
+53069,Wahkiakum,2050,medium,106,9
+53071,Walla Walla,2044,high,815,0
+53071,Walla Walla,2044,low,672,0
+53071,Walla Walla,2044,medium,727,0
+53071,Walla Walla,2045,high,816,0
+53071,Walla Walla,2045,low,669,0
+53071,Walla Walla,2045,medium,725,0
+53071,Walla Walla,2046,high,818,0
+53071,Walla Walla,2046,low,666,0
+53071,Walla Walla,2046,medium,723,0
+53071,Walla Walla,2047,high,820,0
+53071,Walla Walla,2047,low,664,0
+53071,Walla Walla,2047,medium,723,0
+53071,Walla Walla,2048,high,823,0
+53071,Walla Walla,2048,low,661,0
+53071,Walla Walla,2048,medium,721,0
+53071,Walla Walla,2049,high,826,0
+53071,Walla Walla,2049,low,659,0
+53071,Walla Walla,2049,medium,720,0
+53071,Walla Walla,2050,high,828,0
+53071,Walla Walla,2050,low,658,0
+53071,Walla Walla,2050,medium,719,0
+53073,Whatcom,2044,high,3773,698
+53073,Whatcom,2044,low,3128,363
+53073,Whatcom,2044,medium,3416,508
+53073,Whatcom,2045,high,3807,716
+53073,Whatcom,2045,low,3136,369
+53073,Whatcom,2045,medium,3432,520
+53073,Whatcom,2046,high,3843,732
+53073,Whatcom,2046,low,3146,376
+53073,Whatcom,2046,medium,3453,529
+53073,Whatcom,2047,high,3880,750
+53073,Whatcom,2047,low,3155,382
+53073,Whatcom,2047,medium,3476,541
+53073,Whatcom,2048,high,3915,765
+53073,Whatcom,2048,low,3160,389
+53073,Whatcom,2048,medium,3496,553
+53073,Whatcom,2049,high,3955,781
+53073,Whatcom,2049,low,3168,394
+53073,Whatcom,2049,medium,3515,563
+53073,Whatcom,2050,high,3995,798
+53073,Whatcom,2050,low,3182,401
+53073,Whatcom,2050,medium,3535,573
+53075,Whitman,2044,high,330,47
+53075,Whitman,2044,low,300,31
+53075,Whitman,2044,medium,300,39
+53075,Whitman,2045,high,334,48
+53075,Whitman,2045,low,303,31
+53075,Whitman,2045,medium,302,39
+53075,Whitman,2046,high,337,48
+53075,Whitman,2046,low,305,31
+53075,Whitman,2046,medium,304,39
+53075,Whitman,2047,high,340,48
+53075,Whitman,2047,low,307,31
+53075,Whitman,2047,medium,306,39
+53075,Whitman,2048,high,343,49
+53075,Whitman,2048,low,309,31
+53075,Whitman,2048,medium,308,39
+53075,Whitman,2049,high,346,49
+53075,Whitman,2049,low,310,30
+53075,Whitman,2049,medium,310,39
+53075,Whitman,2050,high,348,49
+53075,Whitman,2050,low,312,30
+53075,Whitman,2050,medium,312,40
+53077,Yakima,2044,high,4668,1624
+53077,Yakima,2044,low,3897,1123
+53077,Yakima,2044,medium,4198,1318
+53077,Yakima,2045,high,4685,1640
+53077,Yakima,2045,low,3880,1124
+53077,Yakima,2045,medium,4191,1324
+53077,Yakima,2046,high,4703,1656
+53077,Yakima,2046,low,3862,1126
+53077,Yakima,2046,medium,4190,1330
+53077,Yakima,2047,high,4722,1672
+53077,Yakima,2047,low,3850,1127
+53077,Yakima,2047,medium,4191,1336
+53077,Yakima,2048,high,4738,1688
+53077,Yakima,2048,low,3837,1128
+53077,Yakima,2048,medium,4186,1342
+53077,Yakima,2049,high,4754,1704
+53077,Yakima,2049,low,3822,1128
+53077,Yakima,2049,medium,4185,1349
+53077,Yakima,2050,high,4779,1720
+53077,Yakima,2050,low,3807,1129
+53077,Yakima,2050,medium,4189,1354

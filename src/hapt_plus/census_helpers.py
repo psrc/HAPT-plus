@@ -146,6 +146,22 @@ class CensusApi:
         df = self.get_dec_data(variables_dict, year, 'county', dataset, [], state_id)
         return df.rename(columns={'geoid': 'county_id'})
 
+    def get_dec_headship_rates(self, state_id, year=2000):
+        """
+        Returns the state's headship rates (householders / population in households) by age
+        group from the decennial census, as a series indexed by age group.
+        """
+        if year not in HEADSHIP_YEAR_CONFIG:
+            raise ValueError(
+                f"No headship rate tables configured for {year}. "
+                f"Supported years: {sorted(HEADSHIP_YEAR_CONFIG)}"
+            )
+        totals = {}
+        for measure, (dataset, variables_dict) in HEADSHIP_YEAR_CONFIG[year].items():
+            df = self.get_dec_data(variables_dict, year, 'state', dataset, [], state_id)
+            totals[measure] = df.set_index('geoid').loc[state_id, list(variables_dict)].astype(float)
+        return (totals['hh'] / totals['hh_pop']).rename_axis('age_group')
+
     def get_acs_age_data(self, state_id, year=2020, geog='state', county_ids=()):
         """
         Returns ACS 5-year total population, householders and group quarters population
@@ -186,6 +202,42 @@ class CensusApi:
 # ---------------------------------------------------------------------------
 # Decennial census variable specifications
 # ---------------------------------------------------------------------------
+
+# 2000 SF1 P021 (householders by age) and SF4 PCT005 (population in households by age), used for
+# the 2000 headship rates. The ACS did not exist in 2000.
+HEADSHIP_YEAR_CONFIG = {
+    2000: {
+        'hh': ('sf1', {
+            'age_15_24': ['P021003', 'P021012'],
+            'age_25_34': ['P021004', 'P021013'],
+            'age_35_44': ['P021005', 'P021014'],
+            'age_45_54': ['P021006', 'P021015'],
+            'age_55_64': ['P021007', 'P021016'],
+            'age_65_74': ['P021008', 'P021017'],
+            'age_75_84': ['P021009', 'P021018'],
+            'age_85_plus': ['P021010', 'P021019'],
+        }),
+        'hh_pop': ('sf4', {
+            'age_15_24': [
+                'PCT005006', 'PCT005007', 'PCT005008', 'PCT005009', 'PCT005010',
+                'PCT005030', 'PCT005031', 'PCT005032', 'PCT005033', 'PCT005034',
+            ],
+            'age_25_34': ['PCT005011', 'PCT005012', 'PCT005035', 'PCT005036'],
+            'age_35_44': ['PCT005013', 'PCT005014', 'PCT005037', 'PCT005038'],
+            'age_45_54': ['PCT005015', 'PCT005016', 'PCT005039', 'PCT005040'],
+            'age_55_64': [
+                'PCT005017', 'PCT005018', 'PCT005019',
+                'PCT005041', 'PCT005042', 'PCT005043',
+            ],
+            'age_65_74': [
+                'PCT005020', 'PCT005021', 'PCT005022',
+                'PCT005044', 'PCT005045', 'PCT005046',
+            ],
+            'age_75_84': ['PCT005023', 'PCT005024', 'PCT005047', 'PCT005048'],
+            'age_85_plus': ['PCT005025', 'PCT005049'],
+        }),
+    },
+}
 
 # 2020 DHC P1 (total population), P18 (group quarters population),
 # H1 (housing units) and H3 (occupancy status), used for county totals.

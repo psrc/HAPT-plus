@@ -1,0 +1,196 @@
+county_id,county,income_level,total_hh,renter_hh,renter_cost_burden_over_30
+53001,Adams County,0-30%,795,470,245
+53001,Adams County,>30-50%,640,260,160
+53001,Adams County,>50-80%,1185,565,190
+53001,Adams County,>80-100%,530,215,10
+53001,Adams County,>100%,2725,635,0
+53003,Asotin County,0-30%,805,365,220
+53003,Asotin County,>30-50%,1235,650,430
+53003,Asotin County,>50-80%,1490,675,235
+53003,Asotin County,>80-100%,960,250,55
+53003,Asotin County,>100%,4680,780,10
+53005,Benton County,0-30%,6735,3975,3095
+53005,Benton County,>30-50%,7370,4545,3735
+53005,Benton County,>50-80%,10265,4325,2055
+53005,Benton County,>80-100%,6815,2375,285
+53005,Benton County,>100%,39805,7245,285
+53007,Chelan County,0-30%,2450,1085,635
+53007,Chelan County,>30-50%,2790,1345,1015
+53007,Chelan County,>50-80%,4455,2360,1155
+53007,Chelan County,>80-100%,2925,1290,345
+53007,Chelan County,>100%,15420,3505,85
+53009,Clallam County,0-30%,3515,1755,1315
+53009,Clallam County,>30-50%,4225,1870,1410
+53009,Clallam County,>50-80%,5465,2180,1210
+53009,Clallam County,>80-100%,3435,1135,260
+53009,Clallam County,>100%,16090,2665,240
+53011,Clark County,0-30%,14775,9160,6940
+53011,Clark County,>30-50%,17095,9595,8480
+53011,Clark County,>50-80%,28130,13410,7580
+53011,Clark County,>80-100%,18930,7045,1570
+53011,Clark County,>100%,92595,18215,805
+53013,Columbia County,0-30%,190,105,69
+53013,Columbia County,>30-50%,260,90,50
+53013,Columbia County,>50-80%,235,75,35
+53013,Columbia County,>80-100%,165,30,0
+53013,Columbia County,>100%,910,250,0
+53015,Cowlitz County,0-30%,4490,2855,2380
+53015,Cowlitz County,>30-50%,4535,2775,2375
+53015,Cowlitz County,>50-80%,7260,3255,1570
+53015,Cowlitz County,>80-100%,3875,1440,245
+53015,Cowlitz County,>100%,21235,3735,150
+53017,Douglas County,0-30%,1020,610,400
+53017,Douglas County,>30-50%,1375,615,440
+53017,Douglas County,>50-80%,2495,1045,395
+53017,Douglas County,>80-100%,1490,565,60
+53017,Douglas County,>100%,8685,1725,95
+53019,Ferry County,0-30%,530,280,125
+53019,Ferry County,>30-50%,350,160,95
+53019,Ferry County,>50-80%,635,205,40
+53019,Ferry County,>80-100%,365,45,0
+53019,Ferry County,>100%,1225,145,4
+53021,Franklin County,0-30%,2545,1525,1250
+53021,Franklin County,>30-50%,2690,1465,1040
+53021,Franklin County,>50-80%,5320,2220,670
+53021,Franklin County,>80-100%,2805,1060,95
+53021,Franklin County,>100%,12960,1975,65
+53023,Garfield County,0-30%,90,65,60
+53023,Garfield County,>30-50%,105,75,55
+53023,Garfield County,>50-80%,205,65,14
+53023,Garfield County,>80-100%,84,4,0
+53023,Garfield County,>100%,510,90,0
+53025,Grant County,0-30%,2540,1520,940
+53025,Grant County,>30-50%,3520,1840,1135
+53025,Grant County,>50-80%,5565,3050,920
+53025,Grant County,>80-100%,3015,1440,145
+53025,Grant County,>100%,16005,3855,15
+53027,Grays Harbor County,0-30%,3345,1950,1495
+53027,Grays Harbor County,>30-50%,3560,2065,1625
+53027,Grays Harbor County,>50-80%,5095,2245,835
+53027,Grays Harbor County,>80-100%,2885,935,160
+53027,Grays Harbor County,>100%,13375,2350,60
+53029,Island County,0-30%,2980,1465,915
+53029,Island County,>30-50%,3035,1500,1295
+53029,Island County,>50-80%,5075,2275,1510
+53029,Island County,>80-100%,4040,1605,520
+53029,Island County,>100%,19240,3710,350
+53031,Jefferson County,0-30%,1690,855,600
+53031,Jefferson County,>30-50%,1355,500,345
+53031,Jefferson County,>50-80%,2330,870,415
+53031,Jefferson County,>80-100%,1385,425,80
+53031,Jefferson County,>100%,7470,1150,135
+53033,King County,0-30%,105235,76760,58435
+53033,King County,>30-50%,85540,51850,42665
+53033,King County,>50-80%,90935,49260,28900
+53033,King County,>80-100%,76620,38620,13515
+53033,King County,>100%,507300,154695,11040
+53035,Kitsap County,0-30%,10415,6470,4640
+53035,Kitsap County,>30-50%,9280,5060,4090
+53035,Kitsap County,>50-80%,15925,7135,4260
+53035,Kitsap County,>80-100%,10800,3905,905
+53035,Kitsap County,>100%,55235,11395,505
+53037,Kittitas County,0-30%,2775,2210,1765
+53037,Kittitas County,>30-50%,2105,1465,1300
+53037,Kittitas County,>50-80%,2615,1370,650
+53037,Kittitas County,>80-100%,2015,780,119
+53037,Kittitas County,>100%,8495,1820,70
+53039,Klickitat County,0-30%,805,575,365
+53039,Klickitat County,>30-50%,910,510,430
+53039,Klickitat County,>50-80%,1640,615,344
+53039,Klickitat County,>80-100%,565,110,4
+53039,Klickitat County,>100%,4625,1070,80
+53041,Lewis County,0-30%,3250,1945,1445
+53041,Lewis County,>30-50%,3380,1520,1240
+53041,Lewis County,>50-80%,5660,2065,1120
+53041,Lewis County,>80-100%,3170,1075,265
+53041,Lewis County,>100%,14800,2560,120
+53043,Lincoln County,0-30%,420,145,95
+53043,Lincoln County,>30-50%,480,185,120
+53043,Lincoln County,>50-80%,715,195,25
+53043,Lincoln County,>80-100%,520,110,10
+53043,Lincoln County,>100%,2360,305,0
+53045,Mason County,0-30%,2385,1115,800
+53045,Mason County,>30-50%,2620,1110,885
+53045,Mason County,>50-80%,3585,935,600
+53045,Mason County,>80-100%,2000,480,105
+53045,Mason County,>100%,12950,1865,80
+53047,Okanogan County,0-30%,2450,1555,940
+53047,Okanogan County,>30-50%,2355,1065,605
+53047,Okanogan County,>50-80%,3150,1435,380
+53047,Okanogan County,>80-100%,1825,570,20
+53047,Okanogan County,>100%,7745,1300,4
+53049,Pacific County,0-30%,1150,530,335
+53049,Pacific County,>30-50%,1355,445,270
+53049,Pacific County,>50-80%,1515,370,205
+53049,Pacific County,>80-100%,860,125,4
+53049,Pacific County,>100%,4210,555,0
+53051,Pend Oreille County,0-30%,730,305,180
+53051,Pend Oreille County,>30-50%,590,225,165
+53051,Pend Oreille County,>50-80%,1125,280,165
+53051,Pend Oreille County,>80-100%,590,105,4
+53051,Pend Oreille County,>100%,2740,320,4
+53053,Pierce County,0-30%,31160,21035,15955
+53053,Pierce County,>30-50%,28865,17965,16150
+53053,Pierce County,>50-80%,51475,27405,16885
+53053,Pierce County,>80-100%,34040,15500,4925
+53053,Pierce County,>100%,172160,39905,2560
+53055,San Juan County,0-30%,845,385,255
+53055,San Juan County,>30-50%,945,350,250
+53055,San Juan County,>50-80%,1200,430,195
+53055,San Juan County,>80-100%,780,225,60
+53055,San Juan County,>100%,4255,710,24
+53057,Skagit County,0-30%,4955,3175,2300
+53057,Skagit County,>30-50%,4520,2265,2000
+53057,Skagit County,>50-80%,7670,3315,2000
+53057,Skagit County,>80-100%,5215,2070,495
+53057,Skagit County,>100%,25580,4735,290
+53059,Skamania County,0-30%,670,400,305
+53059,Skamania County,>30-50%,605,230,94
+53059,Skamania County,>50-80%,740,250,80
+53059,Skamania County,>80-100%,565,125,10
+53059,Skamania County,>100%,2100,350,0
+53061,Snohomish County,0-30%,32625,20680,15435
+53061,Snohomish County,>30-50%,31655,16975,13860
+53061,Snohomish County,>50-80%,35615,16390,8995
+53061,Snohomish County,>80-100%,31940,12145,3205
+53061,Snohomish County,>100%,157905,30010,1425
+53063,Spokane County,0-30%,22200,15480,11845
+53063,Spokane County,>30-50%,21800,13110,11040
+53063,Spokane County,>50-80%,33445,16625,8575
+53063,Spokane County,>80-100%,20500,8875,1925
+53063,Spokane County,>100%,100545,20060,910
+53065,Stevens County,0-30%,2225,1115,790
+53065,Stevens County,>30-50%,2015,755,475
+53065,Stevens County,>50-80%,3010,865,235
+53065,Stevens County,>80-100%,1775,370,25
+53065,Stevens County,>100%,8410,810,10
+53067,Thurston County,0-30%,10505,6415,5075
+53067,Thurston County,>30-50%,9495,5510,5025
+53067,Thurston County,>50-80%,16555,8860,5810
+53067,Thurston County,>80-100%,11680,5090,1560
+53067,Thurston County,>100%,59835,13405,605
+53069,Wahkiakum County,0-30%,140,55,49
+53069,Wahkiakum County,>30-50%,160,50,45
+53069,Wahkiakum County,>50-80%,350,80,25
+53069,Wahkiakum County,>80-100%,145,20,0
+53069,Wahkiakum County,>100%,1050,60,0
+53071,Walla Walla County,0-30%,2450,1615,1480
+53071,Walla Walla County,>30-50%,2315,1340,1160
+53071,Walla Walla County,>50-80%,3535,1635,785
+53071,Walla Walla County,>80-100%,2330,915,170
+53071,Walla Walla County,>100%,11675,2400,235
+53073,Whatcom County,0-30%,10430,7220,6010
+53073,Whatcom County,>30-50%,9520,5920,4985
+53073,Whatcom County,>50-80%,13425,6300,3755
+53073,Whatcom County,>80-100%,8655,3590,1075
+53073,Whatcom County,>100%,42980,9260,495
+53075,Whitman County,0-30%,4040,3590,2935
+53075,Whitman County,>30-50%,2570,2090,1625
+53075,Whitman County,>50-80%,2675,1760,630
+53075,Whitman County,>80-100%,1605,885,144
+53075,Whitman County,>100%,7020,1860,20
+53077,Yakima County,0-30%,8620,5495,3925
+53077,Yakima County,>30-50%,10425,6125,4600
+53077,Yakima County,>50-80%,15790,7095,2460
+53077,Yakima County,>80-100%,9250,3705,415
+53077,Yakima County,>100%,38220,7880,390
