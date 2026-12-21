@@ -1,781 +1,1561 @@
-county_id,county,rent_level,income_level,renter_hh
-53001,Adams County,0-30%,0-30%,195
-53001,Adams County,0-30%,>30-50%,65
-53001,Adams County,0-30%,>50-80%,120
-53001,Adams County,0-30%,>80-100%,50
-53001,Adams County,0-30%,>100%,75
-53001,Adams County,>30-50%,0-30%,145
-53001,Adams County,>30-50%,>30-50%,80
-53001,Adams County,>30-50%,>50-80%,145
-53001,Adams County,>30-50%,>80-100%,50
-53001,Adams County,>30-50%,>100%,80
-53001,Adams County,>50-80%,0-30%,110
-53001,Adams County,>50-80%,>30-50%,70
-53001,Adams County,>50-80%,>50-80%,275
-53001,Adams County,>50-80%,>80-100%,105
-53001,Adams County,>50-80%,>100%,370
-53001,Adams County,>80%,0-30%,4
-53001,Adams County,>80%,>30-50%,30
-53001,Adams County,>80%,>50-80%,20
-53001,Adams County,>80%,>80-100%,10
-53001,Adams County,>80%,>100%,105
-53003,Asotin County,0-30%,0-30%,80
-53003,Asotin County,0-30%,>30-50%,140
-53003,Asotin County,0-30%,>50-80%,30
-53003,Asotin County,0-30%,>80-100%,10
-53003,Asotin County,0-30%,>100%,20
-53003,Asotin County,>30-50%,0-30%,100
-53003,Asotin County,>30-50%,>30-50%,275
-53003,Asotin County,>30-50%,>50-80%,175
-53003,Asotin County,>30-50%,>80-100%,40
-53003,Asotin County,>30-50%,>100%,120
-53003,Asotin County,>50-80%,0-30%,160
-53003,Asotin County,>50-80%,>30-50%,205
-53003,Asotin County,>50-80%,>50-80%,410
-53003,Asotin County,>50-80%,>80-100%,200
-53003,Asotin County,>50-80%,>100%,470
-53003,Asotin County,>80%,0-30%,0
-53003,Asotin County,>80%,>30-50%,25
-53003,Asotin County,>80%,>50-80%,55
-53003,Asotin County,>80%,>80-100%,0
-53003,Asotin County,>80%,>100%,170
-53005,Benton County,0-30%,0-30%,880
-53005,Benton County,0-30%,>30-50%,500
-53005,Benton County,0-30%,>50-80%,245
-53005,Benton County,0-30%,>80-100%,330
-53005,Benton County,0-30%,>100%,345
-53005,Benton County,>30-50%,0-30%,715
-53005,Benton County,>30-50%,>30-50%,960
-53005,Benton County,>30-50%,>50-80%,995
-53005,Benton County,>30-50%,>80-100%,250
-53005,Benton County,>30-50%,>100%,705
-53005,Benton County,>50-80%,0-30%,2090
-53005,Benton County,>50-80%,>30-50%,2595
-53005,Benton County,>50-80%,>50-80%,2475
-53005,Benton County,>50-80%,>80-100%,1560
-53005,Benton County,>50-80%,>100%,3975
-53005,Benton County,>80%,0-30%,130
-53005,Benton County,>80%,>30-50%,285
-53005,Benton County,>80%,>50-80%,520
-53005,Benton County,>80%,>80-100%,210
-53005,Benton County,>80%,>100%,2100
-53007,Chelan County,0-30%,0-30%,390
-53007,Chelan County,0-30%,>30-50%,165
-53007,Chelan County,0-30%,>50-80%,285
-53007,Chelan County,0-30%,>80-100%,275
-53007,Chelan County,0-30%,>100%,390
-53007,Chelan County,>30-50%,0-30%,175
-53007,Chelan County,>30-50%,>30-50%,400
-53007,Chelan County,>30-50%,>50-80%,345
-53007,Chelan County,>30-50%,>80-100%,125
-53007,Chelan County,>30-50%,>100%,405
-53007,Chelan County,>50-80%,0-30%,335
-53007,Chelan County,>50-80%,>30-50%,595
-53007,Chelan County,>50-80%,>50-80%,1210
-53007,Chelan County,>50-80%,>80-100%,540
-53007,Chelan County,>50-80%,>100%,1575
-53007,Chelan County,>80%,0-30%,130
-53007,Chelan County,>80%,>30-50%,150
-53007,Chelan County,>80%,>50-80%,460
-53007,Chelan County,>80%,>80-100%,330
-53007,Chelan County,>80%,>100%,1125
-53009,Clallam County,0-30%,0-30%,665
-53009,Clallam County,0-30%,>30-50%,265
-53009,Clallam County,0-30%,>50-80%,220
-53009,Clallam County,0-30%,>80-100%,70
-53009,Clallam County,0-30%,>100%,215
-53009,Clallam County,>30-50%,0-30%,280
-53009,Clallam County,>30-50%,>30-50%,430
-53009,Clallam County,>30-50%,>50-80%,360
-53009,Clallam County,>30-50%,>80-100%,110
-53009,Clallam County,>30-50%,>100%,215
-53009,Clallam County,>50-80%,0-30%,655
-53009,Clallam County,>50-80%,>30-50%,775
-53009,Clallam County,>50-80%,>50-80%,1105
-53009,Clallam County,>50-80%,>80-100%,655
-53009,Clallam County,>50-80%,>100%,1140
-53009,Clallam County,>80%,0-30%,110
-53009,Clallam County,>80%,>30-50%,345
-53009,Clallam County,>80%,>50-80%,460
-53009,Clallam County,>80%,>80-100%,290
-53009,Clallam County,>80%,>100%,1040
-53011,Clark County,0-30%,0-30%,2590
-53011,Clark County,0-30%,>30-50%,680
-53011,Clark County,0-30%,>50-80%,510
-53011,Clark County,0-30%,>80-100%,220
-53011,Clark County,0-30%,>100%,560
-53011,Clark County,>30-50%,0-30%,1625
-53011,Clark County,>30-50%,>30-50%,1670
-53011,Clark County,>30-50%,>50-80%,1730
-53011,Clark County,>30-50%,>80-100%,580
-53011,Clark County,>30-50%,>100%,625
-53011,Clark County,>50-80%,0-30%,3830
-53011,Clark County,>50-80%,>30-50%,5470
-53011,Clark County,>50-80%,>50-80%,8310
-53011,Clark County,>50-80%,>80-100%,4100
-53011,Clark County,>50-80%,>100%,9580
-53011,Clark County,>80%,0-30%,755
-53011,Clark County,>80%,>30-50%,1415
-53011,Clark County,>80%,>50-80%,2615
-53011,Clark County,>80%,>80-100%,2075
-53011,Clark County,>80%,>100%,7060
-53013,Columbia County,0-30%,0-30%,45
-53013,Columbia County,0-30%,>30-50%,15
-53013,Columbia County,0-30%,>50-80%,4
-53013,Columbia County,0-30%,>80-100%,4
-53013,Columbia County,0-30%,>100%,35
-53013,Columbia County,>30-50%,0-30%,25
-53013,Columbia County,>30-50%,>30-50%,55
-53013,Columbia County,>30-50%,>50-80%,25
-53013,Columbia County,>30-50%,>80-100%,4
-53013,Columbia County,>30-50%,>100%,40
-53013,Columbia County,>50-80%,0-30%,30
-53013,Columbia County,>50-80%,>30-50%,15
-53013,Columbia County,>50-80%,>50-80%,45
-53013,Columbia County,>50-80%,>80-100%,25
-53013,Columbia County,>50-80%,>100%,155
-53013,Columbia County,>80%,0-30%,0
-53013,Columbia County,>80%,>30-50%,0
-53013,Columbia County,>80%,>50-80%,0
-53013,Columbia County,>80%,>80-100%,0
-53013,Columbia County,>80%,>100%,20
-53015,Cowlitz County,0-30%,0-30%,665
-53015,Cowlitz County,0-30%,>30-50%,235
-53015,Cowlitz County,0-30%,>50-80%,225
-53015,Cowlitz County,0-30%,>80-100%,95
-53015,Cowlitz County,0-30%,>100%,170
-53015,Cowlitz County,>30-50%,0-30%,580
-53015,Cowlitz County,>30-50%,>30-50%,745
-53015,Cowlitz County,>30-50%,>50-80%,730
-53015,Cowlitz County,>30-50%,>80-100%,155
-53015,Cowlitz County,>30-50%,>100%,330
-53015,Cowlitz County,>50-80%,0-30%,1245
-53015,Cowlitz County,>50-80%,>30-50%,1550
-53015,Cowlitz County,>50-80%,>50-80%,1810
-53015,Cowlitz County,>50-80%,>80-100%,905
-53015,Cowlitz County,>50-80%,>100%,1815
-53015,Cowlitz County,>80%,0-30%,150
-53015,Cowlitz County,>80%,>30-50%,175
-53015,Cowlitz County,>80%,>50-80%,340
-53015,Cowlitz County,>80%,>80-100%,245
-53015,Cowlitz County,>80%,>100%,1375
-53017,Douglas County,0-30%,0-30%,200
-53017,Douglas County,0-30%,>30-50%,115
-53017,Douglas County,0-30%,>50-80%,140
-53017,Douglas County,0-30%,>80-100%,65
-53017,Douglas County,0-30%,>100%,400
-53017,Douglas County,>30-50%,0-30%,170
-53017,Douglas County,>30-50%,>30-50%,155
-53017,Douglas County,>30-50%,>50-80%,210
-53017,Douglas County,>30-50%,>80-100%,10
-53017,Douglas County,>30-50%,>100%,70
-53017,Douglas County,>50-80%,0-30%,130
-53017,Douglas County,>50-80%,>30-50%,320
-53017,Douglas County,>50-80%,>50-80%,615
-53017,Douglas County,>50-80%,>80-100%,345
-53017,Douglas County,>50-80%,>100%,815
-53017,Douglas County,>80%,0-30%,90
-53017,Douglas County,>80%,>30-50%,25
-53017,Douglas County,>80%,>50-80%,75
-53017,Douglas County,>80%,>80-100%,130
-53017,Douglas County,>80%,>100%,385
-53019,Ferry County,0-30%,0-30%,120
-53019,Ferry County,0-30%,>30-50%,50
-53019,Ferry County,0-30%,>50-80%,50
-53019,Ferry County,0-30%,>80-100%,10
-53019,Ferry County,0-30%,>100%,15
-53019,Ferry County,>30-50%,0-30%,60
-53019,Ferry County,>30-50%,>30-50%,55
-53019,Ferry County,>30-50%,>50-80%,100
-53019,Ferry County,>30-50%,>80-100%,30
-53019,Ferry County,>30-50%,>100%,25
-53019,Ferry County,>50-80%,0-30%,25
-53019,Ferry County,>50-80%,>30-50%,20
-53019,Ferry County,>50-80%,>50-80%,55
-53019,Ferry County,>50-80%,>80-100%,0
-53019,Ferry County,>50-80%,>100%,90
-53019,Ferry County,>80%,0-30%,10
-53019,Ferry County,>80%,>30-50%,15
-53019,Ferry County,>80%,>50-80%,0
-53019,Ferry County,>80%,>80-100%,0
-53019,Ferry County,>80%,>100%,10
-53021,Franklin County,0-30%,0-30%,340
-53021,Franklin County,0-30%,>30-50%,130
-53021,Franklin County,0-30%,>50-80%,185
-53021,Franklin County,0-30%,>80-100%,150
-53021,Franklin County,0-30%,>100%,165
-53021,Franklin County,>30-50%,0-30%,505
-53021,Franklin County,>30-50%,>30-50%,660
-53021,Franklin County,>30-50%,>50-80%,570
-53021,Franklin County,>30-50%,>80-100%,260
-53021,Franklin County,>30-50%,>100%,460
-53021,Franklin County,>50-80%,0-30%,430
-53021,Franklin County,>50-80%,>30-50%,540
-53021,Franklin County,>50-80%,>50-80%,1355
-53021,Franklin County,>50-80%,>80-100%,540
-53021,Franklin County,>50-80%,>100%,975
-53021,Franklin County,>80%,0-30%,115
-53021,Franklin County,>80%,>30-50%,90
-53021,Franklin County,>80%,>50-80%,110
-53021,Franklin County,>80%,>80-100%,95
-53021,Franklin County,>80%,>100%,370
-53023,Garfield County,0-30%,0-30%,4
-53023,Garfield County,0-30%,>30-50%,15
-53023,Garfield County,0-30%,>50-80%,10
-53023,Garfield County,0-30%,>80-100%,0
-53023,Garfield County,0-30%,>100%,25
-53023,Garfield County,>30-50%,0-30%,40
-53023,Garfield County,>30-50%,>30-50%,50
-53023,Garfield County,>30-50%,>50-80%,20
-53023,Garfield County,>30-50%,>80-100%,0
-53023,Garfield County,>30-50%,>100%,50
-53023,Garfield County,>50-80%,0-30%,15
-53023,Garfield County,>50-80%,>30-50%,10
-53023,Garfield County,>50-80%,>50-80%,20
-53023,Garfield County,>50-80%,>80-100%,4
-53023,Garfield County,>50-80%,>100%,10
-53023,Garfield County,>80%,0-30%,0
-53023,Garfield County,>80%,>30-50%,0
-53023,Garfield County,>80%,>50-80%,15
-53023,Garfield County,>80%,>80-100%,0
-53023,Garfield County,>80%,>100%,0
-53025,Grant County,0-30%,0-30%,510
-53025,Grant County,0-30%,>30-50%,260
-53025,Grant County,0-30%,>50-80%,390
-53025,Grant County,0-30%,>80-100%,295
-53025,Grant County,0-30%,>100%,585
-53025,Grant County,>30-50%,0-30%,520
-53025,Grant County,>30-50%,>30-50%,745
-53025,Grant County,>30-50%,>50-80%,1040
-53025,Grant County,>30-50%,>80-100%,205
-53025,Grant County,>30-50%,>100%,600
-53025,Grant County,>50-80%,0-30%,260
-53025,Grant County,>50-80%,>30-50%,580
-53025,Grant County,>50-80%,>50-80%,1315
-53025,Grant County,>50-80%,>80-100%,805
-53025,Grant County,>50-80%,>100%,1940
-53025,Grant County,>80%,0-30%,165
-53025,Grant County,>80%,>30-50%,100
-53025,Grant County,>80%,>50-80%,200
-53025,Grant County,>80%,>80-100%,60
-53025,Grant County,>80%,>100%,730
-53027,Grays Harbor County,0-30%,0-30%,660
-53027,Grays Harbor County,0-30%,>30-50%,330
-53027,Grays Harbor County,0-30%,>50-80%,265
-53027,Grays Harbor County,0-30%,>80-100%,95
-53027,Grays Harbor County,0-30%,>100%,150
-53027,Grays Harbor County,>30-50%,0-30%,555
-53027,Grays Harbor County,>30-50%,>30-50%,485
-53027,Grays Harbor County,>30-50%,>50-80%,550
-53027,Grays Harbor County,>30-50%,>80-100%,60
-53027,Grays Harbor County,>30-50%,>100%,320
-53027,Grays Harbor County,>50-80%,0-30%,555
-53027,Grays Harbor County,>50-80%,>30-50%,1045
-53027,Grays Harbor County,>50-80%,>50-80%,1160
-53027,Grays Harbor County,>50-80%,>80-100%,705
-53027,Grays Harbor County,>50-80%,>100%,1285
-53027,Grays Harbor County,>80%,0-30%,85
-53027,Grays Harbor County,>80%,>30-50%,115
-53027,Grays Harbor County,>80%,>50-80%,215
-53027,Grays Harbor County,>80%,>80-100%,55
-53027,Grays Harbor County,>80%,>100%,595
-53029,Island County,0-30%,0-30%,445
-53029,Island County,0-30%,>30-50%,160
-53029,Island County,0-30%,>50-80%,230
-53029,Island County,0-30%,>80-100%,60
-53029,Island County,0-30%,>100%,170
-53029,Island County,>30-50%,0-30%,145
-53029,Island County,>30-50%,>30-50%,220
-53029,Island County,>30-50%,>50-80%,205
-53029,Island County,>30-50%,>80-100%,265
-53029,Island County,>30-50%,>100%,260
-53029,Island County,>50-80%,0-30%,640
-53029,Island County,>50-80%,>30-50%,845
-53029,Island County,>50-80%,>50-80%,1345
-53029,Island County,>50-80%,>80-100%,775
-53029,Island County,>50-80%,>100%,1405
-53029,Island County,>80%,0-30%,210
-53029,Island County,>80%,>30-50%,190
-53029,Island County,>80%,>50-80%,445
-53029,Island County,>80%,>80-100%,505
-53029,Island County,>80%,>100%,1840
-53031,Jefferson County,0-30%,0-30%,370
-53031,Jefferson County,0-30%,>30-50%,140
-53031,Jefferson County,0-30%,>50-80%,55
-53031,Jefferson County,0-30%,>80-100%,0
-53031,Jefferson County,0-30%,>100%,115
-53031,Jefferson County,>30-50%,0-30%,80
-53031,Jefferson County,>30-50%,>30-50%,60
-53031,Jefferson County,>30-50%,>50-80%,235
-53031,Jefferson County,>30-50%,>80-100%,75
-53031,Jefferson County,>30-50%,>100%,110
-53031,Jefferson County,>50-80%,0-30%,230
-53031,Jefferson County,>50-80%,>30-50%,155
-53031,Jefferson County,>50-80%,>50-80%,470
-53031,Jefferson County,>50-80%,>80-100%,285
-53031,Jefferson County,>50-80%,>100%,485
-53031,Jefferson County,>80%,0-30%,160
-53031,Jefferson County,>80%,>30-50%,145
-53031,Jefferson County,>80%,>50-80%,110
-53031,Jefferson County,>80%,>80-100%,65
-53031,Jefferson County,>80%,>100%,430
-53033,King County,0-30%,0-30%,22235
-53033,King County,0-30%,>30-50%,4450
-53033,King County,0-30%,>50-80%,2890
-53033,King County,0-30%,>80-100%,1520
-53033,King County,0-30%,>100%,3265
-53033,King County,>30-50%,0-30%,15870
-53033,King County,>30-50%,>30-50%,14380
-53033,King County,>30-50%,>50-80%,9495
-53033,King County,>30-50%,>80-100%,5075
-53033,King County,>30-50%,>100%,7705
-53033,King County,>50-80%,0-30%,18560
-53033,King County,>50-80%,>30-50%,18470
-53033,King County,>50-80%,>50-80%,19165
-53033,King County,>50-80%,>80-100%,14810
-53033,King County,>50-80%,>100%,32000
-53033,King County,>80%,0-30%,15900
-53033,King County,>80%,>30-50%,12765
-53033,King County,>80%,>50-80%,16345
-53033,King County,>80%,>80-100%,16635
-53033,King County,>80%,>100%,110145
-53035,Kitsap County,0-30%,0-30%,2200
-53035,Kitsap County,0-30%,>30-50%,680
-53035,Kitsap County,0-30%,>50-80%,435
-53035,Kitsap County,0-30%,>80-100%,220
-53035,Kitsap County,0-30%,>100%,335
-53035,Kitsap County,>30-50%,0-30%,1020
-53035,Kitsap County,>30-50%,>30-50%,1135
-53035,Kitsap County,>30-50%,>50-80%,940
-53035,Kitsap County,>30-50%,>80-100%,305
-53035,Kitsap County,>30-50%,>100%,625
-53035,Kitsap County,>50-80%,0-30%,2535
-53035,Kitsap County,>50-80%,>30-50%,2580
-53035,Kitsap County,>50-80%,>50-80%,4425
-53035,Kitsap County,>50-80%,>80-100%,2420
-53035,Kitsap County,>50-80%,>100%,5505
-53035,Kitsap County,>80%,0-30%,590
-53035,Kitsap County,>80%,>30-50%,570
-53035,Kitsap County,>80%,>50-80%,1280
-53035,Kitsap County,>80%,>80-100%,890
-53035,Kitsap County,>80%,>100%,4860
-53037,Kittitas County,0-30%,0-30%,335
-53037,Kittitas County,0-30%,>30-50%,40
-53037,Kittitas County,0-30%,>50-80%,175
-53037,Kittitas County,0-30%,>80-100%,55
-53037,Kittitas County,0-30%,>100%,125
-53037,Kittitas County,>30-50%,0-30%,665
-53037,Kittitas County,>30-50%,>30-50%,495
-53037,Kittitas County,>30-50%,>50-80%,265
-53037,Kittitas County,>30-50%,>80-100%,130
-53037,Kittitas County,>30-50%,>100%,130
-53037,Kittitas County,>50-80%,0-30%,1010
-53037,Kittitas County,>50-80%,>30-50%,605
-53037,Kittitas County,>50-80%,>50-80%,555
-53037,Kittitas County,>50-80%,>80-100%,430
-53037,Kittitas County,>50-80%,>100%,1090
-53037,Kittitas County,>80%,0-30%,125
-53037,Kittitas County,>80%,>30-50%,255
-53037,Kittitas County,>80%,>50-80%,290
-53037,Kittitas County,>80%,>80-100%,170
-53037,Kittitas County,>80%,>100%,475
-53039,Klickitat County,0-30%,0-30%,235
-53039,Klickitat County,0-30%,>30-50%,70
-53039,Klickitat County,0-30%,>50-80%,65
-53039,Klickitat County,0-30%,>80-100%,20
-53039,Klickitat County,0-30%,>100%,185
-53039,Klickitat County,>30-50%,0-30%,140
-53039,Klickitat County,>30-50%,>30-50%,255
-53039,Klickitat County,>30-50%,>50-80%,125
-53039,Klickitat County,>30-50%,>80-100%,10
-53039,Klickitat County,>30-50%,>100%,30
-53039,Klickitat County,>50-80%,0-30%,200
-53039,Klickitat County,>50-80%,>30-50%,175
-53039,Klickitat County,>50-80%,>50-80%,350
-53039,Klickitat County,>50-80%,>80-100%,80
-53039,Klickitat County,>50-80%,>100%,385
-53039,Klickitat County,>80%,0-30%,0
-53039,Klickitat County,>80%,>30-50%,10
-53039,Klickitat County,>80%,>50-80%,70
-53039,Klickitat County,>80%,>80-100%,4
-53039,Klickitat County,>80%,>100%,390
-53041,Lewis County,0-30%,0-30%,670
-53041,Lewis County,0-30%,>30-50%,195
-53041,Lewis County,0-30%,>50-80%,160
-53041,Lewis County,0-30%,>80-100%,90
-53041,Lewis County,0-30%,>100%,245
-53041,Lewis County,>30-50%,0-30%,415
-53041,Lewis County,>30-50%,>30-50%,375
-53041,Lewis County,>30-50%,>50-80%,315
-53041,Lewis County,>30-50%,>80-100%,150
-53041,Lewis County,>30-50%,>100%,240
-53041,Lewis County,>50-80%,0-30%,625
-53041,Lewis County,>50-80%,>30-50%,720
-53041,Lewis County,>50-80%,>50-80%,1260
-53041,Lewis County,>50-80%,>80-100%,510
-53041,Lewis County,>50-80%,>100%,1325
-53041,Lewis County,>80%,0-30%,155
-53041,Lewis County,>80%,>30-50%,165
-53041,Lewis County,>80%,>50-80%,245
-53041,Lewis County,>80%,>80-100%,285
-53041,Lewis County,>80%,>100%,690
-53043,Lincoln County,0-30%,0-30%,50
-53043,Lincoln County,0-30%,>30-50%,65
-53043,Lincoln County,0-30%,>50-80%,60
-53043,Lincoln County,0-30%,>80-100%,45
-53043,Lincoln County,0-30%,>100%,65
-53043,Lincoln County,>30-50%,0-30%,45
-53043,Lincoln County,>30-50%,>30-50%,60
-53043,Lincoln County,>30-50%,>50-80%,85
-53043,Lincoln County,>30-50%,>80-100%,30
-53043,Lincoln County,>30-50%,>100%,85
-53043,Lincoln County,>50-80%,0-30%,45
-53043,Lincoln County,>50-80%,>30-50%,60
-53043,Lincoln County,>50-80%,>50-80%,45
-53043,Lincoln County,>50-80%,>80-100%,25
-53043,Lincoln County,>50-80%,>100%,115
-53043,Lincoln County,>80%,0-30%,0
-53043,Lincoln County,>80%,>30-50%,4
-53043,Lincoln County,>80%,>50-80%,4
-53043,Lincoln County,>80%,>80-100%,10
-53043,Lincoln County,>80%,>100%,35
-53045,Mason County,0-30%,0-30%,285
-53045,Mason County,0-30%,>30-50%,165
-53045,Mason County,0-30%,>50-80%,105
-53045,Mason County,0-30%,>80-100%,170
-53045,Mason County,0-30%,>100%,140
-53045,Mason County,>30-50%,0-30%,140
-53045,Mason County,>30-50%,>30-50%,125
-53045,Mason County,>30-50%,>50-80%,110
-53045,Mason County,>30-50%,>80-100%,35
-53045,Mason County,>30-50%,>100%,190
-53045,Mason County,>50-80%,0-30%,460
-53045,Mason County,>50-80%,>30-50%,485
-53045,Mason County,>50-80%,>50-80%,445
-53045,Mason County,>50-80%,>80-100%,155
-53045,Mason County,>50-80%,>100%,935
-53045,Mason County,>80%,0-30%,175
-53045,Mason County,>80%,>30-50%,280
-53045,Mason County,>80%,>50-80%,200
-53045,Mason County,>80%,>80-100%,120
-53045,Mason County,>80%,>100%,595
-53047,Okanogan County,0-30%,0-30%,595
-53047,Okanogan County,0-30%,>30-50%,350
-53047,Okanogan County,0-30%,>50-80%,460
-53047,Okanogan County,0-30%,>80-100%,155
-53047,Okanogan County,0-30%,>100%,280
-53047,Okanogan County,>30-50%,0-30%,500
-53047,Okanogan County,>30-50%,>30-50%,395
-53047,Okanogan County,>30-50%,>50-80%,300
-53047,Okanogan County,>30-50%,>80-100%,105
-53047,Okanogan County,>30-50%,>100%,265
-53047,Okanogan County,>50-80%,0-30%,310
-53047,Okanogan County,>50-80%,>30-50%,305
-53047,Okanogan County,>50-80%,>50-80%,615
-53047,Okanogan County,>50-80%,>80-100%,255
-53047,Okanogan County,>50-80%,>100%,600
-53047,Okanogan County,>80%,0-30%,45
-53047,Okanogan County,>80%,>30-50%,15
-53047,Okanogan County,>80%,>50-80%,60
-53047,Okanogan County,>80%,>80-100%,55
-53047,Okanogan County,>80%,>100%,130
-53049,Pacific County,0-30%,0-30%,360
-53049,Pacific County,0-30%,>30-50%,105
-53049,Pacific County,0-30%,>50-80%,35
-53049,Pacific County,0-30%,>80-100%,4
-53049,Pacific County,0-30%,>100%,100
-53049,Pacific County,>30-50%,0-30%,115
-53049,Pacific County,>30-50%,>30-50%,145
-53049,Pacific County,>30-50%,>50-80%,70
-53049,Pacific County,>30-50%,>80-100%,20
-53049,Pacific County,>30-50%,>100%,65
-53049,Pacific County,>50-80%,0-30%,50
-53049,Pacific County,>50-80%,>30-50%,150
-53049,Pacific County,>50-80%,>50-80%,250
-53049,Pacific County,>50-80%,>80-100%,75
-53049,Pacific County,>50-80%,>100%,355
-53049,Pacific County,>80%,0-30%,4
-53049,Pacific County,>80%,>30-50%,45
-53049,Pacific County,>80%,>50-80%,10
-53049,Pacific County,>80%,>80-100%,10
-53049,Pacific County,>80%,>100%,30
-53051,Pend Oreille County,0-30%,0-30%,150
-53051,Pend Oreille County,0-30%,>30-50%,35
-53051,Pend Oreille County,0-30%,>50-80%,60
-53051,Pend Oreille County,0-30%,>80-100%,10
-53051,Pend Oreille County,0-30%,>100%,50
-53051,Pend Oreille County,>30-50%,0-30%,65
-53051,Pend Oreille County,>30-50%,>30-50%,90
-53051,Pend Oreille County,>30-50%,>50-80%,15
-53051,Pend Oreille County,>30-50%,>80-100%,20
-53051,Pend Oreille County,>30-50%,>100%,125
-53051,Pend Oreille County,>50-80%,0-30%,70
-53051,Pend Oreille County,>50-80%,>30-50%,90
-53051,Pend Oreille County,>50-80%,>50-80%,135
-53051,Pend Oreille County,>50-80%,>80-100%,55
-53051,Pend Oreille County,>50-80%,>100%,115
-53051,Pend Oreille County,>80%,0-30%,0
-53051,Pend Oreille County,>80%,>30-50%,10
-53051,Pend Oreille County,>80%,>50-80%,50
-53051,Pend Oreille County,>80%,>80-100%,20
-53051,Pend Oreille County,>80%,>100%,15
-53053,Pierce County,0-30%,0-30%,4665
-53053,Pierce County,0-30%,>30-50%,1205
-53053,Pierce County,0-30%,>50-80%,1635
-53053,Pierce County,0-30%,>80-100%,375
-53053,Pierce County,0-30%,>100%,1110
-53053,Pierce County,>30-50%,0-30%,3760
-53053,Pierce County,>30-50%,>30-50%,2965
-53053,Pierce County,>30-50%,>50-80%,3020
-53053,Pierce County,>30-50%,>80-100%,1430
-53053,Pierce County,>30-50%,>100%,1925
-53053,Pierce County,>50-80%,0-30%,8490
-53053,Pierce County,>50-80%,>30-50%,9860
-53053,Pierce County,>50-80%,>50-80%,14940
-53053,Pierce County,>50-80%,>80-100%,8560
-53053,Pierce County,>50-80%,>100%,16920
-53053,Pierce County,>80%,0-30%,3415
-53053,Pierce County,>80%,>30-50%,3460
-53053,Pierce County,>80%,>50-80%,7305
-53053,Pierce County,>80%,>80-100%,4865
-53053,Pierce County,>80%,>100%,19430
-53055,San Juan County,0-30%,0-30%,105
-53055,San Juan County,0-30%,>30-50%,55
-53055,San Juan County,0-30%,>50-80%,75
-53055,San Juan County,0-30%,>80-100%,55
-53055,San Juan County,0-30%,>100%,95
-53055,San Juan County,>30-50%,0-30%,70
-53055,San Juan County,>30-50%,>30-50%,85
-53055,San Juan County,>30-50%,>50-80%,35
-53055,San Juan County,>30-50%,>80-100%,10
-53055,San Juan County,>30-50%,>100%,100
-53055,San Juan County,>50-80%,0-30%,135
-53055,San Juan County,>50-80%,>30-50%,150
-53055,San Juan County,>50-80%,>50-80%,240
-53055,San Juan County,>50-80%,>80-100%,75
-53055,San Juan County,>50-80%,>100%,230
-53055,San Juan County,>80%,0-30%,45
-53055,San Juan County,>80%,>30-50%,45
-53055,San Juan County,>80%,>50-80%,55
-53055,San Juan County,>80%,>80-100%,85
-53055,San Juan County,>80%,>100%,275
-53057,Skagit County,0-30%,0-30%,890
-53057,Skagit County,0-30%,>30-50%,195
-53057,Skagit County,0-30%,>50-80%,325
-53057,Skagit County,0-30%,>80-100%,120
-53057,Skagit County,0-30%,>100%,255
-53057,Skagit County,>30-50%,0-30%,465
-53057,Skagit County,>30-50%,>30-50%,330
-53057,Skagit County,>30-50%,>50-80%,285
-53057,Skagit County,>30-50%,>80-100%,240
-53057,Skagit County,>30-50%,>100%,330
-53057,Skagit County,>50-80%,0-30%,1385
-53057,Skagit County,>50-80%,>30-50%,1180
-53057,Skagit County,>50-80%,>50-80%,1925
-53057,Skagit County,>50-80%,>80-100%,1215
-53057,Skagit County,>50-80%,>100%,1975
-53057,Skagit County,>80%,0-30%,335
-53057,Skagit County,>80%,>30-50%,435
-53057,Skagit County,>80%,>50-80%,650
-53057,Skagit County,>80%,>80-100%,455
-53057,Skagit County,>80%,>100%,2140
-53059,Skamania County,0-30%,0-30%,165
-53059,Skamania County,0-30%,>30-50%,70
-53059,Skamania County,0-30%,>50-80%,45
-53059,Skamania County,0-30%,>80-100%,20
-53059,Skamania County,0-30%,>100%,15
-53059,Skamania County,>30-50%,0-30%,130
-53059,Skamania County,>30-50%,>30-50%,105
-53059,Skamania County,>30-50%,>50-80%,70
-53059,Skamania County,>30-50%,>80-100%,35
-53059,Skamania County,>30-50%,>100%,125
-53059,Skamania County,>50-80%,0-30%,95
-53059,Skamania County,>50-80%,>30-50%,45
-53059,Skamania County,>50-80%,>50-80%,110
-53059,Skamania County,>50-80%,>80-100%,55
-53059,Skamania County,>50-80%,>100%,180
-53059,Skamania County,>80%,0-30%,10
-53059,Skamania County,>80%,>30-50%,0
-53059,Skamania County,>80%,>50-80%,4
-53059,Skamania County,>80%,>80-100%,4
-53059,Skamania County,>80%,>100%,25
-53061,Snohomish County,0-30%,0-30%,6375
-53061,Snohomish County,0-30%,>30-50%,1395
-53061,Snohomish County,0-30%,>50-80%,815
-53061,Snohomish County,0-30%,>80-100%,440
-53061,Snohomish County,0-30%,>100%,945
-53061,Snohomish County,>30-50%,0-30%,5740
-53061,Snohomish County,>30-50%,>30-50%,5125
-53061,Snohomish County,>30-50%,>50-80%,3840
-53061,Snohomish County,>30-50%,>80-100%,2135
-53061,Snohomish County,>30-50%,>100%,3245
-53061,Snohomish County,>50-80%,0-30%,5610
-53061,Snohomish County,>50-80%,>30-50%,6835
-53061,Snohomish County,>50-80%,>50-80%,7820
-53061,Snohomish County,>50-80%,>80-100%,5540
-53061,Snohomish County,>50-80%,>100%,11620
-53061,Snohomish County,>80%,0-30%,2275
-53061,Snohomish County,>80%,>30-50%,3010
-53061,Snohomish County,>80%,>50-80%,3750
-53061,Snohomish County,>80%,>80-100%,3860
-53061,Snohomish County,>80%,>100%,13920
-53063,Spokane County,0-30%,0-30%,3605
-53063,Spokane County,0-30%,>30-50%,1320
-53063,Spokane County,0-30%,>50-80%,615
-53063,Spokane County,0-30%,>80-100%,270
-53063,Spokane County,0-30%,>100%,805
-53063,Spokane County,>30-50%,0-30%,3800
-53063,Spokane County,>30-50%,>30-50%,3170
-53063,Spokane County,>30-50%,>50-80%,3100
-53063,Spokane County,>30-50%,>80-100%,1320
-53063,Spokane County,>30-50%,>100%,2055
-53063,Spokane County,>50-80%,0-30%,6110
-53063,Spokane County,>50-80%,>30-50%,7085
-53063,Spokane County,>50-80%,>50-80%,10405
-53063,Spokane County,>50-80%,>80-100%,5845
-53063,Spokane County,>50-80%,>100%,11600
-53063,Spokane County,>80%,0-30%,1250
-53063,Spokane County,>80%,>30-50%,1100
-53063,Spokane County,>80%,>50-80%,2245
-53063,Spokane County,>80%,>80-100%,1290
-53063,Spokane County,>80%,>100%,5215
-53065,Stevens County,0-30%,0-30%,345
-53065,Stevens County,0-30%,>30-50%,180
-53065,Stevens County,0-30%,>50-80%,115
-53065,Stevens County,0-30%,>80-100%,90
-53065,Stevens County,0-30%,>100%,130
-53065,Stevens County,>30-50%,0-30%,385
-53065,Stevens County,>30-50%,>30-50%,215
-53065,Stevens County,>30-50%,>50-80%,335
-53065,Stevens County,>30-50%,>80-100%,120
-53065,Stevens County,>30-50%,>100%,270
-53065,Stevens County,>50-80%,0-30%,225
-53065,Stevens County,>50-80%,>30-50%,270
-53065,Stevens County,>50-80%,>50-80%,355
-53065,Stevens County,>50-80%,>80-100%,130
-53065,Stevens County,>50-80%,>100%,330
-53065,Stevens County,>80%,0-30%,30
-53065,Stevens County,>80%,>30-50%,30
-53065,Stevens County,>80%,>50-80%,25
-53065,Stevens County,>80%,>80-100%,30
-53065,Stevens County,>80%,>100%,65
-53067,Thurston County,0-30%,0-30%,1235
-53067,Thurston County,0-30%,>30-50%,395
-53067,Thurston County,0-30%,>50-80%,435
-53067,Thurston County,0-30%,>80-100%,230
-53067,Thurston County,0-30%,>100%,405
-53067,Thurston County,>30-50%,0-30%,795
-53067,Thurston County,>30-50%,>30-50%,510
-53067,Thurston County,>30-50%,>50-80%,850
-53067,Thurston County,>30-50%,>80-100%,355
-53067,Thurston County,>30-50%,>100%,705
-53067,Thurston County,>50-80%,0-30%,3345
-53067,Thurston County,>50-80%,>30-50%,3770
-53067,Thurston County,>50-80%,>50-80%,5015
-53067,Thurston County,>50-80%,>80-100%,2785
-53067,Thurston County,>50-80%,>100%,5580
-53067,Thurston County,>80%,0-30%,860
-53067,Thurston County,>80%,>30-50%,730
-53067,Thurston County,>80%,>50-80%,2385
-53067,Thurston County,>80%,>80-100%,1640
-53067,Thurston County,>80%,>100%,6450
-53069,Wahkiakum County,0-30%,0-30%,10
-53069,Wahkiakum County,0-30%,>30-50%,4
-53069,Wahkiakum County,0-30%,>50-80%,4
-53069,Wahkiakum County,0-30%,>80-100%,10
-53069,Wahkiakum County,0-30%,>100%,4
-53069,Wahkiakum County,>30-50%,0-30%,30
-53069,Wahkiakum County,>30-50%,>30-50%,4
-53069,Wahkiakum County,>30-50%,>50-80%,20
-53069,Wahkiakum County,>30-50%,>80-100%,4
-53069,Wahkiakum County,>30-50%,>100%,10
-53069,Wahkiakum County,>50-80%,0-30%,15
-53069,Wahkiakum County,>50-80%,>30-50%,35
-53069,Wahkiakum County,>50-80%,>50-80%,55
-53069,Wahkiakum County,>50-80%,>80-100%,10
-53069,Wahkiakum County,>50-80%,>100%,50
-53069,Wahkiakum County,>80%,0-30%,0
-53069,Wahkiakum County,>80%,>30-50%,4
-53069,Wahkiakum County,>80%,>50-80%,0
-53069,Wahkiakum County,>80%,>80-100%,0
-53069,Wahkiakum County,>80%,>100%,0
-53071,Walla Walla County,0-30%,0-30%,205
-53071,Walla Walla County,0-30%,>30-50%,120
-53071,Walla Walla County,0-30%,>50-80%,80
-53071,Walla Walla County,0-30%,>80-100%,80
-53071,Walla Walla County,0-30%,>100%,125
-53071,Walla Walla County,>30-50%,0-30%,445
-53071,Walla Walla County,>30-50%,>30-50%,295
-53071,Walla Walla County,>30-50%,>50-80%,465
-53071,Walla Walla County,>30-50%,>80-100%,255
-53071,Walla Walla County,>30-50%,>100%,335
-53071,Walla Walla County,>50-80%,0-30%,775
-53071,Walla Walla County,>50-80%,>30-50%,535
-53071,Walla Walla County,>50-80%,>50-80%,660
-53071,Walla Walla County,>50-80%,>80-100%,370
-53071,Walla Walla County,>50-80%,>100%,1005
-53071,Walla Walla County,>80%,0-30%,130
-53071,Walla Walla County,>80%,>30-50%,200
-53071,Walla Walla County,>80%,>50-80%,325
-53071,Walla Walla County,>80%,>80-100%,170
-53071,Walla Walla County,>80%,>100%,840
-53073,Whatcom County,0-30%,0-30%,1445
-53073,Whatcom County,0-30%,>30-50%,575
-53073,Whatcom County,0-30%,>50-80%,325
-53073,Whatcom County,0-30%,>80-100%,275
-53073,Whatcom County,0-30%,>100%,375
-53073,Whatcom County,>30-50%,0-30%,1155
-53073,Whatcom County,>30-50%,>30-50%,1190
-53073,Whatcom County,>30-50%,>50-80%,630
-53073,Whatcom County,>30-50%,>80-100%,345
-53073,Whatcom County,>30-50%,>100%,595
-53073,Whatcom County,>50-80%,0-30%,3430
-53073,Whatcom County,>50-80%,>30-50%,2865
-53073,Whatcom County,>50-80%,>50-80%,3755
-53073,Whatcom County,>50-80%,>80-100%,1800
-53073,Whatcom County,>50-80%,>100%,4645
-53073,Whatcom County,>80%,0-30%,870
-53073,Whatcom County,>80%,>30-50%,1065
-53073,Whatcom County,>80%,>50-80%,1385
-53073,Whatcom County,>80%,>80-100%,980
-53073,Whatcom County,>80%,>100%,3525
-53075,Whitman County,0-30%,0-30%,365
-53075,Whitman County,0-30%,>30-50%,290
-53075,Whitman County,0-30%,>50-80%,130
-53075,Whitman County,0-30%,>80-100%,45
-53075,Whitman County,0-30%,>100%,250
-53075,Whitman County,>30-50%,0-30%,1435
-53075,Whitman County,>30-50%,>30-50%,605
-53075,Whitman County,>30-50%,>50-80%,645
-53075,Whitman County,>30-50%,>80-100%,240
-53075,Whitman County,>30-50%,>100%,360
-53075,Whitman County,>50-80%,0-30%,1345
-53075,Whitman County,>50-80%,>30-50%,900
-53075,Whitman County,>50-80%,>50-80%,760
-53075,Whitman County,>50-80%,>80-100%,520
-53075,Whitman County,>50-80%,>100%,890
-53075,Whitman County,>80%,0-30%,275
-53075,Whitman County,>80%,>30-50%,275
-53075,Whitman County,>80%,>50-80%,150
-53075,Whitman County,>80%,>80-100%,80
-53075,Whitman County,>80%,>100%,340
-53077,Yakima County,0-30%,0-30%,1480
-53077,Yakima County,0-30%,>30-50%,780
-53077,Yakima County,0-30%,>50-80%,520
-53077,Yakima County,0-30%,>80-100%,400
-53077,Yakima County,0-30%,>100%,865
-53077,Yakima County,>30-50%,0-30%,1480
-53077,Yakima County,>30-50%,>30-50%,1890
-53077,Yakima County,>30-50%,>50-80%,2015
-53077,Yakima County,>30-50%,>80-100%,555
-53077,Yakima County,>30-50%,>100%,800
-53077,Yakima County,>50-80%,0-30%,2010
-53077,Yakima County,>50-80%,>30-50%,2765
-53077,Yakima County,>50-80%,>50-80%,3770
-53077,Yakima County,>50-80%,>80-100%,2185
-53077,Yakima County,>50-80%,>100%,4005
-53077,Yakima County,>80%,0-30%,340
-53077,Yakima County,>80%,>30-50%,445
-53077,Yakima County,>80%,>50-80%,665
-53077,Yakima County,>80%,>80-100%,485
-53077,Yakima County,>80%,>100%,1960
+county_id,county,rent_level,income_level,renter_hh,base_year
+53001,Adams County,0-30%,0-30%,195,2020
+53001,Adams County,0-30%,>30-50%,65,2020
+53001,Adams County,0-30%,>50-80%,120,2020
+53001,Adams County,0-30%,>80-100%,50,2020
+53001,Adams County,0-30%,>100%,75,2020
+53001,Adams County,>30-50%,0-30%,145,2020
+53001,Adams County,>30-50%,>30-50%,80,2020
+53001,Adams County,>30-50%,>50-80%,145,2020
+53001,Adams County,>30-50%,>80-100%,50,2020
+53001,Adams County,>30-50%,>100%,80,2020
+53001,Adams County,>50-80%,0-30%,110,2020
+53001,Adams County,>50-80%,>30-50%,70,2020
+53001,Adams County,>50-80%,>50-80%,275,2020
+53001,Adams County,>50-80%,>80-100%,105,2020
+53001,Adams County,>50-80%,>100%,370,2020
+53001,Adams County,>80%,0-30%,4,2020
+53001,Adams County,>80%,>30-50%,30,2020
+53001,Adams County,>80%,>50-80%,20,2020
+53001,Adams County,>80%,>80-100%,10,2020
+53001,Adams County,>80%,>100%,105,2020
+53003,Asotin County,0-30%,0-30%,80,2020
+53003,Asotin County,0-30%,>30-50%,140,2020
+53003,Asotin County,0-30%,>50-80%,30,2020
+53003,Asotin County,0-30%,>80-100%,10,2020
+53003,Asotin County,0-30%,>100%,20,2020
+53003,Asotin County,>30-50%,0-30%,100,2020
+53003,Asotin County,>30-50%,>30-50%,275,2020
+53003,Asotin County,>30-50%,>50-80%,175,2020
+53003,Asotin County,>30-50%,>80-100%,40,2020
+53003,Asotin County,>30-50%,>100%,120,2020
+53003,Asotin County,>50-80%,0-30%,160,2020
+53003,Asotin County,>50-80%,>30-50%,205,2020
+53003,Asotin County,>50-80%,>50-80%,410,2020
+53003,Asotin County,>50-80%,>80-100%,200,2020
+53003,Asotin County,>50-80%,>100%,470,2020
+53003,Asotin County,>80%,0-30%,0,2020
+53003,Asotin County,>80%,>30-50%,25,2020
+53003,Asotin County,>80%,>50-80%,55,2020
+53003,Asotin County,>80%,>80-100%,0,2020
+53003,Asotin County,>80%,>100%,170,2020
+53005,Benton County,0-30%,0-30%,880,2020
+53005,Benton County,0-30%,>30-50%,500,2020
+53005,Benton County,0-30%,>50-80%,245,2020
+53005,Benton County,0-30%,>80-100%,330,2020
+53005,Benton County,0-30%,>100%,345,2020
+53005,Benton County,>30-50%,0-30%,715,2020
+53005,Benton County,>30-50%,>30-50%,960,2020
+53005,Benton County,>30-50%,>50-80%,995,2020
+53005,Benton County,>30-50%,>80-100%,250,2020
+53005,Benton County,>30-50%,>100%,705,2020
+53005,Benton County,>50-80%,0-30%,2090,2020
+53005,Benton County,>50-80%,>30-50%,2595,2020
+53005,Benton County,>50-80%,>50-80%,2475,2020
+53005,Benton County,>50-80%,>80-100%,1560,2020
+53005,Benton County,>50-80%,>100%,3975,2020
+53005,Benton County,>80%,0-30%,130,2020
+53005,Benton County,>80%,>30-50%,285,2020
+53005,Benton County,>80%,>50-80%,520,2020
+53005,Benton County,>80%,>80-100%,210,2020
+53005,Benton County,>80%,>100%,2100,2020
+53007,Chelan County,0-30%,0-30%,390,2020
+53007,Chelan County,0-30%,>30-50%,165,2020
+53007,Chelan County,0-30%,>50-80%,285,2020
+53007,Chelan County,0-30%,>80-100%,275,2020
+53007,Chelan County,0-30%,>100%,390,2020
+53007,Chelan County,>30-50%,0-30%,175,2020
+53007,Chelan County,>30-50%,>30-50%,400,2020
+53007,Chelan County,>30-50%,>50-80%,345,2020
+53007,Chelan County,>30-50%,>80-100%,125,2020
+53007,Chelan County,>30-50%,>100%,405,2020
+53007,Chelan County,>50-80%,0-30%,335,2020
+53007,Chelan County,>50-80%,>30-50%,595,2020
+53007,Chelan County,>50-80%,>50-80%,1210,2020
+53007,Chelan County,>50-80%,>80-100%,540,2020
+53007,Chelan County,>50-80%,>100%,1575,2020
+53007,Chelan County,>80%,0-30%,130,2020
+53007,Chelan County,>80%,>30-50%,150,2020
+53007,Chelan County,>80%,>50-80%,460,2020
+53007,Chelan County,>80%,>80-100%,330,2020
+53007,Chelan County,>80%,>100%,1125,2020
+53009,Clallam County,0-30%,0-30%,665,2020
+53009,Clallam County,0-30%,>30-50%,265,2020
+53009,Clallam County,0-30%,>50-80%,220,2020
+53009,Clallam County,0-30%,>80-100%,70,2020
+53009,Clallam County,0-30%,>100%,215,2020
+53009,Clallam County,>30-50%,0-30%,280,2020
+53009,Clallam County,>30-50%,>30-50%,430,2020
+53009,Clallam County,>30-50%,>50-80%,360,2020
+53009,Clallam County,>30-50%,>80-100%,110,2020
+53009,Clallam County,>30-50%,>100%,215,2020
+53009,Clallam County,>50-80%,0-30%,655,2020
+53009,Clallam County,>50-80%,>30-50%,775,2020
+53009,Clallam County,>50-80%,>50-80%,1105,2020
+53009,Clallam County,>50-80%,>80-100%,655,2020
+53009,Clallam County,>50-80%,>100%,1140,2020
+53009,Clallam County,>80%,0-30%,110,2020
+53009,Clallam County,>80%,>30-50%,345,2020
+53009,Clallam County,>80%,>50-80%,460,2020
+53009,Clallam County,>80%,>80-100%,290,2020
+53009,Clallam County,>80%,>100%,1040,2020
+53011,Clark County,0-30%,0-30%,2590,2020
+53011,Clark County,0-30%,>30-50%,680,2020
+53011,Clark County,0-30%,>50-80%,510,2020
+53011,Clark County,0-30%,>80-100%,220,2020
+53011,Clark County,0-30%,>100%,560,2020
+53011,Clark County,>30-50%,0-30%,1625,2020
+53011,Clark County,>30-50%,>30-50%,1670,2020
+53011,Clark County,>30-50%,>50-80%,1730,2020
+53011,Clark County,>30-50%,>80-100%,580,2020
+53011,Clark County,>30-50%,>100%,625,2020
+53011,Clark County,>50-80%,0-30%,3830,2020
+53011,Clark County,>50-80%,>30-50%,5470,2020
+53011,Clark County,>50-80%,>50-80%,8310,2020
+53011,Clark County,>50-80%,>80-100%,4100,2020
+53011,Clark County,>50-80%,>100%,9580,2020
+53011,Clark County,>80%,0-30%,755,2020
+53011,Clark County,>80%,>30-50%,1415,2020
+53011,Clark County,>80%,>50-80%,2615,2020
+53011,Clark County,>80%,>80-100%,2075,2020
+53011,Clark County,>80%,>100%,7060,2020
+53013,Columbia County,0-30%,0-30%,45,2020
+53013,Columbia County,0-30%,>30-50%,15,2020
+53013,Columbia County,0-30%,>50-80%,4,2020
+53013,Columbia County,0-30%,>80-100%,4,2020
+53013,Columbia County,0-30%,>100%,35,2020
+53013,Columbia County,>30-50%,0-30%,25,2020
+53013,Columbia County,>30-50%,>30-50%,55,2020
+53013,Columbia County,>30-50%,>50-80%,25,2020
+53013,Columbia County,>30-50%,>80-100%,4,2020
+53013,Columbia County,>30-50%,>100%,40,2020
+53013,Columbia County,>50-80%,0-30%,30,2020
+53013,Columbia County,>50-80%,>30-50%,15,2020
+53013,Columbia County,>50-80%,>50-80%,45,2020
+53013,Columbia County,>50-80%,>80-100%,25,2020
+53013,Columbia County,>50-80%,>100%,155,2020
+53013,Columbia County,>80%,0-30%,0,2020
+53013,Columbia County,>80%,>30-50%,0,2020
+53013,Columbia County,>80%,>50-80%,0,2020
+53013,Columbia County,>80%,>80-100%,0,2020
+53013,Columbia County,>80%,>100%,20,2020
+53015,Cowlitz County,0-30%,0-30%,665,2020
+53015,Cowlitz County,0-30%,>30-50%,235,2020
+53015,Cowlitz County,0-30%,>50-80%,225,2020
+53015,Cowlitz County,0-30%,>80-100%,95,2020
+53015,Cowlitz County,0-30%,>100%,170,2020
+53015,Cowlitz County,>30-50%,0-30%,580,2020
+53015,Cowlitz County,>30-50%,>30-50%,745,2020
+53015,Cowlitz County,>30-50%,>50-80%,730,2020
+53015,Cowlitz County,>30-50%,>80-100%,155,2020
+53015,Cowlitz County,>30-50%,>100%,330,2020
+53015,Cowlitz County,>50-80%,0-30%,1245,2020
+53015,Cowlitz County,>50-80%,>30-50%,1550,2020
+53015,Cowlitz County,>50-80%,>50-80%,1810,2020
+53015,Cowlitz County,>50-80%,>80-100%,905,2020
+53015,Cowlitz County,>50-80%,>100%,1815,2020
+53015,Cowlitz County,>80%,0-30%,150,2020
+53015,Cowlitz County,>80%,>30-50%,175,2020
+53015,Cowlitz County,>80%,>50-80%,340,2020
+53015,Cowlitz County,>80%,>80-100%,245,2020
+53015,Cowlitz County,>80%,>100%,1375,2020
+53017,Douglas County,0-30%,0-30%,200,2020
+53017,Douglas County,0-30%,>30-50%,115,2020
+53017,Douglas County,0-30%,>50-80%,140,2020
+53017,Douglas County,0-30%,>80-100%,65,2020
+53017,Douglas County,0-30%,>100%,400,2020
+53017,Douglas County,>30-50%,0-30%,170,2020
+53017,Douglas County,>30-50%,>30-50%,155,2020
+53017,Douglas County,>30-50%,>50-80%,210,2020
+53017,Douglas County,>30-50%,>80-100%,10,2020
+53017,Douglas County,>30-50%,>100%,70,2020
+53017,Douglas County,>50-80%,0-30%,130,2020
+53017,Douglas County,>50-80%,>30-50%,320,2020
+53017,Douglas County,>50-80%,>50-80%,615,2020
+53017,Douglas County,>50-80%,>80-100%,345,2020
+53017,Douglas County,>50-80%,>100%,815,2020
+53017,Douglas County,>80%,0-30%,90,2020
+53017,Douglas County,>80%,>30-50%,25,2020
+53017,Douglas County,>80%,>50-80%,75,2020
+53017,Douglas County,>80%,>80-100%,130,2020
+53017,Douglas County,>80%,>100%,385,2020
+53019,Ferry County,0-30%,0-30%,120,2020
+53019,Ferry County,0-30%,>30-50%,50,2020
+53019,Ferry County,0-30%,>50-80%,50,2020
+53019,Ferry County,0-30%,>80-100%,10,2020
+53019,Ferry County,0-30%,>100%,15,2020
+53019,Ferry County,>30-50%,0-30%,60,2020
+53019,Ferry County,>30-50%,>30-50%,55,2020
+53019,Ferry County,>30-50%,>50-80%,100,2020
+53019,Ferry County,>30-50%,>80-100%,30,2020
+53019,Ferry County,>30-50%,>100%,25,2020
+53019,Ferry County,>50-80%,0-30%,25,2020
+53019,Ferry County,>50-80%,>30-50%,20,2020
+53019,Ferry County,>50-80%,>50-80%,55,2020
+53019,Ferry County,>50-80%,>80-100%,0,2020
+53019,Ferry County,>50-80%,>100%,90,2020
+53019,Ferry County,>80%,0-30%,10,2020
+53019,Ferry County,>80%,>30-50%,15,2020
+53019,Ferry County,>80%,>50-80%,0,2020
+53019,Ferry County,>80%,>80-100%,0,2020
+53019,Ferry County,>80%,>100%,10,2020
+53021,Franklin County,0-30%,0-30%,340,2020
+53021,Franklin County,0-30%,>30-50%,130,2020
+53021,Franklin County,0-30%,>50-80%,185,2020
+53021,Franklin County,0-30%,>80-100%,150,2020
+53021,Franklin County,0-30%,>100%,165,2020
+53021,Franklin County,>30-50%,0-30%,505,2020
+53021,Franklin County,>30-50%,>30-50%,660,2020
+53021,Franklin County,>30-50%,>50-80%,570,2020
+53021,Franklin County,>30-50%,>80-100%,260,2020
+53021,Franklin County,>30-50%,>100%,460,2020
+53021,Franklin County,>50-80%,0-30%,430,2020
+53021,Franklin County,>50-80%,>30-50%,540,2020
+53021,Franklin County,>50-80%,>50-80%,1355,2020
+53021,Franklin County,>50-80%,>80-100%,540,2020
+53021,Franklin County,>50-80%,>100%,975,2020
+53021,Franklin County,>80%,0-30%,115,2020
+53021,Franklin County,>80%,>30-50%,90,2020
+53021,Franklin County,>80%,>50-80%,110,2020
+53021,Franklin County,>80%,>80-100%,95,2020
+53021,Franklin County,>80%,>100%,370,2020
+53023,Garfield County,0-30%,0-30%,4,2020
+53023,Garfield County,0-30%,>30-50%,15,2020
+53023,Garfield County,0-30%,>50-80%,10,2020
+53023,Garfield County,0-30%,>80-100%,0,2020
+53023,Garfield County,0-30%,>100%,25,2020
+53023,Garfield County,>30-50%,0-30%,40,2020
+53023,Garfield County,>30-50%,>30-50%,50,2020
+53023,Garfield County,>30-50%,>50-80%,20,2020
+53023,Garfield County,>30-50%,>80-100%,0,2020
+53023,Garfield County,>30-50%,>100%,50,2020
+53023,Garfield County,>50-80%,0-30%,15,2020
+53023,Garfield County,>50-80%,>30-50%,10,2020
+53023,Garfield County,>50-80%,>50-80%,20,2020
+53023,Garfield County,>50-80%,>80-100%,4,2020
+53023,Garfield County,>50-80%,>100%,10,2020
+53023,Garfield County,>80%,0-30%,0,2020
+53023,Garfield County,>80%,>30-50%,0,2020
+53023,Garfield County,>80%,>50-80%,15,2020
+53023,Garfield County,>80%,>80-100%,0,2020
+53023,Garfield County,>80%,>100%,0,2020
+53025,Grant County,0-30%,0-30%,510,2020
+53025,Grant County,0-30%,>30-50%,260,2020
+53025,Grant County,0-30%,>50-80%,390,2020
+53025,Grant County,0-30%,>80-100%,295,2020
+53025,Grant County,0-30%,>100%,585,2020
+53025,Grant County,>30-50%,0-30%,520,2020
+53025,Grant County,>30-50%,>30-50%,745,2020
+53025,Grant County,>30-50%,>50-80%,1040,2020
+53025,Grant County,>30-50%,>80-100%,205,2020
+53025,Grant County,>30-50%,>100%,600,2020
+53025,Grant County,>50-80%,0-30%,260,2020
+53025,Grant County,>50-80%,>30-50%,580,2020
+53025,Grant County,>50-80%,>50-80%,1315,2020
+53025,Grant County,>50-80%,>80-100%,805,2020
+53025,Grant County,>50-80%,>100%,1940,2020
+53025,Grant County,>80%,0-30%,165,2020
+53025,Grant County,>80%,>30-50%,100,2020
+53025,Grant County,>80%,>50-80%,200,2020
+53025,Grant County,>80%,>80-100%,60,2020
+53025,Grant County,>80%,>100%,730,2020
+53027,Grays Harbor County,0-30%,0-30%,660,2020
+53027,Grays Harbor County,0-30%,>30-50%,330,2020
+53027,Grays Harbor County,0-30%,>50-80%,265,2020
+53027,Grays Harbor County,0-30%,>80-100%,95,2020
+53027,Grays Harbor County,0-30%,>100%,150,2020
+53027,Grays Harbor County,>30-50%,0-30%,555,2020
+53027,Grays Harbor County,>30-50%,>30-50%,485,2020
+53027,Grays Harbor County,>30-50%,>50-80%,550,2020
+53027,Grays Harbor County,>30-50%,>80-100%,60,2020
+53027,Grays Harbor County,>30-50%,>100%,320,2020
+53027,Grays Harbor County,>50-80%,0-30%,555,2020
+53027,Grays Harbor County,>50-80%,>30-50%,1045,2020
+53027,Grays Harbor County,>50-80%,>50-80%,1160,2020
+53027,Grays Harbor County,>50-80%,>80-100%,705,2020
+53027,Grays Harbor County,>50-80%,>100%,1285,2020
+53027,Grays Harbor County,>80%,0-30%,85,2020
+53027,Grays Harbor County,>80%,>30-50%,115,2020
+53027,Grays Harbor County,>80%,>50-80%,215,2020
+53027,Grays Harbor County,>80%,>80-100%,55,2020
+53027,Grays Harbor County,>80%,>100%,595,2020
+53029,Island County,0-30%,0-30%,445,2020
+53029,Island County,0-30%,>30-50%,160,2020
+53029,Island County,0-30%,>50-80%,230,2020
+53029,Island County,0-30%,>80-100%,60,2020
+53029,Island County,0-30%,>100%,170,2020
+53029,Island County,>30-50%,0-30%,145,2020
+53029,Island County,>30-50%,>30-50%,220,2020
+53029,Island County,>30-50%,>50-80%,205,2020
+53029,Island County,>30-50%,>80-100%,265,2020
+53029,Island County,>30-50%,>100%,260,2020
+53029,Island County,>50-80%,0-30%,640,2020
+53029,Island County,>50-80%,>30-50%,845,2020
+53029,Island County,>50-80%,>50-80%,1345,2020
+53029,Island County,>50-80%,>80-100%,775,2020
+53029,Island County,>50-80%,>100%,1405,2020
+53029,Island County,>80%,0-30%,210,2020
+53029,Island County,>80%,>30-50%,190,2020
+53029,Island County,>80%,>50-80%,445,2020
+53029,Island County,>80%,>80-100%,505,2020
+53029,Island County,>80%,>100%,1840,2020
+53031,Jefferson County,0-30%,0-30%,370,2020
+53031,Jefferson County,0-30%,>30-50%,140,2020
+53031,Jefferson County,0-30%,>50-80%,55,2020
+53031,Jefferson County,0-30%,>80-100%,0,2020
+53031,Jefferson County,0-30%,>100%,115,2020
+53031,Jefferson County,>30-50%,0-30%,80,2020
+53031,Jefferson County,>30-50%,>30-50%,60,2020
+53031,Jefferson County,>30-50%,>50-80%,235,2020
+53031,Jefferson County,>30-50%,>80-100%,75,2020
+53031,Jefferson County,>30-50%,>100%,110,2020
+53031,Jefferson County,>50-80%,0-30%,230,2020
+53031,Jefferson County,>50-80%,>30-50%,155,2020
+53031,Jefferson County,>50-80%,>50-80%,470,2020
+53031,Jefferson County,>50-80%,>80-100%,285,2020
+53031,Jefferson County,>50-80%,>100%,485,2020
+53031,Jefferson County,>80%,0-30%,160,2020
+53031,Jefferson County,>80%,>30-50%,145,2020
+53031,Jefferson County,>80%,>50-80%,110,2020
+53031,Jefferson County,>80%,>80-100%,65,2020
+53031,Jefferson County,>80%,>100%,430,2020
+53033,King County,0-30%,0-30%,22235,2020
+53033,King County,0-30%,>30-50%,4450,2020
+53033,King County,0-30%,>50-80%,2890,2020
+53033,King County,0-30%,>80-100%,1520,2020
+53033,King County,0-30%,>100%,3265,2020
+53033,King County,>30-50%,0-30%,15870,2020
+53033,King County,>30-50%,>30-50%,14380,2020
+53033,King County,>30-50%,>50-80%,9495,2020
+53033,King County,>30-50%,>80-100%,5075,2020
+53033,King County,>30-50%,>100%,7705,2020
+53033,King County,>50-80%,0-30%,18560,2020
+53033,King County,>50-80%,>30-50%,18470,2020
+53033,King County,>50-80%,>50-80%,19165,2020
+53033,King County,>50-80%,>80-100%,14810,2020
+53033,King County,>50-80%,>100%,32000,2020
+53033,King County,>80%,0-30%,15900,2020
+53033,King County,>80%,>30-50%,12765,2020
+53033,King County,>80%,>50-80%,16345,2020
+53033,King County,>80%,>80-100%,16635,2020
+53033,King County,>80%,>100%,110145,2020
+53035,Kitsap County,0-30%,0-30%,2200,2020
+53035,Kitsap County,0-30%,>30-50%,680,2020
+53035,Kitsap County,0-30%,>50-80%,435,2020
+53035,Kitsap County,0-30%,>80-100%,220,2020
+53035,Kitsap County,0-30%,>100%,335,2020
+53035,Kitsap County,>30-50%,0-30%,1020,2020
+53035,Kitsap County,>30-50%,>30-50%,1135,2020
+53035,Kitsap County,>30-50%,>50-80%,940,2020
+53035,Kitsap County,>30-50%,>80-100%,305,2020
+53035,Kitsap County,>30-50%,>100%,625,2020
+53035,Kitsap County,>50-80%,0-30%,2535,2020
+53035,Kitsap County,>50-80%,>30-50%,2580,2020
+53035,Kitsap County,>50-80%,>50-80%,4425,2020
+53035,Kitsap County,>50-80%,>80-100%,2420,2020
+53035,Kitsap County,>50-80%,>100%,5505,2020
+53035,Kitsap County,>80%,0-30%,590,2020
+53035,Kitsap County,>80%,>30-50%,570,2020
+53035,Kitsap County,>80%,>50-80%,1280,2020
+53035,Kitsap County,>80%,>80-100%,890,2020
+53035,Kitsap County,>80%,>100%,4860,2020
+53037,Kittitas County,0-30%,0-30%,335,2020
+53037,Kittitas County,0-30%,>30-50%,40,2020
+53037,Kittitas County,0-30%,>50-80%,175,2020
+53037,Kittitas County,0-30%,>80-100%,55,2020
+53037,Kittitas County,0-30%,>100%,125,2020
+53037,Kittitas County,>30-50%,0-30%,665,2020
+53037,Kittitas County,>30-50%,>30-50%,495,2020
+53037,Kittitas County,>30-50%,>50-80%,265,2020
+53037,Kittitas County,>30-50%,>80-100%,130,2020
+53037,Kittitas County,>30-50%,>100%,130,2020
+53037,Kittitas County,>50-80%,0-30%,1010,2020
+53037,Kittitas County,>50-80%,>30-50%,605,2020
+53037,Kittitas County,>50-80%,>50-80%,555,2020
+53037,Kittitas County,>50-80%,>80-100%,430,2020
+53037,Kittitas County,>50-80%,>100%,1090,2020
+53037,Kittitas County,>80%,0-30%,125,2020
+53037,Kittitas County,>80%,>30-50%,255,2020
+53037,Kittitas County,>80%,>50-80%,290,2020
+53037,Kittitas County,>80%,>80-100%,170,2020
+53037,Kittitas County,>80%,>100%,475,2020
+53039,Klickitat County,0-30%,0-30%,235,2020
+53039,Klickitat County,0-30%,>30-50%,70,2020
+53039,Klickitat County,0-30%,>50-80%,65,2020
+53039,Klickitat County,0-30%,>80-100%,20,2020
+53039,Klickitat County,0-30%,>100%,185,2020
+53039,Klickitat County,>30-50%,0-30%,140,2020
+53039,Klickitat County,>30-50%,>30-50%,255,2020
+53039,Klickitat County,>30-50%,>50-80%,125,2020
+53039,Klickitat County,>30-50%,>80-100%,10,2020
+53039,Klickitat County,>30-50%,>100%,30,2020
+53039,Klickitat County,>50-80%,0-30%,200,2020
+53039,Klickitat County,>50-80%,>30-50%,175,2020
+53039,Klickitat County,>50-80%,>50-80%,350,2020
+53039,Klickitat County,>50-80%,>80-100%,80,2020
+53039,Klickitat County,>50-80%,>100%,385,2020
+53039,Klickitat County,>80%,0-30%,0,2020
+53039,Klickitat County,>80%,>30-50%,10,2020
+53039,Klickitat County,>80%,>50-80%,70,2020
+53039,Klickitat County,>80%,>80-100%,4,2020
+53039,Klickitat County,>80%,>100%,390,2020
+53041,Lewis County,0-30%,0-30%,670,2020
+53041,Lewis County,0-30%,>30-50%,195,2020
+53041,Lewis County,0-30%,>50-80%,160,2020
+53041,Lewis County,0-30%,>80-100%,90,2020
+53041,Lewis County,0-30%,>100%,245,2020
+53041,Lewis County,>30-50%,0-30%,415,2020
+53041,Lewis County,>30-50%,>30-50%,375,2020
+53041,Lewis County,>30-50%,>50-80%,315,2020
+53041,Lewis County,>30-50%,>80-100%,150,2020
+53041,Lewis County,>30-50%,>100%,240,2020
+53041,Lewis County,>50-80%,0-30%,625,2020
+53041,Lewis County,>50-80%,>30-50%,720,2020
+53041,Lewis County,>50-80%,>50-80%,1260,2020
+53041,Lewis County,>50-80%,>80-100%,510,2020
+53041,Lewis County,>50-80%,>100%,1325,2020
+53041,Lewis County,>80%,0-30%,155,2020
+53041,Lewis County,>80%,>30-50%,165,2020
+53041,Lewis County,>80%,>50-80%,245,2020
+53041,Lewis County,>80%,>80-100%,285,2020
+53041,Lewis County,>80%,>100%,690,2020
+53043,Lincoln County,0-30%,0-30%,50,2020
+53043,Lincoln County,0-30%,>30-50%,65,2020
+53043,Lincoln County,0-30%,>50-80%,60,2020
+53043,Lincoln County,0-30%,>80-100%,45,2020
+53043,Lincoln County,0-30%,>100%,65,2020
+53043,Lincoln County,>30-50%,0-30%,45,2020
+53043,Lincoln County,>30-50%,>30-50%,60,2020
+53043,Lincoln County,>30-50%,>50-80%,85,2020
+53043,Lincoln County,>30-50%,>80-100%,30,2020
+53043,Lincoln County,>30-50%,>100%,85,2020
+53043,Lincoln County,>50-80%,0-30%,45,2020
+53043,Lincoln County,>50-80%,>30-50%,60,2020
+53043,Lincoln County,>50-80%,>50-80%,45,2020
+53043,Lincoln County,>50-80%,>80-100%,25,2020
+53043,Lincoln County,>50-80%,>100%,115,2020
+53043,Lincoln County,>80%,0-30%,0,2020
+53043,Lincoln County,>80%,>30-50%,4,2020
+53043,Lincoln County,>80%,>50-80%,4,2020
+53043,Lincoln County,>80%,>80-100%,10,2020
+53043,Lincoln County,>80%,>100%,35,2020
+53045,Mason County,0-30%,0-30%,285,2020
+53045,Mason County,0-30%,>30-50%,165,2020
+53045,Mason County,0-30%,>50-80%,105,2020
+53045,Mason County,0-30%,>80-100%,170,2020
+53045,Mason County,0-30%,>100%,140,2020
+53045,Mason County,>30-50%,0-30%,140,2020
+53045,Mason County,>30-50%,>30-50%,125,2020
+53045,Mason County,>30-50%,>50-80%,110,2020
+53045,Mason County,>30-50%,>80-100%,35,2020
+53045,Mason County,>30-50%,>100%,190,2020
+53045,Mason County,>50-80%,0-30%,460,2020
+53045,Mason County,>50-80%,>30-50%,485,2020
+53045,Mason County,>50-80%,>50-80%,445,2020
+53045,Mason County,>50-80%,>80-100%,155,2020
+53045,Mason County,>50-80%,>100%,935,2020
+53045,Mason County,>80%,0-30%,175,2020
+53045,Mason County,>80%,>30-50%,280,2020
+53045,Mason County,>80%,>50-80%,200,2020
+53045,Mason County,>80%,>80-100%,120,2020
+53045,Mason County,>80%,>100%,595,2020
+53047,Okanogan County,0-30%,0-30%,595,2020
+53047,Okanogan County,0-30%,>30-50%,350,2020
+53047,Okanogan County,0-30%,>50-80%,460,2020
+53047,Okanogan County,0-30%,>80-100%,155,2020
+53047,Okanogan County,0-30%,>100%,280,2020
+53047,Okanogan County,>30-50%,0-30%,500,2020
+53047,Okanogan County,>30-50%,>30-50%,395,2020
+53047,Okanogan County,>30-50%,>50-80%,300,2020
+53047,Okanogan County,>30-50%,>80-100%,105,2020
+53047,Okanogan County,>30-50%,>100%,265,2020
+53047,Okanogan County,>50-80%,0-30%,310,2020
+53047,Okanogan County,>50-80%,>30-50%,305,2020
+53047,Okanogan County,>50-80%,>50-80%,615,2020
+53047,Okanogan County,>50-80%,>80-100%,255,2020
+53047,Okanogan County,>50-80%,>100%,600,2020
+53047,Okanogan County,>80%,0-30%,45,2020
+53047,Okanogan County,>80%,>30-50%,15,2020
+53047,Okanogan County,>80%,>50-80%,60,2020
+53047,Okanogan County,>80%,>80-100%,55,2020
+53047,Okanogan County,>80%,>100%,130,2020
+53049,Pacific County,0-30%,0-30%,360,2020
+53049,Pacific County,0-30%,>30-50%,105,2020
+53049,Pacific County,0-30%,>50-80%,35,2020
+53049,Pacific County,0-30%,>80-100%,4,2020
+53049,Pacific County,0-30%,>100%,100,2020
+53049,Pacific County,>30-50%,0-30%,115,2020
+53049,Pacific County,>30-50%,>30-50%,145,2020
+53049,Pacific County,>30-50%,>50-80%,70,2020
+53049,Pacific County,>30-50%,>80-100%,20,2020
+53049,Pacific County,>30-50%,>100%,65,2020
+53049,Pacific County,>50-80%,0-30%,50,2020
+53049,Pacific County,>50-80%,>30-50%,150,2020
+53049,Pacific County,>50-80%,>50-80%,250,2020
+53049,Pacific County,>50-80%,>80-100%,75,2020
+53049,Pacific County,>50-80%,>100%,355,2020
+53049,Pacific County,>80%,0-30%,4,2020
+53049,Pacific County,>80%,>30-50%,45,2020
+53049,Pacific County,>80%,>50-80%,10,2020
+53049,Pacific County,>80%,>80-100%,10,2020
+53049,Pacific County,>80%,>100%,30,2020
+53051,Pend Oreille County,0-30%,0-30%,150,2020
+53051,Pend Oreille County,0-30%,>30-50%,35,2020
+53051,Pend Oreille County,0-30%,>50-80%,60,2020
+53051,Pend Oreille County,0-30%,>80-100%,10,2020
+53051,Pend Oreille County,0-30%,>100%,50,2020
+53051,Pend Oreille County,>30-50%,0-30%,65,2020
+53051,Pend Oreille County,>30-50%,>30-50%,90,2020
+53051,Pend Oreille County,>30-50%,>50-80%,15,2020
+53051,Pend Oreille County,>30-50%,>80-100%,20,2020
+53051,Pend Oreille County,>30-50%,>100%,125,2020
+53051,Pend Oreille County,>50-80%,0-30%,70,2020
+53051,Pend Oreille County,>50-80%,>30-50%,90,2020
+53051,Pend Oreille County,>50-80%,>50-80%,135,2020
+53051,Pend Oreille County,>50-80%,>80-100%,55,2020
+53051,Pend Oreille County,>50-80%,>100%,115,2020
+53051,Pend Oreille County,>80%,0-30%,0,2020
+53051,Pend Oreille County,>80%,>30-50%,10,2020
+53051,Pend Oreille County,>80%,>50-80%,50,2020
+53051,Pend Oreille County,>80%,>80-100%,20,2020
+53051,Pend Oreille County,>80%,>100%,15,2020
+53053,Pierce County,0-30%,0-30%,4665,2020
+53053,Pierce County,0-30%,>30-50%,1205,2020
+53053,Pierce County,0-30%,>50-80%,1635,2020
+53053,Pierce County,0-30%,>80-100%,375,2020
+53053,Pierce County,0-30%,>100%,1110,2020
+53053,Pierce County,>30-50%,0-30%,3760,2020
+53053,Pierce County,>30-50%,>30-50%,2965,2020
+53053,Pierce County,>30-50%,>50-80%,3020,2020
+53053,Pierce County,>30-50%,>80-100%,1430,2020
+53053,Pierce County,>30-50%,>100%,1925,2020
+53053,Pierce County,>50-80%,0-30%,8490,2020
+53053,Pierce County,>50-80%,>30-50%,9860,2020
+53053,Pierce County,>50-80%,>50-80%,14940,2020
+53053,Pierce County,>50-80%,>80-100%,8560,2020
+53053,Pierce County,>50-80%,>100%,16920,2020
+53053,Pierce County,>80%,0-30%,3415,2020
+53053,Pierce County,>80%,>30-50%,3460,2020
+53053,Pierce County,>80%,>50-80%,7305,2020
+53053,Pierce County,>80%,>80-100%,4865,2020
+53053,Pierce County,>80%,>100%,19430,2020
+53055,San Juan County,0-30%,0-30%,105,2020
+53055,San Juan County,0-30%,>30-50%,55,2020
+53055,San Juan County,0-30%,>50-80%,75,2020
+53055,San Juan County,0-30%,>80-100%,55,2020
+53055,San Juan County,0-30%,>100%,95,2020
+53055,San Juan County,>30-50%,0-30%,70,2020
+53055,San Juan County,>30-50%,>30-50%,85,2020
+53055,San Juan County,>30-50%,>50-80%,35,2020
+53055,San Juan County,>30-50%,>80-100%,10,2020
+53055,San Juan County,>30-50%,>100%,100,2020
+53055,San Juan County,>50-80%,0-30%,135,2020
+53055,San Juan County,>50-80%,>30-50%,150,2020
+53055,San Juan County,>50-80%,>50-80%,240,2020
+53055,San Juan County,>50-80%,>80-100%,75,2020
+53055,San Juan County,>50-80%,>100%,230,2020
+53055,San Juan County,>80%,0-30%,45,2020
+53055,San Juan County,>80%,>30-50%,45,2020
+53055,San Juan County,>80%,>50-80%,55,2020
+53055,San Juan County,>80%,>80-100%,85,2020
+53055,San Juan County,>80%,>100%,275,2020
+53057,Skagit County,0-30%,0-30%,890,2020
+53057,Skagit County,0-30%,>30-50%,195,2020
+53057,Skagit County,0-30%,>50-80%,325,2020
+53057,Skagit County,0-30%,>80-100%,120,2020
+53057,Skagit County,0-30%,>100%,255,2020
+53057,Skagit County,>30-50%,0-30%,465,2020
+53057,Skagit County,>30-50%,>30-50%,330,2020
+53057,Skagit County,>30-50%,>50-80%,285,2020
+53057,Skagit County,>30-50%,>80-100%,240,2020
+53057,Skagit County,>30-50%,>100%,330,2020
+53057,Skagit County,>50-80%,0-30%,1385,2020
+53057,Skagit County,>50-80%,>30-50%,1180,2020
+53057,Skagit County,>50-80%,>50-80%,1925,2020
+53057,Skagit County,>50-80%,>80-100%,1215,2020
+53057,Skagit County,>50-80%,>100%,1975,2020
+53057,Skagit County,>80%,0-30%,335,2020
+53057,Skagit County,>80%,>30-50%,435,2020
+53057,Skagit County,>80%,>50-80%,650,2020
+53057,Skagit County,>80%,>80-100%,455,2020
+53057,Skagit County,>80%,>100%,2140,2020
+53059,Skamania County,0-30%,0-30%,165,2020
+53059,Skamania County,0-30%,>30-50%,70,2020
+53059,Skamania County,0-30%,>50-80%,45,2020
+53059,Skamania County,0-30%,>80-100%,20,2020
+53059,Skamania County,0-30%,>100%,15,2020
+53059,Skamania County,>30-50%,0-30%,130,2020
+53059,Skamania County,>30-50%,>30-50%,105,2020
+53059,Skamania County,>30-50%,>50-80%,70,2020
+53059,Skamania County,>30-50%,>80-100%,35,2020
+53059,Skamania County,>30-50%,>100%,125,2020
+53059,Skamania County,>50-80%,0-30%,95,2020
+53059,Skamania County,>50-80%,>30-50%,45,2020
+53059,Skamania County,>50-80%,>50-80%,110,2020
+53059,Skamania County,>50-80%,>80-100%,55,2020
+53059,Skamania County,>50-80%,>100%,180,2020
+53059,Skamania County,>80%,0-30%,10,2020
+53059,Skamania County,>80%,>30-50%,0,2020
+53059,Skamania County,>80%,>50-80%,4,2020
+53059,Skamania County,>80%,>80-100%,4,2020
+53059,Skamania County,>80%,>100%,25,2020
+53061,Snohomish County,0-30%,0-30%,6375,2020
+53061,Snohomish County,0-30%,>30-50%,1395,2020
+53061,Snohomish County,0-30%,>50-80%,815,2020
+53061,Snohomish County,0-30%,>80-100%,440,2020
+53061,Snohomish County,0-30%,>100%,945,2020
+53061,Snohomish County,>30-50%,0-30%,5740,2020
+53061,Snohomish County,>30-50%,>30-50%,5125,2020
+53061,Snohomish County,>30-50%,>50-80%,3840,2020
+53061,Snohomish County,>30-50%,>80-100%,2135,2020
+53061,Snohomish County,>30-50%,>100%,3245,2020
+53061,Snohomish County,>50-80%,0-30%,5610,2020
+53061,Snohomish County,>50-80%,>30-50%,6835,2020
+53061,Snohomish County,>50-80%,>50-80%,7820,2020
+53061,Snohomish County,>50-80%,>80-100%,5540,2020
+53061,Snohomish County,>50-80%,>100%,11620,2020
+53061,Snohomish County,>80%,0-30%,2275,2020
+53061,Snohomish County,>80%,>30-50%,3010,2020
+53061,Snohomish County,>80%,>50-80%,3750,2020
+53061,Snohomish County,>80%,>80-100%,3860,2020
+53061,Snohomish County,>80%,>100%,13920,2020
+53063,Spokane County,0-30%,0-30%,3605,2020
+53063,Spokane County,0-30%,>30-50%,1320,2020
+53063,Spokane County,0-30%,>50-80%,615,2020
+53063,Spokane County,0-30%,>80-100%,270,2020
+53063,Spokane County,0-30%,>100%,805,2020
+53063,Spokane County,>30-50%,0-30%,3800,2020
+53063,Spokane County,>30-50%,>30-50%,3170,2020
+53063,Spokane County,>30-50%,>50-80%,3100,2020
+53063,Spokane County,>30-50%,>80-100%,1320,2020
+53063,Spokane County,>30-50%,>100%,2055,2020
+53063,Spokane County,>50-80%,0-30%,6110,2020
+53063,Spokane County,>50-80%,>30-50%,7085,2020
+53063,Spokane County,>50-80%,>50-80%,10405,2020
+53063,Spokane County,>50-80%,>80-100%,5845,2020
+53063,Spokane County,>50-80%,>100%,11600,2020
+53063,Spokane County,>80%,0-30%,1250,2020
+53063,Spokane County,>80%,>30-50%,1100,2020
+53063,Spokane County,>80%,>50-80%,2245,2020
+53063,Spokane County,>80%,>80-100%,1290,2020
+53063,Spokane County,>80%,>100%,5215,2020
+53065,Stevens County,0-30%,0-30%,345,2020
+53065,Stevens County,0-30%,>30-50%,180,2020
+53065,Stevens County,0-30%,>50-80%,115,2020
+53065,Stevens County,0-30%,>80-100%,90,2020
+53065,Stevens County,0-30%,>100%,130,2020
+53065,Stevens County,>30-50%,0-30%,385,2020
+53065,Stevens County,>30-50%,>30-50%,215,2020
+53065,Stevens County,>30-50%,>50-80%,335,2020
+53065,Stevens County,>30-50%,>80-100%,120,2020
+53065,Stevens County,>30-50%,>100%,270,2020
+53065,Stevens County,>50-80%,0-30%,225,2020
+53065,Stevens County,>50-80%,>30-50%,270,2020
+53065,Stevens County,>50-80%,>50-80%,355,2020
+53065,Stevens County,>50-80%,>80-100%,130,2020
+53065,Stevens County,>50-80%,>100%,330,2020
+53065,Stevens County,>80%,0-30%,30,2020
+53065,Stevens County,>80%,>30-50%,30,2020
+53065,Stevens County,>80%,>50-80%,25,2020
+53065,Stevens County,>80%,>80-100%,30,2020
+53065,Stevens County,>80%,>100%,65,2020
+53067,Thurston County,0-30%,0-30%,1235,2020
+53067,Thurston County,0-30%,>30-50%,395,2020
+53067,Thurston County,0-30%,>50-80%,435,2020
+53067,Thurston County,0-30%,>80-100%,230,2020
+53067,Thurston County,0-30%,>100%,405,2020
+53067,Thurston County,>30-50%,0-30%,795,2020
+53067,Thurston County,>30-50%,>30-50%,510,2020
+53067,Thurston County,>30-50%,>50-80%,850,2020
+53067,Thurston County,>30-50%,>80-100%,355,2020
+53067,Thurston County,>30-50%,>100%,705,2020
+53067,Thurston County,>50-80%,0-30%,3345,2020
+53067,Thurston County,>50-80%,>30-50%,3770,2020
+53067,Thurston County,>50-80%,>50-80%,5015,2020
+53067,Thurston County,>50-80%,>80-100%,2785,2020
+53067,Thurston County,>50-80%,>100%,5580,2020
+53067,Thurston County,>80%,0-30%,860,2020
+53067,Thurston County,>80%,>30-50%,730,2020
+53067,Thurston County,>80%,>50-80%,2385,2020
+53067,Thurston County,>80%,>80-100%,1640,2020
+53067,Thurston County,>80%,>100%,6450,2020
+53069,Wahkiakum County,0-30%,0-30%,10,2020
+53069,Wahkiakum County,0-30%,>30-50%,4,2020
+53069,Wahkiakum County,0-30%,>50-80%,4,2020
+53069,Wahkiakum County,0-30%,>80-100%,10,2020
+53069,Wahkiakum County,0-30%,>100%,4,2020
+53069,Wahkiakum County,>30-50%,0-30%,30,2020
+53069,Wahkiakum County,>30-50%,>30-50%,4,2020
+53069,Wahkiakum County,>30-50%,>50-80%,20,2020
+53069,Wahkiakum County,>30-50%,>80-100%,4,2020
+53069,Wahkiakum County,>30-50%,>100%,10,2020
+53069,Wahkiakum County,>50-80%,0-30%,15,2020
+53069,Wahkiakum County,>50-80%,>30-50%,35,2020
+53069,Wahkiakum County,>50-80%,>50-80%,55,2020
+53069,Wahkiakum County,>50-80%,>80-100%,10,2020
+53069,Wahkiakum County,>50-80%,>100%,50,2020
+53069,Wahkiakum County,>80%,0-30%,0,2020
+53069,Wahkiakum County,>80%,>30-50%,4,2020
+53069,Wahkiakum County,>80%,>50-80%,0,2020
+53069,Wahkiakum County,>80%,>80-100%,0,2020
+53069,Wahkiakum County,>80%,>100%,0,2020
+53071,Walla Walla County,0-30%,0-30%,205,2020
+53071,Walla Walla County,0-30%,>30-50%,120,2020
+53071,Walla Walla County,0-30%,>50-80%,80,2020
+53071,Walla Walla County,0-30%,>80-100%,80,2020
+53071,Walla Walla County,0-30%,>100%,125,2020
+53071,Walla Walla County,>30-50%,0-30%,445,2020
+53071,Walla Walla County,>30-50%,>30-50%,295,2020
+53071,Walla Walla County,>30-50%,>50-80%,465,2020
+53071,Walla Walla County,>30-50%,>80-100%,255,2020
+53071,Walla Walla County,>30-50%,>100%,335,2020
+53071,Walla Walla County,>50-80%,0-30%,775,2020
+53071,Walla Walla County,>50-80%,>30-50%,535,2020
+53071,Walla Walla County,>50-80%,>50-80%,660,2020
+53071,Walla Walla County,>50-80%,>80-100%,370,2020
+53071,Walla Walla County,>50-80%,>100%,1005,2020
+53071,Walla Walla County,>80%,0-30%,130,2020
+53071,Walla Walla County,>80%,>30-50%,200,2020
+53071,Walla Walla County,>80%,>50-80%,325,2020
+53071,Walla Walla County,>80%,>80-100%,170,2020
+53071,Walla Walla County,>80%,>100%,840,2020
+53073,Whatcom County,0-30%,0-30%,1445,2020
+53073,Whatcom County,0-30%,>30-50%,575,2020
+53073,Whatcom County,0-30%,>50-80%,325,2020
+53073,Whatcom County,0-30%,>80-100%,275,2020
+53073,Whatcom County,0-30%,>100%,375,2020
+53073,Whatcom County,>30-50%,0-30%,1155,2020
+53073,Whatcom County,>30-50%,>30-50%,1190,2020
+53073,Whatcom County,>30-50%,>50-80%,630,2020
+53073,Whatcom County,>30-50%,>80-100%,345,2020
+53073,Whatcom County,>30-50%,>100%,595,2020
+53073,Whatcom County,>50-80%,0-30%,3430,2020
+53073,Whatcom County,>50-80%,>30-50%,2865,2020
+53073,Whatcom County,>50-80%,>50-80%,3755,2020
+53073,Whatcom County,>50-80%,>80-100%,1800,2020
+53073,Whatcom County,>50-80%,>100%,4645,2020
+53073,Whatcom County,>80%,0-30%,870,2020
+53073,Whatcom County,>80%,>30-50%,1065,2020
+53073,Whatcom County,>80%,>50-80%,1385,2020
+53073,Whatcom County,>80%,>80-100%,980,2020
+53073,Whatcom County,>80%,>100%,3525,2020
+53075,Whitman County,0-30%,0-30%,365,2020
+53075,Whitman County,0-30%,>30-50%,290,2020
+53075,Whitman County,0-30%,>50-80%,130,2020
+53075,Whitman County,0-30%,>80-100%,45,2020
+53075,Whitman County,0-30%,>100%,250,2020
+53075,Whitman County,>30-50%,0-30%,1435,2020
+53075,Whitman County,>30-50%,>30-50%,605,2020
+53075,Whitman County,>30-50%,>50-80%,645,2020
+53075,Whitman County,>30-50%,>80-100%,240,2020
+53075,Whitman County,>30-50%,>100%,360,2020
+53075,Whitman County,>50-80%,0-30%,1345,2020
+53075,Whitman County,>50-80%,>30-50%,900,2020
+53075,Whitman County,>50-80%,>50-80%,760,2020
+53075,Whitman County,>50-80%,>80-100%,520,2020
+53075,Whitman County,>50-80%,>100%,890,2020
+53075,Whitman County,>80%,0-30%,275,2020
+53075,Whitman County,>80%,>30-50%,275,2020
+53075,Whitman County,>80%,>50-80%,150,2020
+53075,Whitman County,>80%,>80-100%,80,2020
+53075,Whitman County,>80%,>100%,340,2020
+53077,Yakima County,0-30%,0-30%,1480,2020
+53077,Yakima County,0-30%,>30-50%,780,2020
+53077,Yakima County,0-30%,>50-80%,520,2020
+53077,Yakima County,0-30%,>80-100%,400,2020
+53077,Yakima County,0-30%,>100%,865,2020
+53077,Yakima County,>30-50%,0-30%,1480,2020
+53077,Yakima County,>30-50%,>30-50%,1890,2020
+53077,Yakima County,>30-50%,>50-80%,2015,2020
+53077,Yakima County,>30-50%,>80-100%,555,2020
+53077,Yakima County,>30-50%,>100%,800,2020
+53077,Yakima County,>50-80%,0-30%,2010,2020
+53077,Yakima County,>50-80%,>30-50%,2765,2020
+53077,Yakima County,>50-80%,>50-80%,3770,2020
+53077,Yakima County,>50-80%,>80-100%,2185,2020
+53077,Yakima County,>50-80%,>100%,4005,2020
+53077,Yakima County,>80%,0-30%,340,2020
+53077,Yakima County,>80%,>30-50%,445,2020
+53077,Yakima County,>80%,>50-80%,665,2020
+53077,Yakima County,>80%,>80-100%,485,2020
+53077,Yakima County,>80%,>100%,1960,2020
+53001,Adams County,0-30%,0-30%,115,2025
+53001,Adams County,0-30%,>30-50%,50,2025
+53001,Adams County,0-30%,>50-80%,20,2025
+53001,Adams County,0-30%,>80-100%,95,2025
+53001,Adams County,0-30%,>100%,100,2025
+53001,Adams County,>30-50%,0-30%,270,2025
+53001,Adams County,>30-50%,>30-50%,90,2025
+53001,Adams County,>30-50%,>50-80%,85,2025
+53001,Adams County,>30-50%,>80-100%,210,2025
+53001,Adams County,>30-50%,>100%,120,2025
+53001,Adams County,>50-80%,0-30%,125,2025
+53001,Adams County,>50-80%,>30-50%,35,2025
+53001,Adams County,>50-80%,>50-80%,135,2025
+53001,Adams County,>50-80%,>80-100%,120,2025
+53001,Adams County,>50-80%,>100%,155,2025
+53001,Adams County,>80%,0-30%,15,2025
+53001,Adams County,>80%,>30-50%,15,2025
+53001,Adams County,>80%,>50-80%,4,2025
+53001,Adams County,>80%,>80-100%,0,2025
+53001,Adams County,>80%,>100%,30,2025
+53003,Asotin County,0-30%,0-30%,285,2025
+53003,Asotin County,0-30%,>30-50%,50,2025
+53003,Asotin County,0-30%,>50-80%,40,2025
+53003,Asotin County,0-30%,>80-100%,15,2025
+53003,Asotin County,0-30%,>100%,30,2025
+53003,Asotin County,>30-50%,0-30%,140,2025
+53003,Asotin County,>30-50%,>30-50%,95,2025
+53003,Asotin County,>30-50%,>50-80%,205,2025
+53003,Asotin County,>30-50%,>80-100%,65,2025
+53003,Asotin County,>30-50%,>100%,240,2025
+53003,Asotin County,>50-80%,0-30%,100,2025
+53003,Asotin County,>50-80%,>30-50%,285,2025
+53003,Asotin County,>50-80%,>50-80%,215,2025
+53003,Asotin County,>50-80%,>80-100%,160,2025
+53003,Asotin County,>50-80%,>100%,375,2025
+53003,Asotin County,>80%,0-30%,20,2025
+53003,Asotin County,>80%,>30-50%,35,2025
+53003,Asotin County,>80%,>50-80%,10,2025
+53003,Asotin County,>80%,>80-100%,0,2025
+53003,Asotin County,>80%,>100%,120,2025
+53005,Benton County,0-30%,0-30%,1275,2025
+53005,Benton County,0-30%,>30-50%,465,2025
+53005,Benton County,0-30%,>50-80%,240,2025
+53005,Benton County,0-30%,>80-100%,150,2025
+53005,Benton County,0-30%,>100%,320,2025
+53005,Benton County,>30-50%,0-30%,1260,2025
+53005,Benton County,>30-50%,>30-50%,1245,2025
+53005,Benton County,>30-50%,>50-80%,1280,2025
+53005,Benton County,>30-50%,>80-100%,240,2025
+53005,Benton County,>30-50%,>100%,880,2025
+53005,Benton County,>50-80%,0-30%,2120,2025
+53005,Benton County,>50-80%,>30-50%,1920,2025
+53005,Benton County,>50-80%,>50-80%,2825,2025
+53005,Benton County,>50-80%,>80-100%,1635,2025
+53005,Benton County,>50-80%,>100%,4075,2025
+53005,Benton County,>80%,0-30%,240,2025
+53005,Benton County,>80%,>30-50%,430,2025
+53005,Benton County,>80%,>50-80%,700,2025
+53005,Benton County,>80%,>80-100%,485,2025
+53005,Benton County,>80%,>100%,1535,2025
+53007,Chelan County,0-30%,0-30%,735,2025
+53007,Chelan County,0-30%,>30-50%,350,2025
+53007,Chelan County,0-30%,>50-80%,480,2025
+53007,Chelan County,0-30%,>80-100%,135,2025
+53007,Chelan County,0-30%,>100%,580,2025
+53007,Chelan County,>30-50%,0-30%,405,2025
+53007,Chelan County,>30-50%,>30-50%,530,2025
+53007,Chelan County,>30-50%,>50-80%,895,2025
+53007,Chelan County,>30-50%,>80-100%,170,2025
+53007,Chelan County,>30-50%,>100%,425,2025
+53007,Chelan County,>50-80%,0-30%,320,2025
+53007,Chelan County,>50-80%,>30-50%,805,2025
+53007,Chelan County,>50-80%,>50-80%,935,2025
+53007,Chelan County,>50-80%,>80-100%,440,2025
+53007,Chelan County,>50-80%,>100%,1315,2025
+53007,Chelan County,>80%,0-30%,265,2025
+53007,Chelan County,>80%,>30-50%,200,2025
+53007,Chelan County,>80%,>50-80%,510,2025
+53007,Chelan County,>80%,>80-100%,225,2025
+53007,Chelan County,>80%,>100%,1290,2025
+53009,Clallam County,0-30%,0-30%,940,2025
+53009,Clallam County,0-30%,>30-50%,315,2025
+53009,Clallam County,0-30%,>50-80%,195,2025
+53009,Clallam County,0-30%,>80-100%,30,2025
+53009,Clallam County,0-30%,>100%,110,2025
+53009,Clallam County,>30-50%,0-30%,595,2025
+53009,Clallam County,>30-50%,>30-50%,505,2025
+53009,Clallam County,>30-50%,>50-80%,520,2025
+53009,Clallam County,>30-50%,>80-100%,65,2025
+53009,Clallam County,>30-50%,>100%,330,2025
+53009,Clallam County,>50-80%,0-30%,450,2025
+53009,Clallam County,>50-80%,>30-50%,775,2025
+53009,Clallam County,>50-80%,>50-80%,900,2025
+53009,Clallam County,>50-80%,>80-100%,565,2025
+53009,Clallam County,>50-80%,>100%,1185,2025
+53009,Clallam County,>80%,0-30%,130,2025
+53009,Clallam County,>80%,>30-50%,35,2025
+53009,Clallam County,>80%,>50-80%,185,2025
+53009,Clallam County,>80%,>80-100%,220,2025
+53009,Clallam County,>80%,>100%,940,2025
+53011,Clark County,0-30%,0-30%,2895,2025
+53011,Clark County,0-30%,>30-50%,1010,2025
+53011,Clark County,0-30%,>50-80%,635,2025
+53011,Clark County,0-30%,>80-100%,405,2025
+53011,Clark County,0-30%,>100%,675,2025
+53011,Clark County,>30-50%,0-30%,2350,2025
+53011,Clark County,>30-50%,>30-50%,2495,2025
+53011,Clark County,>30-50%,>50-80%,2240,2025
+53011,Clark County,>30-50%,>80-100%,905,2025
+53011,Clark County,>30-50%,>100%,1505,2025
+53011,Clark County,>50-80%,0-30%,5355,2025
+53011,Clark County,>50-80%,>30-50%,6120,2025
+53011,Clark County,>50-80%,>50-80%,10925,2025
+53011,Clark County,>50-80%,>80-100%,6075,2025
+53011,Clark County,>50-80%,>100%,10395,2025
+53011,Clark County,>80%,0-30%,775,2025
+53011,Clark County,>80%,>30-50%,910,2025
+53011,Clark County,>80%,>50-80%,1860,2025
+53011,Clark County,>80%,>80-100%,1240,2025
+53011,Clark County,>80%,>100%,4895,2025
+53013,Columbia County,0-30%,0-30%,55,2025
+53013,Columbia County,0-30%,>30-50%,4,2025
+53013,Columbia County,0-30%,>50-80%,25,2025
+53013,Columbia County,0-30%,>80-100%,20,2025
+53013,Columbia County,0-30%,>100%,30,2025
+53013,Columbia County,>30-50%,0-30%,45,2025
+53013,Columbia County,>30-50%,>30-50%,45,2025
+53013,Columbia County,>30-50%,>50-80%,60,2025
+53013,Columbia County,>30-50%,>80-100%,0,2025
+53013,Columbia County,>30-50%,>100%,10,2025
+53013,Columbia County,>50-80%,0-30%,20,2025
+53013,Columbia County,>50-80%,>30-50%,4,2025
+53013,Columbia County,>50-80%,>50-80%,45,2025
+53013,Columbia County,>50-80%,>80-100%,0,2025
+53013,Columbia County,>50-80%,>100%,20,2025
+53013,Columbia County,>80%,0-30%,0,2025
+53013,Columbia County,>80%,>30-50%,4,2025
+53013,Columbia County,>80%,>50-80%,0,2025
+53013,Columbia County,>80%,>80-100%,0,2025
+53013,Columbia County,>80%,>100%,10,2025
+53015,Cowlitz County,0-30%,0-30%,1240,2025
+53015,Cowlitz County,0-30%,>30-50%,90,2025
+53015,Cowlitz County,0-30%,>50-80%,160,2025
+53015,Cowlitz County,0-30%,>80-100%,145,2025
+53015,Cowlitz County,0-30%,>100%,195,2025
+53015,Cowlitz County,>30-50%,0-30%,670,2025
+53015,Cowlitz County,>30-50%,>30-50%,565,2025
+53015,Cowlitz County,>30-50%,>50-80%,715,2025
+53015,Cowlitz County,>30-50%,>80-100%,290,2025
+53015,Cowlitz County,>30-50%,>100%,460,2025
+53015,Cowlitz County,>50-80%,0-30%,1130,2025
+53015,Cowlitz County,>50-80%,>30-50%,1650,2025
+53015,Cowlitz County,>50-80%,>50-80%,1840,2025
+53015,Cowlitz County,>50-80%,>80-100%,1000,2025
+53015,Cowlitz County,>50-80%,>100%,1865,2025
+53015,Cowlitz County,>80%,0-30%,125,2025
+53015,Cowlitz County,>80%,>30-50%,150,2025
+53015,Cowlitz County,>80%,>50-80%,315,2025
+53015,Cowlitz County,>80%,>80-100%,200,2025
+53015,Cowlitz County,>80%,>100%,1415,2025
+53017,Douglas County,0-30%,0-30%,165,2025
+53017,Douglas County,0-30%,>30-50%,200,2025
+53017,Douglas County,0-30%,>50-80%,365,2025
+53017,Douglas County,0-30%,>80-100%,140,2025
+53017,Douglas County,0-30%,>100%,235,2025
+53017,Douglas County,>30-50%,0-30%,235,2025
+53017,Douglas County,>30-50%,>30-50%,175,2025
+53017,Douglas County,>30-50%,>50-80%,160,2025
+53017,Douglas County,>30-50%,>80-100%,235,2025
+53017,Douglas County,>30-50%,>100%,175,2025
+53017,Douglas County,>50-80%,0-30%,190,2025
+53017,Douglas County,>50-80%,>30-50%,345,2025
+53017,Douglas County,>50-80%,>50-80%,490,2025
+53017,Douglas County,>50-80%,>80-100%,380,2025
+53017,Douglas County,>50-80%,>100%,590,2025
+53017,Douglas County,>80%,0-30%,4,2025
+53017,Douglas County,>80%,>30-50%,0,2025
+53017,Douglas County,>80%,>50-80%,75,2025
+53017,Douglas County,>80%,>80-100%,155,2025
+53017,Douglas County,>80%,>100%,510,2025
+53019,Ferry County,0-30%,0-30%,160,2025
+53019,Ferry County,0-30%,>30-50%,120,2025
+53019,Ferry County,0-30%,>50-80%,20,2025
+53019,Ferry County,0-30%,>80-100%,25,2025
+53019,Ferry County,0-30%,>100%,35,2025
+53019,Ferry County,>30-50%,0-30%,95,2025
+53019,Ferry County,>30-50%,>30-50%,45,2025
+53019,Ferry County,>30-50%,>50-80%,55,2025
+53019,Ferry County,>30-50%,>80-100%,40,2025
+53019,Ferry County,>30-50%,>100%,80,2025
+53019,Ferry County,>50-80%,0-30%,4,2025
+53019,Ferry County,>50-80%,>30-50%,0,2025
+53019,Ferry County,>50-80%,>50-80%,4,2025
+53019,Ferry County,>50-80%,>80-100%,25,2025
+53019,Ferry County,>50-80%,>100%,10,2025
+53019,Ferry County,>80%,0-30%,0,2025
+53019,Ferry County,>80%,>30-50%,0,2025
+53019,Ferry County,>80%,>50-80%,4,2025
+53019,Ferry County,>80%,>80-100%,0,2025
+53019,Ferry County,>80%,>100%,0,2025
+53021,Franklin County,0-30%,0-30%,480,2025
+53021,Franklin County,0-30%,>30-50%,300,2025
+53021,Franklin County,0-30%,>50-80%,215,2025
+53021,Franklin County,0-30%,>80-100%,155,2025
+53021,Franklin County,0-30%,>100%,220,2025
+53021,Franklin County,>30-50%,0-30%,695,2025
+53021,Franklin County,>30-50%,>30-50%,820,2025
+53021,Franklin County,>30-50%,>50-80%,560,2025
+53021,Franklin County,>30-50%,>80-100%,280,2025
+53021,Franklin County,>30-50%,>100%,310,2025
+53021,Franklin County,>50-80%,0-30%,620,2025
+53021,Franklin County,>50-80%,>30-50%,720,2025
+53021,Franklin County,>50-80%,>50-80%,1065,2025
+53021,Franklin County,>50-80%,>80-100%,495,2025
+53021,Franklin County,>50-80%,>100%,875,2025
+53021,Franklin County,>80%,0-30%,0,2025
+53021,Franklin County,>80%,>30-50%,75,2025
+53021,Franklin County,>80%,>50-80%,140,2025
+53021,Franklin County,>80%,>80-100%,80,2025
+53021,Franklin County,>80%,>100%,490,2025
+53023,Garfield County,0-30%,0-30%,30,2025
+53023,Garfield County,0-30%,>30-50%,0,2025
+53023,Garfield County,0-30%,>50-80%,35,2025
+53023,Garfield County,0-30%,>80-100%,0,2025
+53023,Garfield County,0-30%,>100%,35,2025
+53023,Garfield County,>30-50%,0-30%,40,2025
+53023,Garfield County,>30-50%,>30-50%,0,2025
+53023,Garfield County,>30-50%,>50-80%,35,2025
+53023,Garfield County,>30-50%,>80-100%,30,2025
+53023,Garfield County,>30-50%,>100%,20,2025
+53023,Garfield County,>50-80%,0-30%,10,2025
+53023,Garfield County,>50-80%,>30-50%,0,2025
+53023,Garfield County,>50-80%,>50-80%,10,2025
+53023,Garfield County,>50-80%,>80-100%,4,2025
+53023,Garfield County,>50-80%,>100%,0,2025
+53023,Garfield County,>80%,0-30%,0,2025
+53023,Garfield County,>80%,>30-50%,0,2025
+53023,Garfield County,>80%,>50-80%,0,2025
+53023,Garfield County,>80%,>80-100%,0,2025
+53023,Garfield County,>80%,>100%,0,2025
+53025,Grant County,0-30%,0-30%,695,2025
+53025,Grant County,0-30%,>30-50%,470,2025
+53025,Grant County,0-30%,>50-80%,260,2025
+53025,Grant County,0-30%,>80-100%,175,2025
+53025,Grant County,0-30%,>100%,810,2025
+53025,Grant County,>30-50%,0-30%,925,2025
+53025,Grant County,>30-50%,>30-50%,750,2025
+53025,Grant County,>30-50%,>50-80%,880,2025
+53025,Grant County,>30-50%,>80-100%,320,2025
+53025,Grant County,>30-50%,>100%,790,2025
+53025,Grant County,>50-80%,0-30%,640,2025
+53025,Grant County,>50-80%,>30-50%,710,2025
+53025,Grant County,>50-80%,>50-80%,1140,2025
+53025,Grant County,>50-80%,>80-100%,720,2025
+53025,Grant County,>50-80%,>100%,1320,2025
+53025,Grant County,>80%,0-30%,10,2025
+53025,Grant County,>80%,>30-50%,80,2025
+53025,Grant County,>80%,>50-80%,165,2025
+53025,Grant County,>80%,>80-100%,135,2025
+53025,Grant County,>80%,>100%,570,2025
+53027,Grays Harbor County,0-30%,0-30%,1045,2025
+53027,Grays Harbor County,0-30%,>30-50%,350,2025
+53027,Grays Harbor County,0-30%,>50-80%,185,2025
+53027,Grays Harbor County,0-30%,>80-100%,35,2025
+53027,Grays Harbor County,0-30%,>100%,210,2025
+53027,Grays Harbor County,>30-50%,0-30%,525,2025
+53027,Grays Harbor County,>30-50%,>30-50%,620,2025
+53027,Grays Harbor County,>30-50%,>50-80%,440,2025
+53027,Grays Harbor County,>30-50%,>80-100%,175,2025
+53027,Grays Harbor County,>30-50%,>100%,400,2025
+53027,Grays Harbor County,>50-80%,0-30%,490,2025
+53027,Grays Harbor County,>50-80%,>30-50%,705,2025
+53027,Grays Harbor County,>50-80%,>50-80%,1005,2025
+53027,Grays Harbor County,>50-80%,>80-100%,445,2025
+53027,Grays Harbor County,>50-80%,>100%,925,2025
+53027,Grays Harbor County,>80%,0-30%,65,2025
+53027,Grays Harbor County,>80%,>30-50%,10,2025
+53027,Grays Harbor County,>80%,>50-80%,120,2025
+53027,Grays Harbor County,>80%,>80-100%,45,2025
+53027,Grays Harbor County,>80%,>100%,280,2025
+53029,Island County,0-30%,0-30%,490,2025
+53029,Island County,0-30%,>30-50%,220,2025
+53029,Island County,0-30%,>50-80%,165,2025
+53029,Island County,0-30%,>80-100%,20,2025
+53029,Island County,0-30%,>100%,90,2025
+53029,Island County,>30-50%,0-30%,280,2025
+53029,Island County,>30-50%,>30-50%,155,2025
+53029,Island County,>30-50%,>50-80%,160,2025
+53029,Island County,>30-50%,>80-100%,160,2025
+53029,Island County,>30-50%,>100%,90,2025
+53029,Island County,>50-80%,0-30%,490,2025
+53029,Island County,>50-80%,>30-50%,805,2025
+53029,Island County,>50-80%,>50-80%,1335,2025
+53029,Island County,>50-80%,>80-100%,685,2025
+53029,Island County,>50-80%,>100%,1535,2025
+53029,Island County,>80%,0-30%,130,2025
+53029,Island County,>80%,>30-50%,215,2025
+53029,Island County,>80%,>50-80%,610,2025
+53029,Island County,>80%,>80-100%,195,2025
+53029,Island County,>80%,>100%,985,2025
+53031,Jefferson County,0-30%,0-30%,485,2025
+53031,Jefferson County,0-30%,>30-50%,140,2025
+53031,Jefferson County,0-30%,>50-80%,70,2025
+53031,Jefferson County,0-30%,>80-100%,25,2025
+53031,Jefferson County,0-30%,>100%,70,2025
+53031,Jefferson County,>30-50%,0-30%,70,2025
+53031,Jefferson County,>30-50%,>30-50%,235,2025
+53031,Jefferson County,>30-50%,>50-80%,55,2025
+53031,Jefferson County,>30-50%,>80-100%,30,2025
+53031,Jefferson County,>30-50%,>100%,70,2025
+53031,Jefferson County,>50-80%,0-30%,155,2025
+53031,Jefferson County,>50-80%,>30-50%,105,2025
+53031,Jefferson County,>50-80%,>50-80%,210,2025
+53031,Jefferson County,>50-80%,>80-100%,105,2025
+53031,Jefferson County,>50-80%,>100%,455,2025
+53031,Jefferson County,>80%,0-30%,30,2025
+53031,Jefferson County,>80%,>30-50%,10,2025
+53031,Jefferson County,>80%,>50-80%,110,2025
+53031,Jefferson County,>80%,>80-100%,60,2025
+53031,Jefferson County,>80%,>100%,590,2025
+53033,King County,0-30%,0-30%,24620,2025
+53033,King County,0-30%,>30-50%,4515,2025
+53033,King County,0-30%,>50-80%,2805,2025
+53033,King County,0-30%,>80-100%,1610,2025
+53033,King County,0-30%,>100%,2985,2025
+53033,King County,>30-50%,0-30%,16000,2025
+53033,King County,>30-50%,>30-50%,14310,2025
+53033,King County,>30-50%,>50-80%,10480,2025
+53033,King County,>30-50%,>80-100%,4525,2025
+53033,King County,>30-50%,>100%,7600,2025
+53033,King County,>50-80%,0-30%,28995,2025
+53033,King County,>50-80%,>30-50%,28595,2025
+53033,King County,>50-80%,>50-80%,36590,2025
+53033,King County,>50-80%,>80-100%,21040,2025
+53033,King County,>50-80%,>100%,46015,2025
+53033,King County,>80%,0-30%,10945,2025
+53033,King County,>80%,>30-50%,8730,2025
+53033,King County,>80%,>50-80%,15010,2025
+53033,King County,>80%,>80-100%,12310,2025
+53033,King County,>80%,>100%,99150,2025
+53035,Kitsap County,0-30%,0-30%,2025,2025
+53035,Kitsap County,0-30%,>30-50%,545,2025
+53035,Kitsap County,0-30%,>50-80%,460,2025
+53035,Kitsap County,0-30%,>80-100%,230,2025
+53035,Kitsap County,0-30%,>100%,445,2025
+53035,Kitsap County,>30-50%,0-30%,1310,2025
+53035,Kitsap County,>30-50%,>30-50%,980,2025
+53035,Kitsap County,>30-50%,>50-80%,1190,2025
+53035,Kitsap County,>30-50%,>80-100%,635,2025
+53035,Kitsap County,>30-50%,>100%,815,2025
+53035,Kitsap County,>50-80%,0-30%,2390,2025
+53035,Kitsap County,>50-80%,>30-50%,2440,2025
+53035,Kitsap County,>50-80%,>50-80%,4260,2025
+53035,Kitsap County,>50-80%,>80-100%,2135,2025
+53035,Kitsap County,>50-80%,>100%,4460,2025
+53035,Kitsap County,>80%,0-30%,550,2025
+53035,Kitsap County,>80%,>30-50%,585,2025
+53035,Kitsap County,>80%,>50-80%,1580,2025
+53035,Kitsap County,>80%,>80-100%,1195,2025
+53035,Kitsap County,>80%,>100%,3215,2025
+53037,Kittitas County,0-30%,0-30%,555,2025
+53037,Kittitas County,0-30%,>30-50%,180,2025
+53037,Kittitas County,0-30%,>50-80%,175,2025
+53037,Kittitas County,0-30%,>80-100%,25,2025
+53037,Kittitas County,0-30%,>100%,225,2025
+53037,Kittitas County,>30-50%,0-30%,695,2025
+53037,Kittitas County,>30-50%,>30-50%,220,2025
+53037,Kittitas County,>30-50%,>50-80%,570,2025
+53037,Kittitas County,>30-50%,>80-100%,30,2025
+53037,Kittitas County,>30-50%,>100%,165,2025
+53037,Kittitas County,>50-80%,0-30%,920,2025
+53037,Kittitas County,>50-80%,>30-50%,450,2025
+53037,Kittitas County,>50-80%,>50-80%,645,2025
+53037,Kittitas County,>50-80%,>80-100%,450,2025
+53037,Kittitas County,>50-80%,>100%,970,2025
+53037,Kittitas County,>80%,0-30%,25,2025
+53037,Kittitas County,>80%,>30-50%,105,2025
+53037,Kittitas County,>80%,>50-80%,130,2025
+53037,Kittitas County,>80%,>80-100%,90,2025
+53037,Kittitas County,>80%,>100%,515,2025
+53039,Klickitat County,0-30%,0-30%,410,2025
+53039,Klickitat County,0-30%,>30-50%,110,2025
+53039,Klickitat County,0-30%,>50-80%,100,2025
+53039,Klickitat County,0-30%,>80-100%,90,2025
+53039,Klickitat County,0-30%,>100%,125,2025
+53039,Klickitat County,>30-50%,0-30%,170,2025
+53039,Klickitat County,>30-50%,>30-50%,35,2025
+53039,Klickitat County,>30-50%,>50-80%,115,2025
+53039,Klickitat County,>30-50%,>80-100%,80,2025
+53039,Klickitat County,>30-50%,>100%,20,2025
+53039,Klickitat County,>50-80%,0-30%,135,2025
+53039,Klickitat County,>50-80%,>30-50%,65,2025
+53039,Klickitat County,>50-80%,>50-80%,320,2025
+53039,Klickitat County,>50-80%,>80-100%,100,2025
+53039,Klickitat County,>50-80%,>100%,220,2025
+53039,Klickitat County,>80%,0-30%,4,2025
+53039,Klickitat County,>80%,>30-50%,15,2025
+53039,Klickitat County,>80%,>50-80%,15,2025
+53039,Klickitat County,>80%,>80-100%,40,2025
+53039,Klickitat County,>80%,>100%,175,2025
+53041,Lewis County,0-30%,0-30%,680,2025
+53041,Lewis County,0-30%,>30-50%,510,2025
+53041,Lewis County,0-30%,>50-80%,220,2025
+53041,Lewis County,0-30%,>80-100%,110,2025
+53041,Lewis County,0-30%,>100%,205,2025
+53041,Lewis County,>30-50%,0-30%,340,2025
+53041,Lewis County,>30-50%,>30-50%,660,2025
+53041,Lewis County,>30-50%,>50-80%,535,2025
+53041,Lewis County,>30-50%,>80-100%,160,2025
+53041,Lewis County,>30-50%,>100%,310,2025
+53041,Lewis County,>50-80%,0-30%,705,2025
+53041,Lewis County,>50-80%,>30-50%,745,2025
+53041,Lewis County,>50-80%,>50-80%,875,2025
+53041,Lewis County,>50-80%,>80-100%,465,2025
+53041,Lewis County,>50-80%,>100%,800,2025
+53041,Lewis County,>80%,0-30%,85,2025
+53041,Lewis County,>80%,>30-50%,120,2025
+53041,Lewis County,>80%,>50-80%,190,2025
+53041,Lewis County,>80%,>80-100%,95,2025
+53041,Lewis County,>80%,>100%,320,2025
+53043,Lincoln County,0-30%,0-30%,65,2025
+53043,Lincoln County,0-30%,>30-50%,65,2025
+53043,Lincoln County,0-30%,>50-80%,100,2025
+53043,Lincoln County,0-30%,>80-100%,15,2025
+53043,Lincoln County,0-30%,>100%,75,2025
+53043,Lincoln County,>30-50%,0-30%,30,2025
+53043,Lincoln County,>30-50%,>30-50%,75,2025
+53043,Lincoln County,>30-50%,>50-80%,205,2025
+53043,Lincoln County,>30-50%,>80-100%,40,2025
+53043,Lincoln County,>30-50%,>100%,145,2025
+53043,Lincoln County,>50-80%,0-30%,35,2025
+53043,Lincoln County,>50-80%,>30-50%,15,2025
+53043,Lincoln County,>50-80%,>50-80%,10,2025
+53043,Lincoln County,>50-80%,>80-100%,15,2025
+53043,Lincoln County,>50-80%,>100%,100,2025
+53043,Lincoln County,>80%,0-30%,0,2025
+53043,Lincoln County,>80%,>30-50%,0,2025
+53043,Lincoln County,>80%,>50-80%,10,2025
+53043,Lincoln County,>80%,>80-100%,4,2025
+53043,Lincoln County,>80%,>100%,0,2025
+53045,Mason County,0-30%,0-30%,480,2025
+53045,Mason County,0-30%,>30-50%,90,2025
+53045,Mason County,0-30%,>50-80%,90,2025
+53045,Mason County,0-30%,>80-100%,250,2025
+53045,Mason County,0-30%,>100%,130,2025
+53045,Mason County,>30-50%,0-30%,290,2025
+53045,Mason County,>30-50%,>30-50%,65,2025
+53045,Mason County,>30-50%,>50-80%,315,2025
+53045,Mason County,>30-50%,>80-100%,105,2025
+53045,Mason County,>30-50%,>100%,80,2025
+53045,Mason County,>50-80%,0-30%,535,2025
+53045,Mason County,>50-80%,>30-50%,220,2025
+53045,Mason County,>50-80%,>50-80%,450,2025
+53045,Mason County,>50-80%,>80-100%,365,2025
+53045,Mason County,>50-80%,>100%,570,2025
+53045,Mason County,>80%,0-30%,75,2025
+53045,Mason County,>80%,>30-50%,50,2025
+53045,Mason County,>80%,>50-80%,145,2025
+53045,Mason County,>80%,>80-100%,90,2025
+53045,Mason County,>80%,>100%,320,2025
+53047,Okanogan County,0-30%,0-30%,495,2025
+53047,Okanogan County,0-30%,>30-50%,290,2025
+53047,Okanogan County,0-30%,>50-80%,345,2025
+53047,Okanogan County,0-30%,>80-100%,210,2025
+53047,Okanogan County,0-30%,>100%,245,2025
+53047,Okanogan County,>30-50%,0-30%,365,2025
+53047,Okanogan County,>30-50%,>30-50%,430,2025
+53047,Okanogan County,>30-50%,>50-80%,320,2025
+53047,Okanogan County,>30-50%,>80-100%,170,2025
+53047,Okanogan County,>30-50%,>100%,585,2025
+53047,Okanogan County,>50-80%,0-30%,195,2025
+53047,Okanogan County,>50-80%,>30-50%,230,2025
+53047,Okanogan County,>50-80%,>50-80%,250,2025
+53047,Okanogan County,>50-80%,>80-100%,60,2025
+53047,Okanogan County,>50-80%,>100%,510,2025
+53047,Okanogan County,>80%,0-30%,0,2025
+53047,Okanogan County,>80%,>30-50%,10,2025
+53047,Okanogan County,>80%,>50-80%,65,2025
+53047,Okanogan County,>80%,>80-100%,35,2025
+53047,Okanogan County,>80%,>100%,30,2025
+53049,Pacific County,0-30%,0-30%,255,2025
+53049,Pacific County,0-30%,>30-50%,100,2025
+53049,Pacific County,0-30%,>50-80%,10,2025
+53049,Pacific County,0-30%,>80-100%,55,2025
+53049,Pacific County,0-30%,>100%,55,2025
+53049,Pacific County,>30-50%,0-30%,215,2025
+53049,Pacific County,>30-50%,>30-50%,210,2025
+53049,Pacific County,>30-50%,>50-80%,70,2025
+53049,Pacific County,>30-50%,>80-100%,35,2025
+53049,Pacific County,>30-50%,>100%,165,2025
+53049,Pacific County,>50-80%,0-30%,85,2025
+53049,Pacific County,>50-80%,>30-50%,70,2025
+53049,Pacific County,>50-80%,>50-80%,190,2025
+53049,Pacific County,>50-80%,>80-100%,40,2025
+53049,Pacific County,>50-80%,>100%,245,2025
+53049,Pacific County,>80%,0-30%,0,2025
+53049,Pacific County,>80%,>30-50%,20,2025
+53049,Pacific County,>80%,>50-80%,30,2025
+53049,Pacific County,>80%,>80-100%,0,2025
+53049,Pacific County,>80%,>100%,100,2025
+53051,Pend Oreille County,0-30%,0-30%,165,2025
+53051,Pend Oreille County,0-30%,>30-50%,165,2025
+53051,Pend Oreille County,0-30%,>50-80%,80,2025
+53051,Pend Oreille County,0-30%,>80-100%,4,2025
+53051,Pend Oreille County,0-30%,>100%,135,2025
+53051,Pend Oreille County,>30-50%,0-30%,40,2025
+53051,Pend Oreille County,>30-50%,>30-50%,145,2025
+53051,Pend Oreille County,>30-50%,>50-80%,25,2025
+53051,Pend Oreille County,>30-50%,>80-100%,90,2025
+53051,Pend Oreille County,>30-50%,>100%,105,2025
+53051,Pend Oreille County,>50-80%,0-30%,20,2025
+53051,Pend Oreille County,>50-80%,>30-50%,145,2025
+53051,Pend Oreille County,>50-80%,>50-80%,75,2025
+53051,Pend Oreille County,>50-80%,>80-100%,25,2025
+53051,Pend Oreille County,>50-80%,>100%,70,2025
+53051,Pend Oreille County,>80%,0-30%,0,2025
+53051,Pend Oreille County,>80%,>30-50%,0,2025
+53051,Pend Oreille County,>80%,>50-80%,0,2025
+53051,Pend Oreille County,>80%,>80-100%,10,2025
+53051,Pend Oreille County,>80%,>100%,10,2025
+53053,Pierce County,0-30%,0-30%,4465,2025
+53053,Pierce County,0-30%,>30-50%,1460,2025
+53053,Pierce County,0-30%,>50-80%,1235,2025
+53053,Pierce County,0-30%,>80-100%,625,2025
+53053,Pierce County,0-30%,>100%,1375,2025
+53053,Pierce County,>30-50%,0-30%,3975,2025
+53053,Pierce County,>30-50%,>30-50%,3215,2025
+53053,Pierce County,>30-50%,>50-80%,3675,2025
+53053,Pierce County,>30-50%,>80-100%,1585,2025
+53053,Pierce County,>30-50%,>100%,2670,2025
+53053,Pierce County,>50-80%,0-30%,9090,2025
+53053,Pierce County,>50-80%,>30-50%,10530,2025
+53053,Pierce County,>50-80%,>50-80%,17900,2025
+53053,Pierce County,>50-80%,>80-100%,9445,2025
+53053,Pierce County,>50-80%,>100%,16715,2025
+53053,Pierce County,>80%,0-30%,2395,2025
+53053,Pierce County,>80%,>30-50%,2550,2025
+53053,Pierce County,>80%,>50-80%,6210,2025
+53053,Pierce County,>80%,>80-100%,4795,2025
+53053,Pierce County,>80%,>100%,15735,2025
+53055,San Juan County,0-30%,0-30%,190,2025
+53055,San Juan County,0-30%,>30-50%,35,2025
+53055,San Juan County,0-30%,>50-80%,50,2025
+53055,San Juan County,0-30%,>80-100%,30,2025
+53055,San Juan County,0-30%,>100%,70,2025
+53055,San Juan County,>30-50%,0-30%,80,2025
+53055,San Juan County,>30-50%,>30-50%,55,2025
+53055,San Juan County,>30-50%,>50-80%,105,2025
+53055,San Juan County,>30-50%,>80-100%,45,2025
+53055,San Juan County,>30-50%,>100%,70,2025
+53055,San Juan County,>50-80%,0-30%,95,2025
+53055,San Juan County,>50-80%,>30-50%,85,2025
+53055,San Juan County,>50-80%,>50-80%,145,2025
+53055,San Juan County,>50-80%,>80-100%,60,2025
+53055,San Juan County,>50-80%,>100%,280,2025
+53055,San Juan County,>80%,0-30%,115,2025
+53055,San Juan County,>80%,>30-50%,25,2025
+53055,San Juan County,>80%,>50-80%,75,2025
+53055,San Juan County,>80%,>80-100%,65,2025
+53055,San Juan County,>80%,>100%,225,2025
+53057,Skagit County,0-30%,0-30%,1075,2025
+53057,Skagit County,0-30%,>30-50%,325,2025
+53057,Skagit County,0-30%,>50-80%,220,2025
+53057,Skagit County,0-30%,>80-100%,80,2025
+53057,Skagit County,0-30%,>100%,295,2025
+53057,Skagit County,>30-50%,0-30%,780,2025
+53057,Skagit County,>30-50%,>30-50%,425,2025
+53057,Skagit County,>30-50%,>50-80%,600,2025
+53057,Skagit County,>30-50%,>80-100%,240,2025
+53057,Skagit County,>30-50%,>100%,350,2025
+53057,Skagit County,>50-80%,0-30%,1010,2025
+53057,Skagit County,>50-80%,>30-50%,1280,2025
+53057,Skagit County,>50-80%,>50-80%,1915,2025
+53057,Skagit County,>50-80%,>80-100%,750,2025
+53057,Skagit County,>50-80%,>100%,1725,2025
+53057,Skagit County,>80%,0-30%,415,2025
+53057,Skagit County,>80%,>30-50%,370,2025
+53057,Skagit County,>80%,>50-80%,630,2025
+53057,Skagit County,>80%,>80-100%,445,2025
+53057,Skagit County,>80%,>100%,1815,2025
+53059,Skamania County,0-30%,0-30%,160,2025
+53059,Skamania County,0-30%,>30-50%,30,2025
+53059,Skamania County,0-30%,>50-80%,60,2025
+53059,Skamania County,0-30%,>80-100%,10,2025
+53059,Skamania County,0-30%,>100%,35,2025
+53059,Skamania County,>30-50%,0-30%,95,2025
+53059,Skamania County,>30-50%,>30-50%,115,2025
+53059,Skamania County,>30-50%,>50-80%,65,2025
+53059,Skamania County,>30-50%,>80-100%,80,2025
+53059,Skamania County,>30-50%,>100%,50,2025
+53059,Skamania County,>50-80%,0-30%,20,2025
+53059,Skamania County,>50-80%,>30-50%,15,2025
+53059,Skamania County,>50-80%,>50-80%,30,2025
+53059,Skamania County,>50-80%,>80-100%,15,2025
+53059,Skamania County,>50-80%,>100%,90,2025
+53059,Skamania County,>80%,0-30%,0,2025
+53059,Skamania County,>80%,>30-50%,25,2025
+53059,Skamania County,>80%,>50-80%,4,2025
+53059,Skamania County,>80%,>80-100%,15,2025
+53059,Skamania County,>80%,>100%,4,2025
+53061,Snohomish County,0-30%,0-30%,7240,2025
+53061,Snohomish County,0-30%,>30-50%,1955,2025
+53061,Snohomish County,0-30%,>50-80%,1095,2025
+53061,Snohomish County,0-30%,>80-100%,250,2025
+53061,Snohomish County,0-30%,>100%,695,2025
+53061,Snohomish County,>30-50%,0-30%,5840,2025
+53061,Snohomish County,>30-50%,>30-50%,5415,2025
+53061,Snohomish County,>30-50%,>50-80%,3890,2025
+53061,Snohomish County,>30-50%,>80-100%,1940,2025
+53061,Snohomish County,>30-50%,>100%,2560,2025
+53061,Snohomish County,>50-80%,0-30%,8950,2025
+53061,Snohomish County,>50-80%,>30-50%,9595,2025
+53061,Snohomish County,>50-80%,>50-80%,12875,2025
+53061,Snohomish County,>50-80%,>80-100%,7070,2025
+53061,Snohomish County,>50-80%,>100%,13025,2025
+53061,Snohomish County,>80%,0-30%,1775,2025
+53061,Snohomish County,>80%,>30-50%,1335,2025
+53061,Snohomish County,>80%,>50-80%,2615,2025
+53061,Snohomish County,>80%,>80-100%,1640,2025
+53061,Snohomish County,>80%,>100%,7515,2025
+53063,Spokane County,0-30%,0-30%,5235,2025
+53063,Spokane County,0-30%,>30-50%,1430,2025
+53063,Spokane County,0-30%,>50-80%,730,2025
+53063,Spokane County,0-30%,>80-100%,515,2025
+53063,Spokane County,0-30%,>100%,795,2025
+53063,Spokane County,>30-50%,0-30%,5055,2025
+53063,Spokane County,>30-50%,>30-50%,3430,2025
+53063,Spokane County,>30-50%,>50-80%,4185,2025
+53063,Spokane County,>30-50%,>80-100%,1710,2025
+53063,Spokane County,>30-50%,>100%,3000,2025
+53063,Spokane County,>50-80%,0-30%,5160,2025
+53063,Spokane County,>50-80%,>30-50%,7255,2025
+53063,Spokane County,>50-80%,>50-80%,10030,2025
+53063,Spokane County,>50-80%,>80-100%,5640,2025
+53063,Spokane County,>50-80%,>100%,9630,2025
+53063,Spokane County,>80%,0-30%,1105,2025
+53063,Spokane County,>80%,>30-50%,840,2025
+53063,Spokane County,>80%,>50-80%,2440,2025
+53063,Spokane County,>80%,>80-100%,1565,2025
+53063,Spokane County,>80%,>100%,5755,2025
+53065,Stevens County,0-30%,0-30%,475,2025
+53065,Stevens County,0-30%,>30-50%,290,2025
+53065,Stevens County,0-30%,>50-80%,190,2025
+53065,Stevens County,0-30%,>80-100%,25,2025
+53065,Stevens County,0-30%,>100%,210,2025
+53065,Stevens County,>30-50%,0-30%,275,2025
+53065,Stevens County,>30-50%,>30-50%,355,2025
+53065,Stevens County,>30-50%,>50-80%,385,2025
+53065,Stevens County,>30-50%,>80-100%,75,2025
+53065,Stevens County,>30-50%,>100%,355,2025
+53065,Stevens County,>50-80%,0-30%,70,2025
+53065,Stevens County,>50-80%,>30-50%,250,2025
+53065,Stevens County,>50-80%,>50-80%,280,2025
+53065,Stevens County,>50-80%,>80-100%,60,2025
+53065,Stevens County,>50-80%,>100%,330,2025
+53065,Stevens County,>80%,0-30%,0,2025
+53065,Stevens County,>80%,>30-50%,30,2025
+53065,Stevens County,>80%,>50-80%,25,2025
+53065,Stevens County,>80%,>80-100%,0,2025
+53065,Stevens County,>80%,>100%,85,2025
+53067,Thurston County,0-30%,0-30%,1665,2025
+53067,Thurston County,0-30%,>30-50%,550,2025
+53067,Thurston County,0-30%,>50-80%,435,2025
+53067,Thurston County,0-30%,>80-100%,130,2025
+53067,Thurston County,0-30%,>100%,370,2025
+53067,Thurston County,>30-50%,0-30%,1705,2025
+53067,Thurston County,>30-50%,>30-50%,790,2025
+53067,Thurston County,>30-50%,>50-80%,1115,2025
+53067,Thurston County,>30-50%,>80-100%,475,2025
+53067,Thurston County,>30-50%,>100%,835,2025
+53067,Thurston County,>50-80%,0-30%,3045,2025
+53067,Thurston County,>50-80%,>30-50%,3125,2025
+53067,Thurston County,>50-80%,>50-80%,4960,2025
+53067,Thurston County,>50-80%,>80-100%,2580,2025
+53067,Thurston County,>50-80%,>100%,5700,2025
+53067,Thurston County,>80%,0-30%,960,2025
+53067,Thurston County,>80%,>30-50%,905,2025
+53067,Thurston County,>80%,>50-80%,1855,2025
+53067,Thurston County,>80%,>80-100%,1520,2025
+53067,Thurston County,>80%,>100%,4230,2025
+53069,Wahkiakum County,0-30%,0-30%,50,2025
+53069,Wahkiakum County,0-30%,>30-50%,20,2025
+53069,Wahkiakum County,0-30%,>50-80%,15,2025
+53069,Wahkiakum County,0-30%,>80-100%,0,2025
+53069,Wahkiakum County,0-30%,>100%,10,2025
+53069,Wahkiakum County,>30-50%,0-30%,20,2025
+53069,Wahkiakum County,>30-50%,>30-50%,4,2025
+53069,Wahkiakum County,>30-50%,>50-80%,0,2025
+53069,Wahkiakum County,>30-50%,>80-100%,0,2025
+53069,Wahkiakum County,>30-50%,>100%,4,2025
+53069,Wahkiakum County,>50-80%,0-30%,0,2025
+53069,Wahkiakum County,>50-80%,>30-50%,70,2025
+53069,Wahkiakum County,>50-80%,>50-80%,45,2025
+53069,Wahkiakum County,>50-80%,>80-100%,0,2025
+53069,Wahkiakum County,>50-80%,>100%,15,2025
+53069,Wahkiakum County,>80%,0-30%,0,2025
+53069,Wahkiakum County,>80%,>30-50%,0,2025
+53069,Wahkiakum County,>80%,>50-80%,45,2025
+53069,Wahkiakum County,>80%,>80-100%,0,2025
+53069,Wahkiakum County,>80%,>100%,4,2025
+53071,Walla Walla County,0-30%,0-30%,625,2025
+53071,Walla Walla County,0-30%,>30-50%,205,2025
+53071,Walla Walla County,0-30%,>50-80%,120,2025
+53071,Walla Walla County,0-30%,>80-100%,130,2025
+53071,Walla Walla County,0-30%,>100%,275,2025
+53071,Walla Walla County,>30-50%,0-30%,575,2025
+53071,Walla Walla County,>30-50%,>30-50%,530,2025
+53071,Walla Walla County,>30-50%,>50-80%,500,2025
+53071,Walla Walla County,>30-50%,>80-100%,265,2025
+53071,Walla Walla County,>30-50%,>100%,245,2025
+53071,Walla Walla County,>50-80%,0-30%,500,2025
+53071,Walla Walla County,>50-80%,>30-50%,565,2025
+53071,Walla Walla County,>50-80%,>50-80%,810,2025
+53071,Walla Walla County,>50-80%,>80-100%,580,2025
+53071,Walla Walla County,>50-80%,>100%,800,2025
+53071,Walla Walla County,>80%,0-30%,85,2025
+53071,Walla Walla County,>80%,>30-50%,240,2025
+53071,Walla Walla County,>80%,>50-80%,130,2025
+53071,Walla Walla County,>80%,>80-100%,105,2025
+53071,Walla Walla County,>80%,>100%,405,2025
+53073,Whatcom County,0-30%,0-30%,1990,2025
+53073,Whatcom County,0-30%,>30-50%,290,2025
+53073,Whatcom County,0-30%,>50-80%,355,2025
+53073,Whatcom County,0-30%,>80-100%,185,2025
+53073,Whatcom County,0-30%,>100%,205,2025
+53073,Whatcom County,>30-50%,0-30%,1155,2025
+53073,Whatcom County,>30-50%,>30-50%,900,2025
+53073,Whatcom County,>30-50%,>50-80%,835,2025
+53073,Whatcom County,>30-50%,>80-100%,545,2025
+53073,Whatcom County,>30-50%,>100%,745,2025
+53073,Whatcom County,>50-80%,0-30%,3685,2025
+53073,Whatcom County,>50-80%,>30-50%,2755,2025
+53073,Whatcom County,>50-80%,>50-80%,4575,2025
+53073,Whatcom County,>50-80%,>80-100%,1775,2025
+53073,Whatcom County,>50-80%,>100%,4375,2025
+53073,Whatcom County,>80%,0-30%,785,2025
+53073,Whatcom County,>80%,>30-50%,1105,2025
+53073,Whatcom County,>80%,>50-80%,1665,2025
+53073,Whatcom County,>80%,>80-100%,1425,2025
+53073,Whatcom County,>80%,>100%,3325,2025
+53075,Whitman County,0-30%,0-30%,460,2025
+53075,Whitman County,0-30%,>30-50%,175,2025
+53075,Whitman County,0-30%,>50-80%,175,2025
+53075,Whitman County,0-30%,>80-100%,20,2025
+53075,Whitman County,0-30%,>100%,115,2025
+53075,Whitman County,>30-50%,0-30%,1340,2025
+53075,Whitman County,>30-50%,>30-50%,1015,2025
+53075,Whitman County,>30-50%,>50-80%,675,2025
+53075,Whitman County,>30-50%,>80-100%,275,2025
+53075,Whitman County,>30-50%,>100%,570,2025
+53075,Whitman County,>50-80%,0-30%,1675,2025
+53075,Whitman County,>50-80%,>30-50%,540,2025
+53075,Whitman County,>50-80%,>50-80%,755,2025
+53075,Whitman County,>50-80%,>80-100%,295,2025
+53075,Whitman County,>50-80%,>100%,670,2025
+53075,Whitman County,>80%,0-30%,295,2025
+53075,Whitman County,>80%,>30-50%,95,2025
+53075,Whitman County,>80%,>50-80%,90,2025
+53075,Whitman County,>80%,>80-100%,10,2025
+53075,Whitman County,>80%,>100%,290,2025
+53077,Yakima County,0-30%,0-30%,1645,2025
+53077,Yakima County,0-30%,>30-50%,985,2025
+53077,Yakima County,0-30%,>50-80%,850,2025
+53077,Yakima County,0-30%,>80-100%,405,2025
+53077,Yakima County,0-30%,>100%,875,2025
+53077,Yakima County,>30-50%,0-30%,1930,2025
+53077,Yakima County,>30-50%,>30-50%,2295,2025
+53077,Yakima County,>30-50%,>50-80%,2870,2025
+53077,Yakima County,>30-50%,>80-100%,1255,2025
+53077,Yakima County,>30-50%,>100%,1405,2025
+53077,Yakima County,>50-80%,0-30%,1845,2025
+53077,Yakima County,>50-80%,>30-50%,3100,2025
+53077,Yakima County,>50-80%,>50-80%,3860,2025
+53077,Yakima County,>50-80%,>80-100%,1875,2025
+53077,Yakima County,>50-80%,>100%,3965,2025
+53077,Yakima County,>80%,0-30%,270,2025
+53077,Yakima County,>80%,>30-50%,375,2025
+53077,Yakima County,>80%,>50-80%,770,2025
+53077,Yakima County,>80%,>80-100%,390,2025
+53077,Yakima County,>80%,>100%,840,2025

@@ -311,10 +311,9 @@ ACS_GQ_POP_DICT_B26101 = {
     'age_85_plus': ['B26101_044E'],
 }
 
-ACS_AGE_YEAR_CONFIG = {
-    2020: {
-        'pop': ('acs5', ACS_POP_DICT_B01001),
-        'hh': ('acs5', ACS_HH_DICT_B25007),
-        'gq_pop': ('acs5', ACS_GQ_POP_DICT_B26101),
-    },
+ACS_AGE_TABLES = {
+    'pop': ('acs5', ACS_POP_DICT_B01001),
+    'hh': ('acs5', ACS_HH_DICT_B25007),
+    'gq_pop': ('acs5', ACS_GQ_POP_DICT_B26101),
 }
+ACS_AGE_YEAR_CONFIG = {2020: ACS_AGE_TABLES, 2024: ACS_AGE_TABLES}  # the tables are the same in both years

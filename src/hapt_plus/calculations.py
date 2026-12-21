@@ -4,7 +4,10 @@ One function per step, each taking and returning small pandas tables for one cou
 intermediate result can be shown. county_projection() runs all of them in order and is the best
 place to start reading. The method follows Commerce's Housing for All Planning Tool (HAPT).
 
- 1. Population and group quarters           base_2020, household_population_by_age
+The projections can start from either base year, 2020 or 2025. The steps are the same; only the input
+data differs, and for_base_year() picks it.
+
+ 1. Population and group quarters           starting_point, household_population_by_age
  2. Household formation and household size  households_by_age, household_size_by_year,
                                             projected_household_size
  3. Total net new housing need              net_new_housing
@@ -12,8 +15,8 @@ place to start reading. The method follows Commerce's Housing for All Planning T
                                             vacated_unit_shares, cost_burden_need
  5. Homelessness                            homelessness_need
  6. Need by income level                    pums_county_shares, household_shares, need_by_income
- 7. 2020 supply by income level             supply_by_income
- 8. PSH and emergency housing               interpolated_need, then capped in county_projection
+ 7. Supply by income level                  supply_by_income
+ 8. PSH and emergency housing               psh_eh_basis, interpolated_need, then capped in county_projection
 
 "Household formation rates" are also called headship rates: householders per person living in
 households, by age.
@@ -27,9 +30,12 @@ import pandas as pd
 
 from hapt_plus.vacancy_chain import move_out_shares, vacancy_chain
 
-BASE_YEAR = 2020
-PROJECTION_YEARS = list(range(2044, 2051))  # years offered in the tool
-FORMATION_RATE_YEARS = [2020, 2000]
+BASE_YEARS = [2020, 2025]
+PROJECTION_YEARS = list(range(2044, 2061))  # years offered in the tool
+LAST_GMA_YEAR = 2050  # the GMA projections, and HAPT's PSH and emergency housing need, end here; REMI goes on
+# Household formation rates: 'current' is the ACS 5-year data behind each base year, named by its last year
+FORMATION_RATES = ['current', '2000']
+CURRENT_RATES_YEAR = {2020: 2020, 2025: 2024}
 VACANCY_RATE = 0.06  # HAPT's target vacancy rate
 
 INCOME_LEVELS = ['0-30%', '>30-50%', '>50-80%', '>80-100%', '>100-120%', '>120%']  # % of AMI
@@ -45,10 +51,12 @@ HOMELESS_INCOME_SPLIT = {'0-30%': 0.9, '>30-50%': 0.1}  # share of homeless hous
 
 @dataclass(frozen=True)
 class Inputs:
-    """The tables in data/app, made by the notebooks in prep/. Each field is a file name."""
-    census_2020: pd.DataFrame  # 2020 Census population, group quarters and housing units
-    population_by_age: pd.DataFrame  # OFM medium series by age, every 5 years
-    population_projections: pd.DataFrame  # OFM low, medium and high, and VISION 2050
+    """The tables in data/app, made by the notebooks in prep/. Each field is a file name.
+
+    Tables with a base_year column have rows for each base year; for_base_year() picks one."""
+    base_year_housing: pd.DataFrame  # population, group quarters and housing units
+    population_by_age: pd.DataFrame  # by source: OFM GMA medium series (every 5 years) and REMI (every year)
+    population_projections: pd.DataFrame  # OFM low, medium and high, VISION 2050 and REMI
     rates_by_age: pd.DataFrame  # statewide group quarters and household formation rates
     chas_cost_burden: pd.DataFrame  # CHAS Table 8
     chas_rent_by_income: pd.DataFrame  # CHAS Table 15C
@@ -60,6 +68,16 @@ class Inputs:
 
 def load_inputs(data_dir):
     return Inputs(**{f.name: pd.read_csv(Path(data_dir) / f'{f.name}.csv') for f in fields(Inputs)})
+
+
+def for_base_year(inputs, base_year):
+    """The inputs with only the rows for one base year. Tables without a base_year column are the same for both."""
+    def pick(table):
+        if 'base_year' not in table:
+            return table
+        return table[table['base_year'] == base_year].drop(columns='base_year')
+
+    return Inputs(**{f.name: pick(getattr(inputs, f.name)) for f in fields(Inputs)})
 
 
 def for_county(table, county_id):
@@ -75,27 +93,27 @@ def round_units(x):
 # 1. Population and group quarters
 # ---------------------------------------------------------------------------
 
-def base_2020(census, ofm_population):
-    """2020 households, household size, group quarters share and housing supply.
+def starting_point(housing):
+    """Households, household size, group quarters share and housing supply in the base year.
 
-    census: the county's row of census_2020. ofm_population: OFM's adjusted 2020 census population."""
-    household_population = ofm_population - census['gq_pop']
-    household_size = household_population / census['occupied_units']
+    housing: the county's row of base_year_housing."""
+    household_population = housing['population'] - housing['gq_pop']
+    household_size = household_population / housing['occupied_units']
     # The share used for projections leaves out other noninstitutional group quarters, much of
     # which is people in shelters, so that their housing need is counted
-    gq_share = (census['gq_pop'] - census['gq_other_inst']) / ofm_population
+    gq_share = (housing['gq_pop'] - housing['gq_other_inst']) / housing['population']
     return pd.Series({
-        'population': ofm_population,
-        'gq_population': census['gq_pop'],
+        'population': housing['population'],
+        'gq_population': housing['gq_pop'],
         'household_population': household_population,
-        'occupied_units': census['occupied_units'],
+        'occupied_units': housing['occupied_units'],
         'household_size': household_size,
-        'gq_other_noninstitutional': census['gq_other_inst'],
+        'gq_other_noninstitutional': housing['gq_other_inst'],
         'gq_share': gq_share,
-        'households': ofm_population * (1 - gq_share) / household_size,
-        'total_units': census['total_units'],
-        'excluded_units': census['excluded_units'],  # seasonal, recreational and migrant worker units
-        'supply': census['total_units'] - census['excluded_units'],
+        'households': housing['population'] * (1 - gq_share) / household_size,
+        'total_units': housing['total_units'],
+        'excluded_units': housing['excluded_units'],  # seasonal, recreational and migrant worker units
+        'supply': housing['total_units'] - housing['excluded_units'],
     })
 
 
@@ -111,9 +129,11 @@ def household_population_by_age(population_by_age, rates_by_age):
 # 2. Household formation and household size
 # ---------------------------------------------------------------------------
 
-def households_by_age(household_population, rates_by_age, formation_rate_year):
-    """Households by year and age: people in households times the household formation rate."""
-    rates = rates_by_age[['age', f'formation_rate_{formation_rate_year}']].set_axis(['age', 'formation_rate'], axis=1)
+def households_by_age(household_population, rates_by_age, formation_rates):
+    """Households by year and age: people in households times the household formation rate.
+
+    formation_rates: 'current' or '2000'."""
+    rates = rates_by_age[['age', f'formation_rate_{formation_rates}']].set_axis(['age', 'formation_rate'], axis=1)
     df = household_population.merge(rates, on='age', how='left')
     df['households'] = df['household_population'] * df['formation_rate']
     return df
@@ -126,18 +146,19 @@ def household_size_by_year(households):
     return df
 
 
-def projected_household_size(modeled, modeled_2020_rates, household_size_2020):
-    """Projected household size: the actual 2020 size, scaled by the modeled change since 2020.
+def projected_household_size(modeled, modeled_current_rates, household_size, base_year):
+    """Projected household size: the actual size in the base year, scaled by the modeled change since then.
 
     modeled: household_size_by_year() with the chosen household formation rates.
-    modeled_2020_rates: the same with 2020 rates. The change is always measured from its 2020
-    value, so choosing 2000 rates shows a return to 2000 household formation.
+    modeled_current_rates: the same with current rates. The change is always measured from its base
+    year value, so choosing 2000 rates shows a return to 2000 household formation.
 
-    The modeled sizes are every 5 years; years in between are interpolated linearly."""
+    The modeled sizes are every 5 years with the GMA projections; years in between are
+    interpolated linearly. With REMI they are every year."""
     df = pd.DataFrame({'modeled_household_size': modeled['household_size']})
-    df['ratio_to_2020'] = df['modeled_household_size'] / modeled_2020_rates.loc[BASE_YEAR, 'household_size']
-    df['household_size'] = household_size_2020 * df['ratio_to_2020']
-    return df.reindex(range(BASE_YEAR, max(PROJECTION_YEARS) + 1)).interpolate(method='index')
+    df['ratio_to_base_year'] = df['modeled_household_size'] / modeled_current_rates.loc[base_year, 'household_size']
+    df['household_size'] = household_size * df['ratio_to_base_year']
+    return df.reindex(range(base_year, df.index.max() + 1)).interpolate(method='index')
 
 
 # ---------------------------------------------------------------------------
@@ -147,7 +168,7 @@ def projected_household_size(modeled, modeled_2020_rates, household_size_2020):
 def net_new_housing(population_target, base, household_size, vacancy_rate):
     """Total net new housing units needed for the population target.
 
-    base: base_2020(). household_size: projected household size in the projection year."""
+    base: starting_point(). household_size: projected household size in the projection year."""
     household_population = population_target * (1 - base['gq_share'])
     households = household_population / household_size
     units_needed = households / (1 - vacancy_rate)
@@ -155,7 +176,7 @@ def net_new_housing(population_target, base, household_size, vacancy_rate):
     supply_gap = units_needed - base['supply']
 
     if household_growth > 0 and supply_gap < 0:
-        # The 2020 supply already exceeds the total needed, but households grow: the need is the
+        # The base year supply already exceeds the total needed, but households grow: the need is the
         # household growth plus vacant units
         net_new_units = household_growth / (1 - vacancy_rate)
     else:
@@ -167,11 +188,11 @@ def net_new_housing(population_target, base, household_size, vacancy_rate):
         'household_population': household_population,
         'household_size': household_size,
         'households': households,
-        'households_2020': base['households'],
+        'base_households': base['households'],
         'household_growth': household_growth,
         'vacancy_rate': vacancy_rate,
         'units_needed': units_needed,
-        'supply_2020': base['supply'],
+        'base_supply': base['supply'],
         'supply_gap': supply_gap,
         'net_new_units': net_new_units,
     })
@@ -181,12 +202,12 @@ def net_new_housing(population_target, base, household_size, vacancy_rate):
 # 4. Renter cost burden
 # ---------------------------------------------------------------------------
 
-def cost_burdened_renters(chas_cost_burden, occupied_units_2020):
-    """Cost-burdened renter households by income level, scaled from the CHAS years to 2020."""
+def cost_burdened_renters(chas_cost_burden, occupied_units):
+    """Cost-burdened renter households by income level, scaled from the CHAS years to the base year."""
     df = chas_cost_burden.set_index('income_level').loc[CHAS_INCOME_LEVELS]
     df = df[['total_hh', 'renter_hh', 'renter_cost_burden_over_30']]
-    scale = occupied_units_2020 / df['total_hh'].sum()
-    df['cost_burdened_2020'] = round_units(df['renter_cost_burden_over_30'] * scale)
+    scale = occupied_units / df['total_hh'].sum()
+    df['cost_burdened_scaled'] = round_units(df['renter_cost_burden_over_30'] * scale)
     return df
 
 
@@ -232,11 +253,11 @@ def cost_burden_need(cost_burdened, vacated_shares, vacancy_rate):
 
     Returns the need, and the new units, vacated units and remaining need in each round."""
     new_units, vacated, history = vacancy_chain(
-        cost_burdened['cost_burdened_2020'].to_numpy(), vacated_shares.to_numpy(), vacancy_rate, COST_BURDEN_STEPS
+        cost_burdened['cost_burdened_scaled'].to_numpy(), vacated_shares.to_numpy(), vacancy_rate, COST_BURDEN_STEPS
     )
     levels = pd.Index(INCOME_LEVELS[:-1], name='income_level')
     need = pd.DataFrame({
-        'cost_burdened_households': cost_burdened['cost_burdened_2020'].to_numpy(),
+        'cost_burdened_households': cost_burdened['cost_burdened_scaled'].to_numpy(),
         'new_units': round_units(new_units),
         'vacated_units': round_units(vacated),
     }, index=levels).reindex(INCOME_LEVELS, fill_value=0)
@@ -268,9 +289,9 @@ def homelessness_need(homeless_households):
 def pums_county_shares(pums_shares_by_puma):
     """County splits of the highest CHAS levels, from the county's PUMAs.
 
-    PUMAs are averaged using their 2020 housing units in the county as weights."""
-    weights = pums_shares_by_puma['units_2020'] / pums_shares_by_puma['units_2020'].sum()
-    average = pums_shares_by_puma.drop(columns=['PUMA', 'units_2020']).mul(weights, axis=0).sum()
+    PUMAs are averaged using their housing units in the county as weights."""
+    weights = pums_shares_by_puma['housing_units'] / pums_shares_by_puma['housing_units'].sum()
+    average = pums_shares_by_puma.drop(columns=['PUMA', 'housing_units']).mul(weights, axis=0).sum()
     rentals_over_80 = average[['rental_80_100', 'rental_100_120', 'rental_over_120']]
     return pd.concat([
         rentals_over_80 / rentals_over_80.sum(),  # of rentals above 80% AMI
@@ -304,13 +325,13 @@ def need_by_income(net_new_units, cost_burden, homelessness, household_share):
 
 
 # ---------------------------------------------------------------------------
-# 7. 2020 supply by income level
+# 7. Supply by income level
 # ---------------------------------------------------------------------------
 
-def supply_by_income(chas_units, pums_shares, supply_2020):
-    """2020 housing supply by the income level it is affordable to.
+def supply_by_income(chas_units, pums_shares, base_supply):
+    """Base year housing supply by the income level it is affordable to.
 
-    CHAS gives the share at each level, which is applied to the 2020 supply. Owner units at 0-50%
+    CHAS gives the share at each level, which is applied to the base year supply. Owner units at 0-50%
     AMI all count as 30-50%. PUMS splits renter units above 80% and owner units above 100%."""
     units = chas_units.set_index(['tenure', 'affordability_level'])['units']
     renter, owner = units['renter'], units['owner']
@@ -334,7 +355,7 @@ def supply_by_income(chas_units, pums_shares, supply_2020):
     }).rename_axis('income_level')
     df['total_units'] = df['renter_units'] + df['owner_units']
     df['share'] = df['total_units'] / df['total_units'].sum()
-    df['supply_2020'] = df['share'] * supply_2020
+    df['supply'] = df['share'] * base_supply
     return df
 
 
@@ -356,12 +377,22 @@ def interpolated_need(population_target, population, psh_eh_net_need):
     return df
 
 
+def psh_eh_basis(population_projections, year, population_target):
+    """Year and population the PSH and emergency housing need is looked up for.
+
+    HAPT's numbers end in 2050. Later years, which only have the REMI projection, use the 2050
+    need at REMI's 2050 population. population_projections is indexed by series and year."""
+    if year <= LAST_GMA_YEAR:
+        return year, population_target
+    return LAST_GMA_YEAR, population_projections['remi', LAST_GMA_YEAR]
+
+
 # ---------------------------------------------------------------------------
 # Results table
 # ---------------------------------------------------------------------------
 
 def countywide_summary(need, supply, total_supply, psh_net_need, eh_net_need, psh_existing, eh_existing):
-    """Table 2: total future need, 2020 supply and net new need by income level. The 0-30% level
+    """Table 2: total future need, base year supply and net new need by income level. The 0-30% level
     is split into PSH and everything else."""
     levels = INCOME_LEVELS[1:]
     net_new = pd.Series({
@@ -371,17 +402,17 @@ def countywide_summary(need, supply, total_supply, psh_net_need, eh_net_need, ps
         **need[levels],
         'Emergency Housing': eh_net_need,
     })
-    supply_2020 = pd.Series({
+    base_supply = pd.Series({
         'Total': total_supply,
         '0-30% Non-PSH': round_units(supply['0-30%'] - psh_existing),
         '0-30% PSH': psh_existing,
         **round_units(supply[levels]),
         'Emergency Housing': eh_existing,
     })
-    total = net_new + supply_2020
+    total = net_new + base_supply
     # The total adds up the rounded income levels, as in HAPT
     total['Total'] = total.drop(['Total', 'Emergency Housing']).sum()
-    return pd.DataFrame({'total_future_need': total, 'supply_2020': supply_2020, 'net_new_need': net_new}).T
+    return pd.DataFrame({'total_future_need': total, 'base_supply': base_supply, 'net_new_need': net_new}).T
 
 
 # ---------------------------------------------------------------------------
@@ -391,11 +422,12 @@ def countywide_summary(need, supply, total_supply, psh_net_need, eh_net_need, ps
 @dataclass(frozen=True)
 class Projection:
     """Results of every step for one county, in order."""
+    base_year: int
     base: pd.Series
     household_population: pd.DataFrame
     households: pd.DataFrame
     modeled_household_size: pd.DataFrame
-    modeled_household_size_2020_rates: pd.DataFrame
+    modeled_household_size_current_rates: pd.DataFrame
     household_size: pd.DataFrame
     net_new: pd.Series
     pums_shares: pd.Series
@@ -408,29 +440,45 @@ class Projection:
     homelessness: pd.DataFrame
     need: pd.DataFrame
     supply: pd.DataFrame
+    psh_eh_year: int  # 2050 for later years
     psh_eh: pd.DataFrame
     psh_net_need: float  # after the cap
     summary: pd.DataFrame  # Table 2
 
 
-def county_projection(inputs, county_id, year, population_target, formation_rate_year=2020, vacancy_rate=VACANCY_RATE):
-    """Run every step for one county. population_target must be between the OFM low and high series."""
-    population = for_county(inputs.population_projections, county_id)
-    population = population[population['year'] == year].set_index('scenario')['population']
-    if not population['low'] <= population_target <= population['high']:
-        raise ValueError('The population target must be between the OFM low and high projections.')
+def county_projection(
+    inputs, county_id, year, population_target, formation_rates='current', vacancy_rate=VACANCY_RATE,
+    household_size_source='gma', base_year=2020,
+):
+    """Run every step for one county.
+
+    population_target: between the OFM low and high series through 2050. Later years only have REMI.
+    formation_rates: 'current' or '2000' household formation rates.
+    household_size_source: 'gma' or 'remi', the population by age used for projected household size.
+    REMI covers King, Kitsap, Pierce and Snohomish.
+    base_year: 2020 or 2025, the year the housing need is counted from."""
+    inputs = for_base_year(inputs, base_year)
+    population = for_county(inputs.population_projections, county_id).set_index(['scenario', 'year'])['population']
+    if year <= LAST_GMA_YEAR:
+        if not population['low', year] <= population_target <= population['high', year]:
+            raise ValueError('The population target must be between the OFM low and high projections.')
+    elif household_size_source != 'remi' or population_target != population.get(('remi', year)):
+        raise ValueError(f'Years after {LAST_GMA_YEAR} need the REMI population and household size.')
 
     # 1. Population and group quarters
+    # The starting point is the same with either household size source
+    base = starting_point(inputs.base_year_housing.set_index('county_id').loc[county_id])
     population_by_age = for_county(inputs.population_by_age, county_id)
-    ofm_population_2020 = population_by_age.loc[population_by_age['year'] == BASE_YEAR, 'population'].sum()
-    base = base_2020(inputs.census_2020.set_index('county_id').loc[county_id], ofm_population_2020)
+    population_by_age = population_by_age[
+        (population_by_age['source'] == household_size_source) & (population_by_age['year'] >= base_year)
+    ]
     household_population = household_population_by_age(population_by_age, inputs.rates_by_age)
 
     # 2. Household formation and household size
-    households = households_by_age(household_population, inputs.rates_by_age, formation_rate_year)
+    households = households_by_age(household_population, inputs.rates_by_age, formation_rates)
     modeled = household_size_by_year(households)
-    modeled_2020_rates = household_size_by_year(households_by_age(household_population, inputs.rates_by_age, 2020))
-    household_size = projected_household_size(modeled, modeled_2020_rates, base['household_size'])
+    modeled_current_rates = household_size_by_year(households_by_age(household_population, inputs.rates_by_age, 'current'))
+    household_size = projected_household_size(modeled, modeled_current_rates, base['household_size'], base_year)
 
     # 3. Total net new housing need
     net_new = net_new_housing(population_target, base, household_size.loc[year, 'household_size'], vacancy_rate)
@@ -443,32 +491,35 @@ def county_projection(inputs, county_id, year, population_target, formation_rate
     vacated_shares = vacated_unit_shares(renters_by_rent, pums_shares)
     cost_burden, cost_burden_rounds = cost_burden_need(cost_burdened, vacated_shares, vacancy_rate)
 
-    # 5. Homelessness
+    # 5. Homelessness. These numbers, and the PSH and emergency housing ones in step 8, are HAPT's
+    # 2020 estimates with either base year
     homeless = inputs.homelessness_psh_eh_2020.set_index('county_id').loc[county_id]
     homelessness = homelessness_need(homeless['homeless_households'])
 
     # 6. Need by income level
     need = need_by_income(net_new['net_new_units'], cost_burden, homelessness, household_shares(chas, pums_shares))
 
-    # 7. 2020 supply by income level
+    # 7. Supply by income level
     supply = supply_by_income(for_county(inputs.chas_units_by_affordability, county_id), pums_shares, base['supply'])
 
     # 8. PSH and emergency housing. PSH is part of the 0-30% need, so it can't be larger
     hapt_need = for_county(inputs.psh_eh_net_need, county_id)
-    hapt_need = hapt_need[hapt_need['year'] == year].set_index('scenario')
-    psh_eh = interpolated_need(population_target, population, hapt_need)
+    psh_eh_year, psh_eh_population = psh_eh_basis(population, year, population_target)
+    hapt_need = hapt_need[hapt_need['year'] == psh_eh_year].set_index('scenario')
+    psh_eh = interpolated_need(psh_eh_population, population.xs(psh_eh_year, level='year'), hapt_need)
     psh_net_need = min(psh_eh.loc['target', 'psh_net_need'], need.loc['0-30%', 'net_new_units'])
 
     summary = countywide_summary(
-        need['net_new_units'], supply['supply_2020'], base['supply'],
+        need['net_new_units'], supply['supply'], base['supply'],
         psh_net_need, psh_eh.loc['target', 'eh_net_need'], homeless['psh_existing'], homeless['eh_existing'],
     )
     return Projection(
+        base_year=base_year,
         base=base,
         household_population=household_population,
         households=households,
         modeled_household_size=modeled,
-        modeled_household_size_2020_rates=modeled_2020_rates,
+        modeled_household_size_current_rates=modeled_current_rates,
         household_size=household_size,
         net_new=net_new,
         pums_shares=pums_shares,
@@ -481,6 +532,7 @@ def county_projection(inputs, county_id, year, population_target, formation_rate
         homelessness=homelessness,
         need=need,
         supply=supply,
+        psh_eh_year=psh_eh_year,
         psh_eh=psh_eh,
         psh_net_need=psh_net_need,
         summary=summary,

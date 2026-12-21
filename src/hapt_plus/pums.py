@@ -48,7 +48,7 @@ def puma_shares(pums, income_limits, value_to_income):
     levels, for every county the PUMA covers.
 
     pums: PUMS housing records with county_id, PUMA, TEN, GRNTP, VALP, ADJHSG, ADJINC, BDSP, NP,
-    HINCP, WGTP and units_2020 (2020 Census housing units in that part of the county). A record
+    HINCP, WGTP and housing_units (housing units in that part of the county). A record
     can appear once for each county its PUMA covers; it is compared to that county's limits.
     income_limits: HUD income limits by county_id, in the PUMS dollar year, with
     median_family_income (4-person) and the published 80% limits l80_1 to l80_8.
@@ -109,5 +109,5 @@ def puma_shares(pums, income_limits, value_to_income):
         'owner_100_120': over_100 & (income <= 1.2 * ami_100),
     })
 
-    units = records.groupby(['county_id', 'PUMA'])['units_2020'].first()
+    units = records.groupby(['county_id', 'PUMA'])['housing_units'].first()
     return pd.concat([units, rental_shares, household_shares, owner_shares], axis=1).reset_index()
