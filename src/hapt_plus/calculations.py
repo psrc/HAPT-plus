@@ -537,3 +537,29 @@ def county_projection(
         psh_net_need=psh_net_need,
         summary=summary,
     )
+
+
+def add_up_counties(inputs, county_ids, year, series, formation_rates='current', vacancy_rate=VACANCY_RATE,
+                    household_size_source='gma', base_year=2020):
+    """Table 2 for a group of counties: every county is calculated on its own, then the results are added up.
+
+    series: a population series all the counties have in that year, e.g. 'medium'.
+    household_size_source: 'remi' is used for the counties in the REMI forecast, and 'gma' for the rest.
+
+    Returns the total, and a table by county with its population, and its net new PSH need before and
+    after the cap. Each county is rounded to whole units first, so the total matches the county tables."""
+    population = inputs.population_projections.set_index(['scenario', 'year', 'county_id'])['population'].sort_index().loc[series, year]
+    remi = inputs.population_by_age.query("source == 'remi'")['county_id'].unique()
+    summaries, counties = [], {}
+    for county_id in county_ids:
+        source = household_size_source if county_id in remi else 'gma'
+        result = county_projection(
+            inputs, county_id, year, population[county_id], formation_rates, vacancy_rate, source, base_year,
+        )
+        summaries.append(result.summary.round())
+        counties[county_id] = {
+            'population': population[county_id],
+            'psh_net_need': result.psh_net_need,
+            'psh_net_need_uncapped': result.psh_eh.loc['target', 'psh_net_need'],
+        }
+    return sum(summaries), pd.DataFrame.from_dict(counties, orient='index')

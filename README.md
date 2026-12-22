@@ -9,7 +9,7 @@ The projections can start from either of two base years: 2020, with the data the
 
 | Path | Contents |
 |---|---|
-| `app.py` | The Streamlit dashboard: selections, the Results tab and the Notes tab |
+| `app.py` | The Streamlit dashboard: selections, and the Results, Region and State Totals and Notes tabs |
 | `steps_tab.py` | The Step-by-Step Calculations tab: explanations, intermediate tables and code for each step |
 | `.streamlit/config.toml`, `assets/app.css` | Colors, font and table styling for the dashboard |
 | `prep/` | Notebooks that download, clean and prepare the data, numbered in the order they run |

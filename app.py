@@ -1,6 +1,6 @@
 """HAPT+ dashboard. Run with: uv run streamlit run app.py
 
-This file has the selections, the Results tab and the Notes tab; the Step-by-Step Calculations tab is in
+This file has the selections and the Results, Region and State Totals and Notes tabs; the Step-by-Step Calculations tab is in
 steps_tab.py. The calculations are in src/hapt_plus/calculations.py and start from the tables in
 data/app.
 """
@@ -15,14 +15,15 @@ ROOT = Path(__file__).parent
 sys.path.insert(0, str(ROOT / 'src'))  # so the app also runs where the hapt_plus package isn't installed
 
 from hapt_plus.calculations import (  # noqa: E402
-    BASE_YEARS, CURRENT_RATES_YEAR, FORMATION_RATES, LAST_GMA_YEAR, PROJECTION_YEARS, VACANCY_RATE, county_projection,
-    for_county, load_inputs,
+    BASE_YEARS, CURRENT_RATES_YEAR, FORMATION_RATES, LAST_GMA_YEAR, PROJECTION_YEARS, VACANCY_RATE, add_up_counties,
+    county_projection, for_county, load_inputs,
 )
 from steps_tab import steps_tab  # noqa: E402
 
 SERIES_LABELS = {'low': 'Low', 'medium': 'Medium', 'high': 'High', 'vision_2050': 'VISION 2050', 'remi': 'REMI'}
 HOUSEHOLD_SIZE_SOURCES = {'gma': 'GMA', 'remi': 'REMI'}
 CUSTOM = 'custom'
+PSRC_COUNTIES = ['King', 'Kitsap', 'Pierce', 'Snohomish']
 
 st.set_page_config(page_title='HAPT+', page_icon=':material/home_work:', layout='wide')
 st.html(ROOT / 'assets' / 'app.css')
@@ -144,7 +145,7 @@ def sidebar(inputs):
         if not math.isclose(vacancy_rate, VACANCY_RATE):
             st.caption(f"Commerce's HAPT uses {VACANCY_RATE:.0%}, so these results won't match it.")
     return {
-        'county': county, 'county_id': counties[county], 'year': year, 'population': population,
+        'series': st.session_state['series'], 'county': county, 'county_id': counties[county], 'year': year, 'population': population,
         'target': target, 'target_label': target_label, 'rates': rates, 'rates_label': rates_label(rates, base_year),
         'vacancy_rate': vacancy_rate, 'base_year': base_year,
         'household_size_source': household_size_source,
@@ -179,6 +180,40 @@ def population_table(choices):
     st.caption(' '.join(sources))
 
 
+def need_table(summary, year, base_year, psh_note=None):
+    """Table 2 and its notes, for a county or a group of counties. summary: countywide_summary() or a total of them."""
+    # Marks the columns that use 2050 numbers for a later year
+    held = '†' if year > LAST_GMA_YEAR else ''
+    # Marks the columns that still use HAPT's 2020 numbers when the base year is later
+    older = '‡' if base_year != 2020 else ''
+
+    levels = ''.join(f'<th rowspan="2" scope="col">{s}</th>' for s in ['30-50%', '50-80%', '80-100%', '100-120%', '120%+'])
+    html_table(
+        '<tr><td rowspan="3"></td><th rowspan="3" scope="col">Total</th>'
+        '<th colspan="7" scope="colgroup">Affordability Level (% of Area Median Income)</th>'
+        '<th rowspan="3" scope="col">Emergency Housing/<wbr>Shelter Beds' + held + older + '</th></tr>'
+        f'<tr><th colspan="2" scope="colgroup">0-30%</th>{levels}</tr>'
+        f'<tr><th scope="col">Non-PSH</th><th scope="col">PSH{"***" if psh_note else ""}{held}{older}</th></tr>',
+        [
+            (f'Total Future Housing Needed ({year})**', summary.loc['total_future_need']),
+            (f'Estimated Housing Supply ({base_year})*', summary.loc['base_supply']),
+            (f'Net New Housing Needed ({base_year}-{year})', summary.loc['net_new_need']),
+        ],
+    )
+    notes = [
+        f'\\* {base_year} supply excludes homes in recreational use. Supply of permanent supportive housing (PSH) in '
+        f'{base_year} is beds. However, projections of Net New Housing Needed ({base_year}-{year}) are in housing units.',
+        f'\\*\\* Total Future Housing Needed ({year}) excludes {base_year} homes in recreational use.',
+    ]
+    if psh_note:
+        notes.append(f'\\*\\*\\* {psh_note}')
+    if held:
+        notes.append(f'† Net new PSH and emergency housing needs are the {LAST_GMA_YEAR} estimates. See the Notes tab.')
+    if older:
+        notes.append(f"‡ PSH and emergency housing numbers are still Commerce's 2020 estimates, not {base_year}. See the Notes tab.")
+    st.caption('\n\n'.join(notes))
+
+
 def housing_need_table(choices, result):
     county, year, base_year = choices['county'], choices['year'], choices['base_year']
     psh = result.psh_net_need
@@ -200,47 +235,81 @@ def housing_need_table(choices, result):
             'reported in the model.'
         )
 
-    # Marks the columns that use 2050 numbers for a later year
-    held = '†' if result.psh_eh_year != year else ''
-    # Marks the columns that still use HAPT's 2020 numbers when the base year is later
-    older = '‡' if base_year != 2020 else ''
-
     st.subheader('Table 2: Projected Countywide Housing Needs')
     st.markdown(
         f'{county} County, {base_year}-{year}. Population: {fmt(choices["target"])} ({choices["target_label"]}). '
         f'{HOUSEHOLD_SIZE_SOURCES[choices["household_size_source"]]} household size projection. '
         f'{choices["rates_label"]} household formation rates. {choices["vacancy_rate"] * 100:.1f}% target vacancy rate.'
     )
-    levels = ''.join(f'<th rowspan="2" scope="col">{s}</th>' for s in ['30-50%', '50-80%', '80-100%', '100-120%', '120%+'])
-    html_table(
-        '<tr><td rowspan="3"></td><th rowspan="3" scope="col">Total</th>'
-        '<th colspan="7" scope="colgroup">Affordability Level (% of Area Median Income)</th>'
-        '<th rowspan="3" scope="col">Emergency Housing/<wbr>Shelter Beds' + held + older + '</th></tr>'
-        f'<tr><th colspan="2" scope="colgroup">0-30%</th>{levels}</tr>'
-        f'<tr><th scope="col">Non-PSH</th><th scope="col">PSH{"***" if psh_note else ""}{held}{older}</th></tr>',
-        [
-            (f'Total Future Housing Needed ({year})**', result.summary.loc['total_future_need']),
-            (f'Estimated Housing Supply ({base_year})*', result.summary.loc['base_supply']),
-            (f'Net New Housing Needed ({base_year}-{year})', result.summary.loc['net_new_need']),
-        ],
-    )
-    notes = [
-        f'\\* {base_year} supply excludes homes in recreational use. Supply of permanent supportive housing (PSH) in '
-        f'{base_year} is beds. However, projections of Net New Housing Needed ({base_year}-{year}) are in housing units.',
-        f'\\*\\* Total Future Housing Needed ({year}) excludes {base_year} homes in recreational use.',
-    ]
-    if psh_note:
-        notes.append(f'\\*\\*\\* {psh_note}')
-    if held:
-        notes.append(f'† Net new PSH and emergency housing needs are the {result.psh_eh_year} estimates. See the Notes tab.')
-    if older:
-        notes.append(f"‡ PSH and emergency housing numbers are still Commerce's 2020 estimates, not {base_year}. See the Notes tab.")
-    st.caption('\n\n'.join(notes))
+    need_table(result.summary, year, base_year, psh_note)
 
 
 def results_tab(choices, result):
     population_table(choices)
     housing_need_table(choices, result)
+
+
+# ---------------------------------------------------------------------------
+# Region and state totals
+# ---------------------------------------------------------------------------
+
+@st.cache_data(show_spinner='Adding up the counties...', max_entries=200)
+def totals(county_ids, year, series, rates, vacancy_rate, household_size_source, base_year):
+    return add_up_counties(get_inputs(), county_ids, year, series, rates, vacancy_rate, household_size_source, base_year)
+
+
+def area_table(title, area, counties, choices, household_size):
+    """Table 2 added up for a group of counties. counties: county IDs by name."""
+    year, base_year, series = choices['year'], choices['base_year'], choices['series']
+    st.subheader(title)
+    summary, by_county = totals(
+        tuple(counties), year, series, choices['rates'], choices['vacancy_rate'], choices['household_size_source'], base_year,
+    )
+    st.markdown(
+        f'{area}, {base_year}-{year}. Population: {fmt(by_county["population"].sum())} ({SERIES_LABELS[series]}). '
+        f'{household_size} household size projection. {choices["rates_label"]} household formation rates. '
+        f'{choices["vacancy_rate"] * 100:.1f}% target vacancy rate.'
+    )
+    names = {county_id: name for name, county_id in counties.items()}
+    capped = [names[i] for i in by_county.index[by_county['psh_net_need_uncapped'] > by_county['psh_net_need']]]
+    no_data = [names[i] for i in by_county.index[by_county['psh_net_need_uncapped'] == 0]]
+    psh_notes = []
+    if capped:
+        psh_notes.append(
+            f"The total projected net PSH need is {fmt(by_county['psh_net_need_uncapped'].sum())} units. The table shows less "
+            f"because PSH is capped in counties where it exceeds the county's net housing need for the 0-30% income group: {', '.join(capped)}."
+        )
+    if no_data:
+        psh_notes.append(f"There isn't enough data to project PSH need in some counties, so they are counted as zero: {', '.join(no_data)}.")
+    need_table(summary, year, base_year, ' '.join(psh_notes))
+
+
+def totals_tab(inputs, choices):
+    year, series, source = choices['year'], choices['series'], choices['household_size_source']
+    st.markdown(
+        'These tables add up the county results in Table 2. Every county is calculated on its own, with the selections in '
+        'the sidebar; nothing is calculated for the region or state as a whole. The county you select does not change the totals.'
+    )
+    if series == CUSTOM:
+        st.info('A custom population is only for one county, so it has no totals. Choose another population projection in the sidebar.')
+        return
+
+    county_ids = inputs.population_projections.drop_duplicates('county').set_index('county')['county_id']
+    area_table(
+        'PSRC Region: Projected Housing Needs', 'King, Kitsap, Pierce and Snohomish counties', county_ids[PSRC_COUNTIES], choices,
+        HOUSEHOLD_SIZE_SOURCES[source],
+    )
+    if series in ('low', 'medium', 'high'):
+        area_table(
+            'Washington State: Projected Housing Needs', 'All 39 counties', county_ids, choices,
+            'GMA' if source == 'gma' else 'REMI (PSRC counties) and GMA (all other counties)',
+        )
+    else:
+        st.subheader('Washington State: Projected Housing Needs')
+        st.info(
+            f'{SERIES_LABELS[series]} only covers the four PSRC counties, so there is no statewide total. For one, choose Low, '
+            f'Medium or High{f" and a year through {LAST_GMA_YEAR}" if year > LAST_GMA_YEAR else ""} in the sidebar.'
+        )
 
 
 # ---------------------------------------------------------------------------
@@ -303,9 +372,14 @@ st.markdown(
     'County-level housing projections, the first step in the future housing allocation process. '
     'Use the menus in the sidebar to choose a county, base year, projection year and population projection.'
 )
-results, steps, notes = st.tabs(['Results', 'Step-by-Step Calculations', 'Notes'])
+results, region_state, steps, notes = st.tabs(
+    ['Results', 'Region and State Totals', 'Step-by-Step Calculations', 'Notes'], key='tab', on_change='rerun',
+)
 with results:
     results_tab(choices, result)
+with region_state:
+    if region_state.open:  # it runs every county, so only when it is showing
+        totals_tab(inputs, choices)
 with steps:
     steps_tab(inputs, choices, result)
 with notes:
